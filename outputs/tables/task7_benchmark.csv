@@ -1,0 +1,3 @@
+approach,total_seconds,avg_seconds_per_pass
+Disk-based (MapReduce style),14.4,2.89
+In-memory cache (Spark style),4.8,0.24

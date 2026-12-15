@@ -1,0 +1,16 @@
+age_group,loyalty_tier,customers,spend_per_customer_UGX_k
+55+,Gold,26,5187.0
+25-34,Gold,180,4522.0
+45-54,Gold,51,4461.0
+18-24,Gold,101,4142.0
+35-44,Gold,88,4022.0
+25-34,Silver,407,2488.0
+35-44,Silver,263,2467.0
+45-54,Silver,125,2459.0
+18-24,Silver,255,2436.0
+55+,Silver,71,2389.0
+55+,Bronze,200,886.0
+35-44,Bronze,735,840.0
+25-34,Bronze,1245,819.0
+18-24,Bronze,683,796.0
+45-54,Bronze,376,745.0

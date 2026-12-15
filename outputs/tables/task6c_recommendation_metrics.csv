@@ -1,0 +1,3 @@
+model,precision_at_10,recall_at_10,ndcg_at_10,hit_rate_at_10
+Popularity baseline (top 10 best sellers),0.209,0.438,0.339,0.816
+ALS model,0.256,0.542,0.431,0.868

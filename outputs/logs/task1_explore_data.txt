@@ -1,0 +1,102 @@
+
+==============================================================================
+ VOLUME and VARIETY - the seven data sources
+==============================================================================
++-------------------------------+-----------------+-----------------+----------------------+------+-------+-------+
+|source                         |file             |data_type        |format                |rows  |size_mb|columns|
++-------------------------------+-----------------+-----------------+----------------------+------+-------+-------+
+|Customer profiles (CRM)        |customers.csv    |Structured       |CSV                   |5000  |0.2    |6      |
+|Product catalogue and inventory|products.csv     |Structured       |CSV                   |63    |0.0    |6      |
+|Customer transactions (orders) |transactions.csv |Structured       |CSV                   |80746 |8.7    |13     |
+|Product ratings (1-5 stars)    |ratings.csv      |Structured       |CSV                   |20538 |0.5    |4      |
+|Website and app clickstream    |clickstream.jsonl|Semi-structured  |JSON Lines (nested)   |710146|166.7  |8      |
+|Product search logs            |search_logs.jsonl|Semi-structured  |JSON Lines            |159520|27.6   |7      |
+|Customer reviews (free text)   |reviews.jsonl    |Unstructured text|JSON Lines + free text|11384 |2.7    |8      |
++-------------------------------+-----------------+-----------------+----------------------+------+-------+-------+
+
+Total size on disk: 206.4 MB
+
+==============================================================================
+ VARIETY - nested schema of a semi-structured clickstream event
+==============================================================================
+root
+ |-- device: struct (nullable = true)
+ |    |-- channel: string (nullable = true)
+ |    |-- type: string (nullable = true)
+ |-- event_id: string (nullable = true)
+ |-- event_type: string (nullable = true)
+ |-- page: string (nullable = true)
+ |-- properties: struct (nullable = true)
+ |    |-- order_id: string (nullable = true)
+ |    |-- product_id: string (nullable = true)
+ |-- session_id: string (nullable = true)
+ |-- timestamp: string (nullable = true)
+ |-- user_id: string (nullable = true)
+
++------------+---------------+-------+-------+----------+
+|event_type  |page           |type   |channel|product_id|
++------------+---------------+-------+-------+----------+
+|page_view   |/home          |Desktop|Website|NULL      |
+|search      |/search?q=anker|Desktop|Website|NULL      |
+|product_view|/product/P007  |Desktop|Website|P007      |
+|add_to_cart |/cart/add/P007 |Desktop|Website|P007      |
+|product_view|/product/P044  |Desktop|Website|P044      |
++------------+---------------+-------+-------+----------+
+only showing top 5 rows
+
+==============================================================================
+ VARIETY - unstructured review text
+==============================================================================
++------+------------------------------------------------------------------------------------+
+|rating|review_text                                                                         |
++------+------------------------------------------------------------------------------------+
+|3     |Works as described but could be better. Good discount during the promotion.         |
+|3     |It is okay, does the job. Took over two weeks to reach Mbarara, terrible delivery.  |
+|5     |The quality is excellent and it works perfectly. Good discount during the promotion.|
+|4     |Delivery was fast, it arrived in two days. Great value for money.                   |
+|3     |It is okay, does the job. Solid product, feels durable and well made.               |
++------+------------------------------------------------------------------------------------+
+only showing top 5 rows
+
+==============================================================================
+ VELOCITY - how fast clickstream events arrive
+==============================================================================
+Average events per day : 1,014
+Peak events in one day : 4,437
+Peak events in one hour: 357
+Busiest days (Black Friday and December promotions):
++----------+-----+
+|       day|count|
++----------+-----+
+|2026-11-28| 4437|
+|2026-11-29| 3889|
+|2026-11-27| 3574|
+|2025-11-29| 2661|
+|2025-11-30| 2448|
++----------+-----+
+only showing top 5 rows
+
+==============================================================================
+ VERACITY - data-quality problems found
+==============================================================================
++------------+----------------------------------------+-------+
+|dataset     |issue                                   |records|
++------------+----------------------------------------+-------+
+|transactions|Exact duplicate rows                    |398    |
+|transactions|Missing customer_id                     |241    |
+|transactions|Quantity zero or negative               |160    |
+|clickstream |Bot-like sessions (>60 events in <5 min)|300    |
+|clickstream |Anonymous sessions (no user_id)         |15590  |
+|reviews     |Unverified / spam reviews               |150    |
+|search_logs |Searches with zero results              |6764   |
++------------+----------------------------------------+-------+
+
+
+==============================================================================
+ VALUE - headline figures the data can produce
+==============================================================================
++------+----------------+-------------------+
+|orders|buying_customers|revenue_UGX_billion|
++------+----------------+-------------------+
+| 34060|            4806|               7.35|
++------+----------------+-------------------+

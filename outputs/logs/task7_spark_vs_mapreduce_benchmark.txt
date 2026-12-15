@@ -1,0 +1,28 @@
+
+==============================================================================
+ A) Disk-based, MapReduce style: re-read the file on each of 5 passes
+==============================================================================
+  pass 1: 6.71 s
+  pass 2: 2.43 s
+  pass 3: 1.92 s
+  pass 4: 1.73 s
+  pass 5: 1.65 s
+
+==============================================================================
+ B) In-memory, Spark style: read once, cache, reuse for 5 passes
+==============================================================================
+  load + cache: 3.57 s
+  pass 1: 0.29 s
+  pass 2: 0.33 s
+  pass 3: 0.22 s
+  pass 4: 0.21 s
+  pass 5: 0.15 s
+
+==============================================================================
+ Result
+==============================================================================
+Disk-based total : 14.4 s
+In-memory total  : 4.8 s  (including the one-time load)
+Average pass     : 2.89 s from disk vs 0.24 s from memory -> 12x faster per pass
+
+Times depend on your computer; the gap grows with more passes and more data.

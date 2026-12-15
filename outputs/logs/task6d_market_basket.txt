@@ -1,0 +1,59 @@
+
+==============================================================================
+ Baskets: one row per order with the list of products in it
+==============================================================================
++--------+---------------------------------------------------+
+|order_id|items                                              |
++--------+---------------------------------------------------+
+|O100001 |[Rice 5kg, Sugar 2kg, Power Bank 20000mAh]         |
+|O100002 |[Rice 5kg, Pasta 500g, Cooking Oil 3L]             |
+|O100003 |[Power Bank 20000mAh]                              |
+|O100004 |[Maize Flour 2kg, USB-C Cable, Power Bank 20000mAh]|
+|O100005 |[USB-C Cable]                                      |
++--------+---------------------------------------------------+
+only showing top 5 rows
+Orders: 34,060   orders with 2+ products: 24,340 (71%)
+
+==============================================================================
+ Most frequent itemsets with 2 or more products
+==============================================================================
++------------------------------------------+----+-----------+
+|items                                     |freq|support_pct|
++------------------------------------------+----+-----------+
+|[Cooking Oil 3L, Rice 5kg]                |2329|6.84       |
+|[Sugar 2kg, Rice 5kg]                     |2255|6.62       |
+|[Mouse Pad, Wireless Mouse]               |1799|5.28       |
+|[Water Bottle, Yoga Mat]                  |1435|4.21       |
+|[Cooking Oil 3L, Sugar 2kg]               |1133|3.33       |
+|[Cooking Oil 3L, Sugar 2kg, Rice 5kg]     |1128|3.31       |
+|[Scientific Calculator, Novel - Paperback]|1078|3.17       |
+|[Toothpaste 3-pack, Vitamin C Tablets]    |985 |2.89       |
+|[Pasta 500g, Rice 5kg]                    |591 |1.74       |
+|[Vitamin C Tablets, Novel - Paperback]    |495 |1.45       |
++------------------------------------------+----+-----------+
+only showing top 10 rows
+
+==============================================================================
+ Association rules, strongest first (by lift)
+==============================================================================
++-----------------------------+----------------------+-----------+--------------+----+
+|if_bought                    |also_buys             |support_pct|confidence_pct|lift|
++-----------------------------+----------------------+-----------+--------------+----+
+|Milk Powder 900g + Sugar 2kg |Tea Leaves 500g       |0.42       |75.7          |34.9|
+|Smartphone Redmi 13          |Screen Protector      |0.43       |42.4          |31.8|
+|Screen Protector             |Smartphone Redmi 13   |0.43       |32.1          |31.8|
+|Tea Leaves 500g              |Milk Powder 900g      |0.98       |45.3          |18.5|
+|Milk Powder 900g             |Tea Leaves 500g       |0.98       |40.2          |18.5|
+|Tea Leaves 500g + Sugar 2kg  |Milk Powder 900g      |0.42       |41.0          |16.8|
+|Pens Box of 50               |Exercise Books 10-pack|0.96       |31.0          |15.6|
+|Exercise Books 10-pack       |Pens Box of 50        |0.96       |48.2          |15.6|
+|Power Bank 20000mAh          |USB-C Cable           |1.11       |48.2          |13.9|
+|USB-C Cable                  |Power Bank 20000mAh   |1.11       |32.0          |13.9|
+|Smartphone Redmi 13          |Phone Case            |0.53       |52.6          |9.3 |
+|Mouse Pad + Novel - Paperback|Wireless Mouse        |0.45       |91.6          |8.2 |
+|Wireless Mouse               |Mouse Pad             |5.28       |47.3          |8.0 |
+|Mouse Pad                    |Wireless Mouse        |5.28       |89.8          |8.0 |
+|Phone Case + Mouse Pad       |Wireless Mouse        |0.51       |87.4          |7.8 |
++-----------------------------+----------------------+-----------+--------------+----+
+only showing top 15 rows
+Rules found: 90

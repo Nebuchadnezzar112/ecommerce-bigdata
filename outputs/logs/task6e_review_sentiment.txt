@@ -1,0 +1,66 @@
+
+==============================================================================
+ Clean the reviews and create labels
+==============================================================================
+Reviews: 11,384   spam / unverified removed: 150
++-----+-----+
+|label|count|
++-----+-----+
+|  1.0| 6753|
+|  0.0| 1513|
++-----+-----+
+
+
+==============================================================================
+ Train and evaluate the sentiment model
+==============================================================================
+Test reviews: 1,580
+Accuracy = 0.931   F1 = 0.929   AUC = 0.960
+
+Confusion matrix (rows = actual, columns = predicted):
++-----+---+----+
+|label|0.0| 1.0|
++-----+---+----+
+|  0.0|231|  77|
+|  1.0| 32|1240|
++-----+---+----+
+
+Examples of model predictions:
++----------------------------------------------------------------------+------+----------+
+|                                                           review_text|rating|prediction|
++----------------------------------------------------------------------+------+----------+
+|                           Solid product, feels durable and well made.|     4|       1.0|
+|                            Delivery was fast, it arrived in two days.|     4|       1.0|
+|                               Works as described but could be better.|     1|       1.0|
+|Good discount during the promotion. Very good quality, better than ...|     4|       1.0|
+|                                          The package arrived damaged.|     4|       0.0|
+|        Quick delivery to Kampala, well packaged. Not worth the money.|     4|       1.0|
++----------------------------------------------------------------------+------+----------+
+only showing top 6 rows
+
+==============================================================================
+ What do unhappy customers complain about?
+==============================================================================
++----------------+--------------------+-------------------+-----------------+
+|negative_reviews|mention_delivery_pct|mention_quality_pct|mention_price_pct|
++----------------+--------------------+-------------------+-----------------+
+|            2813|                42.9|               50.7|             36.5|
++----------------+--------------------+-------------------+-----------------+
+
+
+==============================================================================
+ Products with the highest share of negative reviews (min. 50 reviews)
+==============================================================================
++-----------------+------------------+-------+------------+----------+
+|product_name     |category          |reviews|negative_pct|avg_rating|
++-----------------+------------------+-------+------------+----------+
+|Screen Protector |Electronics       |89     |50.6        |2.97      |
+|Phone Case       |Electronics       |269    |50.6        |2.71      |
+|Maize Flour 2kg  |Groceries         |255    |42.4        |2.98      |
+|Sugar 2kg        |Groceries         |390    |35.9        |3.35      |
+|Tea Leaves 500g  |Groceries         |128    |35.2        |3.05      |
+|Coffee Maker     |Home & Kitchen    |93     |34.4        |3.3       |
+|Body Lotion 400ml|Beauty & Health   |209    |34.0        |3.51      |
+|Novel - Paperback|Books & Stationery|528    |33.7        |3.38      |
++-----------------+------------------+-------+------------+----------+
+only showing top 8 rows

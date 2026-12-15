@@ -1,0 +1,41 @@
+
+==============================================================================
+ Spark RDD: map -> reduceByKey -> sortBy
+==============================================================================
+Partitions used: 2
+1   Rice 5kg                         8,970
+2   Novel - Paperback                8,939
+3   Ground Coffee 500g               8,677
+4   Vitamin C Tablets                8,574
+5   Toothpaste 3-pack                7,835
+6   Pasta 500g                       5,881
+7   Sugar 2kg                        5,425
+8   Cooking Oil 3L                   4,899
+9   Water Bottle                     4,654
+10  Scientific Calculator            4,006
+RDD job time: 2.9 s
+
+==============================================================================
+ Spark DataFrame: groupBy -> agg -> orderBy
+==============================================================================
++----------+---------------------+------------------+----------+----------+-------------+
+|product_id|product_name         |category          |units_sold|num_orders|revenue_UGX_m|
++----------+---------------------+------------------+----------+----------+-------------+
+|P044      |Rice 5kg             |Groceries         |8946      |4679      |266.9        |
+|P055      |Novel - Paperback    |Books & Stationery|8903      |4698      |398.3        |
+|P027      |Ground Coffee 500g   |Home & Kitchen    |8633      |4472      |240.3        |
+|P042      |Vitamin C Tablets    |Beauty & Health   |8508      |4419      |296.1        |
+|P040      |Toothpaste 3-pack    |Beauty & Health   |7812      |4007      |139.8        |
+|P050      |Pasta 500g           |Groceries         |5864      |3042      |35.0         |
+|P045      |Sugar 2kg            |Groceries         |5391      |2747      |59.0         |
+|P046      |Cooking Oil 3L       |Groceries         |4877      |2507      |131.0        |
+|P062      |Water Bottle         |Sports & Outdoors |4615      |2393      |82.5         |
+|P054      |Scientific Calculator|Books & Stationery|3984      |3984      |277.3        |
++----------+---------------------+------------------+----------+----------+-------------+
+only showing top 10 rows
+DataFrame job time: 5.8 s
+Note: the DataFrame version first removes the duplicate rows, missing customer IDs and
+bad quantities (clean_transactions), so its totals are slightly lower than the RDD and
+MapReduce totals, which only skip missing IDs and bad quantities.
+
+Chart saved: /home/fullclip/projects/bigdata-cai7200/ecommerce-bigdata/outputs/charts/task4_top10_products.png

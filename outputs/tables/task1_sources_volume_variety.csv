@@ -1,0 +1,8 @@
+source,file,data_type,format,rows,size_mb,columns
+Customer profiles (CRM),customers.csv,Structured,CSV,5000,0.2,6
+Product catalogue and inventory,products.csv,Structured,CSV,63,0.0,6
+Customer transactions (orders),transactions.csv,Structured,CSV,80746,8.7,13
+Product ratings (1-5 stars),ratings.csv,Structured,CSV,20538,0.5,4
+Website and app clickstream,clickstream.jsonl,Semi-structured,JSON Lines (nested),710146,166.7,8
+Product search logs,search_logs.jsonl,Semi-structured,JSON Lines,159520,27.6,7
+Customer reviews (free text),reviews.jsonl,Unstructured text,JSON Lines + free text,11384,2.7,8

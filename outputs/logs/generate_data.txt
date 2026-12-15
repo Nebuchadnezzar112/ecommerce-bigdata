@@ -1,0 +1,8 @@
+Synthetic data written to: /home/fullclip/projects/bigdata-cai7200/ecommerce-bigdata/data
+  customers.csv          5,000 rows
+  products.csv              63 rows
+  transactions.csv      80,746 rows (34,107 orders)
+  ratings.csv           20,538 rows
+  reviews.jsonl         11,384 reviews
+  clickstream.jsonl    710,146 events (85,567 sessions)
+  search_logs.jsonl    159,520 searches

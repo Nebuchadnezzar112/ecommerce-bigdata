@@ -1,0 +1,64 @@
+product_id,product_name,category,units_sold,num_orders,revenue_UGX_m
+P044,Rice 5kg,Groceries,8946,4679,266.9
+P055,Novel - Paperback,Books & Stationery,8903,4698,398.3
+P027,Ground Coffee 500g,Home & Kitchen,8633,4472,240.3
+P042,Vitamin C Tablets,Beauty & Health,8508,4419,296.1
+P040,Toothpaste 3-pack,Beauty & Health,7812,4007,139.8
+P050,Pasta 500g,Groceries,5864,3042,35.0
+P045,Sugar 2kg,Groceries,5391,2747,59.0
+P046,Cooking Oil 3L,Groceries,4877,2507,131.0
+P062,Water Bottle,Sports & Outdoors,4615,2393,82.5
+P054,Scientific Calculator,Books & Stationery,3984,3984,277.3
+P006,Mouse Pad,Electronics,3896,2004,77.6
+P005,Wireless Mouse,Electronics,3802,3802,245.9
+P003,Phone Case,Electronics,3674,1921,91.4
+P023,Sunglasses,Fashion,3599,3599,751.6
+P047,Maize Flour 2kg,Groceries,3355,1743,30.0
+P059,Yoga Mat,Sports & Outdoors,2765,2765,151.2
+P058,Football,Sports & Outdoors,2680,2680,213.5
+P036,Body Lotion 400ml,Beauty & Health,2452,1269,53.6
+P032,Bed Sheet Set,Home & Kitchen,2233,2233,244.2
+P007,USB-C Cable,Electronics,2219,1180,66.2
+P053,Pens Box of 50,Books & Stationery,2032,1053,50.5
+P021,Leather Belt,Fashion,1986,1006,78.9
+P030,Non-stick Pan Set,Home & Kitchen,1859,1859,323.5
+P049,Milk Powder 900g,Groceries,1594,833,76.3
+P017,Sports Socks 3-pack,Fashion,1529,790,45.6
+P048,Tea Leaves 500g,Groceries,1452,739,20.2
+P034,Gas Cooker 2 Burner,Home & Kitchen,1364,1364,433.8
+P025,School Shoes,Fashion,1360,1360,101.2
+P052,Exercise Books 10-pack,Books & Stationery,1318,676,15.7
+P061,Bicycle,Sports & Outdoors,945,945,611.5
+P004,Screen Protector,Electronics,913,455,13.6
+P029,Blender,Home & Kitchen,852,852,178.0
+P008,Power Bank 20000mAh,Electronics,784,784,109.4
+P019,Women's Kitenge Dress,Fashion,753,753,89.9
+P015,Flash Disk 64GB,Electronics,747,390,26.0
+P026,Coffee Maker,Home & Kitchen,603,603,138.1
+P014,Printer Ink Cartridge,Electronics,568,568,42.4
+P037,Shea Butter 250g,Beauty & Health,501,262,7.5
+P051,Bottled Water 12-pack,Groceries,446,225,6.7
+P024,Wrist Watch,Fashion,413,413,77.9
+P009,Bluetooth Earbuds,Electronics,401,401,71.8
+P041,Face Wash,Beauty & Health,387,203,10.0
+P043,Digital Thermometer,Beauty & Health,370,189,11.0
+P002,Smartphone Redmi 13,Electronics,344,344,177.7
+P011,Laptop Bag,Electronics,310,310,29.3
+P033,Mosquito Net,Home & Kitchen,272,137,9.5
+P056,Python Programming Book,Books & Stationery,260,260,46.6
+P031,Dinner Plate Set,Home & Kitchen,249,249,22.2
+P018,Men's Casual Shirt,Fashion,242,242,20.5
+P063,Camping Tent,Sports & Outdoors,203,203,60.3
+P057,School Bag,Books & Stationery,159,159,10.3
+P022,Handbag,Fashion,154,154,21.4
+P020,Denim Jeans,Fashion,153,153,24.4
+P060,Dumbbell Set 10kg,Sports & Outdoors,143,143,19.9
+P016,Running Shoes,Fashion,139,139,36.0
+P010,Laptop 15 inch,Electronics,109,109,260.4
+P039,Perfume 100ml,Beauty & Health,87,87,10.4
+P028,Electric Kettle,Home & Kitchen,86,86,7.3
+P012,Smart TV 43 inch,Electronics,83,83,111.7
+P038,Hair Dryer,Beauty & Health,76,76,11.3
+P013,Printer,Electronics,57,57,27.1
+P035,Water Dispenser,Home & Kitchen,46,46,20.6
+P001,Smartphone A15,Electronics,45,45,29.1

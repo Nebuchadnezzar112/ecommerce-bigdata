@@ -1,0 +1,8 @@
+dataset,issue,records
+transactions,Exact duplicate rows,398
+transactions,Missing customer_id,241
+transactions,Quantity zero or negative,160
+clickstream,Bot-like sessions (>60 events in <5 min),300
+clickstream,Anonymous sessions (no user_id),15590
+reviews,Unverified / spam reviews,150
+search_logs,Searches with zero results,6764

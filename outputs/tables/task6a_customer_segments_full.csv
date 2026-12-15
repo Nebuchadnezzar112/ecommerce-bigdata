@@ -1,0 +1,4807 @@
+customer_id,recency_days,frequency,monetary_UGX,segment_name
+C01843,43,13,1584400.0,Champions (VIP)
+C01947,573,9,1526000.0,Lost / churned
+C01853,506,5,704000.0,Lost / churned
+C04248,5,10,2124000.0,Champions (VIP)
+C00460,17,12,3632300.0,Champions (VIP)
+C03054,3,12,4252750.0,Champions (VIP)
+C01792,6,8,1257500.0,Loyal regulars
+C01806,7,42,8081500.0,Champions (VIP)
+C04805,8,29,6596500.0,Champions (VIP)
+C03059,52,17,3882500.0,Champions (VIP)
+C04036,356,10,1584500.0,Lost / churned
+C00186,77,12,3426000.0,Champions (VIP)
+C01412,1,22,5361750.0,Champions (VIP)
+C00918,8,22,6292100.0,Champions (VIP)
+C03008,15,30,7132150.0,Champions (VIP)
+C00291,3,8,2299000.0,Champions (VIP)
+C00179,87,5,1239000.0,Loyal regulars
+C00650,14,10,1596000.0,Champions (VIP)
+C01543,49,19,3795000.0,Champions (VIP)
+C00025,2,26,8690100.0,Champions (VIP)
+C04549,42,8,1813650.0,Loyal regulars
+C02196,18,14,2874800.0,Champions (VIP)
+C03052,17,25,7269450.0,Champions (VIP)
+C04527,99,8,1091400.0,Loyal regulars
+C00349,60,16,4344600.0,Champions (VIP)
+C00726,4,33,9184150.0,Champions (VIP)
+C00566,15,24,8789700.0,Champions (VIP)
+C01171,55,5,621450.0,Loyal regulars
+C01636,32,9,3004800.0,Champions (VIP)
+C01271,44,8,905000.0,Loyal regulars
+C04162,126,14,1985500.0,Champions (VIP)
+C04913,22,24,6727950.0,Champions (VIP)
+C00725,306,1,197000.0,Occasional / new
+C02150,294,5,512000.0,Lost / churned
+C04024,10,26,6624400.0,Champions (VIP)
+C03178,293,3,425000.0,Lost / churned
+C00220,4,11,2003000.0,Champions (VIP)
+C03138,73,5,263000.0,Loyal regulars
+C00742,28,15,3577000.0,Champions (VIP)
+C01490,3,14,1975500.0,Champions (VIP)
+C00683,6,5,1540000.0,Loyal regulars
+C01648,204,3,306000.0,Occasional / new
+C00201,71,4,577000.0,Loyal regulars
+C00088,67,15,2134000.0,Champions (VIP)
+C02241,26,11,2954000.0,Champions (VIP)
+C00927,17,12,2723000.0,Champions (VIP)
+C01252,2,28,7789600.0,Champions (VIP)
+C02224,202,4,705000.0,Loyal regulars
+C03477,39,20,5197000.0,Champions (VIP)
+C03926,59,7,771000.0,Loyal regulars
+C02209,47,4,1338000.0,Loyal regulars
+C04218,32,11,2136600.0,Champions (VIP)
+C01814,74,17,5762500.0,Champions (VIP)
+C04392,21,8,1508000.0,Loyal regulars
+C00541,3,10,1297050.0,Champions (VIP)
+C01743,569,4,282000.0,Lost / churned
+C01394,6,30,9447200.0,Champions (VIP)
+C04444,32,17,3015000.0,Champions (VIP)
+C04463,75,15,4589000.0,Champions (VIP)
+C01445,7,12,1950000.0,Champions (VIP)
+C00345,3,14,2417250.0,Champions (VIP)
+C00810,46,10,1762000.0,Champions (VIP)
+C03941,2,8,1342600.0,Loyal regulars
+C02141,3,30,7238850.0,Champions (VIP)
+C00681,216,7,1211000.0,Loyal regulars
+C00341,269,5,422550.0,Lost / churned
+C01071,16,7,1194000.0,Loyal regulars
+C03323,34,9,2084250.0,Champions (VIP)
+C03806,322,1,18000.0,Occasional / new
+C02907,2,27,8276950.0,Champions (VIP)
+C02517,80,14,2275400.0,Champions (VIP)
+C00480,75,9,3061000.0,Champions (VIP)
+C03565,76,7,1022000.0,Loyal regulars
+C00618,3,14,1540650.0,Champions (VIP)
+C04801,25,8,1057000.0,Loyal regulars
+C02988,287,5,363000.0,Lost / churned
+C04477,31,10,1546000.0,Champions (VIP)
+C04470,272,1,730000.0,Lost / churned
+C02609,22,4,760000.0,Loyal regulars
+C01734,102,8,1342000.0,Loyal regulars
+C04688,2,14,5233000.0,Champions (VIP)
+C00445,1,21,6308000.0,Champions (VIP)
+C04558,37,9,1713000.0,Champions (VIP)
+C01562,2,14,2592000.0,Champions (VIP)
+C02333,12,26,7263200.0,Champions (VIP)
+C03577,2,5,735000.0,Loyal regulars
+C00159,45,6,1735000.0,Loyal regulars
+C03244,40,13,1351650.0,Champions (VIP)
+C02236,81,5,844750.0,Loyal regulars
+C03147,3,32,8875700.0,Champions (VIP)
+C00235,3,27,6059650.0,Champions (VIP)
+C03127,21,10,784000.0,Loyal regulars
+C01620,94,7,1194500.0,Loyal regulars
+C04371,37,13,2475000.0,Champions (VIP)
+C01085,66,6,1028000.0,Loyal regulars
+C01221,153,2,342000.0,Occasional / new
+C02715,3,14,2904500.0,Champions (VIP)
+C04841,80,6,1064000.0,Loyal regulars
+C01257,3,10,1738250.0,Champions (VIP)
+C02336,24,19,3253000.0,Champions (VIP)
+C03335,7,13,3538500.0,Champions (VIP)
+C04838,59,5,811000.0,Loyal regulars
+C01883,42,10,2099000.0,Champions (VIP)
+C00963,4,3,311250.0,Loyal regulars
+C00049,109,6,592000.0,Loyal regulars
+C00152,105,2,128000.0,Occasional / new
+C02820,85,3,643000.0,Loyal regulars
+C01354,14,7,841000.0,Loyal regulars
+C01422,20,29,10006500.0,Champions (VIP)
+C03071,28,6,2121000.0,Loyal regulars
+C02319,2,14,2581000.0,Champions (VIP)
+C02561,2,5,947500.0,Loyal regulars
+C00589,68,3,385000.0,Loyal regulars
+C00637,65,5,598000.0,Loyal regulars
+C03545,59,1,57000.0,Occasional / new
+C00192,56,4,1171000.0,Loyal regulars
+C02572,24,9,1796000.0,Champions (VIP)
+C00526,28,6,965000.0,Loyal regulars
+C04339,14,6,1267000.0,Loyal regulars
+C00510,22,14,1676000.0,Champions (VIP)
+C01687,41,12,3400000.0,Champions (VIP)
+C03677,208,2,195000.0,Occasional / new
+C03639,45,11,1955000.0,Champions (VIP)
+C02508,7,9,2128000.0,Champions (VIP)
+C01684,2,14,1567250.0,Champions (VIP)
+C01791,29,6,686000.0,Loyal regulars
+C00474,171,3,155000.0,Occasional / new
+C04609,16,16,6263000.0,Champions (VIP)
+C02935,72,12,2199000.0,Champions (VIP)
+C04957,46,6,939000.0,Loyal regulars
+C01157,26,9,1741000.0,Champions (VIP)
+C03298,69,7,1397000.0,Loyal regulars
+C01290,2,14,3062000.0,Champions (VIP)
+C02407,45,15,3459000.0,Champions (VIP)
+C03669,32,3,744000.0,Loyal regulars
+C04265,29,5,767000.0,Loyal regulars
+C03976,47,3,125000.0,Occasional / new
+C03064,30,5,786000.0,Loyal regulars
+C01929,25,6,2090500.0,Loyal regulars
+C02152,22,12,1278000.0,Champions (VIP)
+C03505,7,19,2202000.0,Champions (VIP)
+C04104,11,13,4167000.0,Champions (VIP)
+C03933,10,18,2704000.0,Champions (VIP)
+C01014,121,3,334000.0,Occasional / new
+C04689,34,5,2654000.0,Loyal regulars
+C00795,9,18,6670000.0,Champions (VIP)
+C04461,1,12,3663000.0,Champions (VIP)
+C03369,102,2,276000.0,Occasional / new
+C00317,8,10,3557000.0,Champions (VIP)
+C03325,19,4,586000.0,Loyal regulars
+C00518,105,7,2015000.0,Loyal regulars
+C02463,499,3,1018000.0,Lost / churned
+C04172,467,4,708000.0,Lost / churned
+C03262,23,14,2616000.0,Champions (VIP)
+C03091,379,8,1340000.0,Lost / churned
+C00752,49,8,1168000.0,Loyal regulars
+C00603,87,8,1219500.0,Loyal regulars
+C02761,30,11,2865000.0,Champions (VIP)
+C03366,93,22,6732000.0,Champions (VIP)
+C02635,263,7,1642000.0,Lost / churned
+C04827,10,23,7752000.0,Champions (VIP)
+C02151,452,3,309000.0,Lost / churned
+C03227,335,8,1260700.0,Lost / churned
+C02696,84,9,2639000.0,Champions (VIP)
+C04702,3,24,7398000.0,Champions (VIP)
+C03174,7,2,341000.0,Occasional / new
+C00636,22,7,1675000.0,Loyal regulars
+C00862,262,2,698000.0,Lost / churned
+C00114,395,4,1220000.0,Lost / churned
+C04359,204,5,432600.0,Loyal regulars
+C03011,35,11,2462450.0,Champions (VIP)
+C03920,229,5,1087500.0,Loyal regulars
+C02664,191,12,2949500.0,Champions (VIP)
+C01337,364,3,810000.0,Lost / churned
+C03835,11,8,1700000.0,Loyal regulars
+C00959,139,8,1450000.0,Loyal regulars
+C04584,70,9,940250.0,Loyal regulars
+C01613,37,23,6936700.0,Champions (VIP)
+C04376,160,6,1681000.0,Loyal regulars
+C03187,6,9,1570000.0,Champions (VIP)
+C02772,88,5,378000.0,Loyal regulars
+C01658,216,3,413000.0,Occasional / new
+C02767,33,15,3231350.0,Champions (VIP)
+C00030,215,12,1493450.0,Champions (VIP)
+C00690,168,11,2242350.0,Champions (VIP)
+C04718,24,15,2649200.0,Champions (VIP)
+C00104,12,10,1345250.0,Champions (VIP)
+C04407,9,9,1241000.0,Loyal regulars
+C03756,16,20,4328300.0,Champions (VIP)
+C02231,579,9,1690000.0,Lost / churned
+C02448,574,8,1503000.0,Lost / churned
+C01428,422,3,695000.0,Lost / churned
+C00163,415,8,725000.0,Lost / churned
+C01018,472,7,1793000.0,Lost / churned
+C02562,25,21,6818900.0,Champions (VIP)
+C02972,376,6,1210000.0,Lost / churned
+C01683,73,11,2420000.0,Champions (VIP)
+C00831,34,9,2276000.0,Champions (VIP)
+C04211,51,13,2225300.0,Champions (VIP)
+C02031,334,3,489700.0,Lost / churned
+C02773,31,4,616000.0,Loyal regulars
+C00987,52,17,7843000.0,Champions (VIP)
+C01816,5,9,1446250.0,Champions (VIP)
+C03991,59,6,1222000.0,Loyal regulars
+C01502,159,2,485000.0,Occasional / new
+C02306,5,10,2796000.0,Champions (VIP)
+C02016,43,12,4490000.0,Champions (VIP)
+C02307,151,2,170000.0,Occasional / new
+C04934,34,11,2006000.0,Champions (VIP)
+C04937,44,3,425000.0,Loyal regulars
+C01240,18,9,949000.0,Loyal regulars
+C04974,14,9,2474000.0,Champions (VIP)
+C03608,213,1,145000.0,Occasional / new
+C03134,23,9,2712000.0,Champions (VIP)
+C03745,101,4,911000.0,Loyal regulars
+C02358,185,3,312000.0,Occasional / new
+C02967,50,7,1846000.0,Loyal regulars
+C00921,28,12,2425000.0,Champions (VIP)
+C04369,72,5,518000.0,Loyal regulars
+C02985,68,8,1301000.0,Loyal regulars
+C04880,107,6,1334000.0,Loyal regulars
+C02247,36,7,800000.0,Loyal regulars
+C01682,121,1,6000.0,Occasional / new
+C00507,11,28,6709900.0,Champions (VIP)
+C00916,5,3,495000.0,Loyal regulars
+C02436,109,9,2002000.0,Champions (VIP)
+C03292,17,9,1933000.0,Champions (VIP)
+C04768,24,4,1136000.0,Loyal regulars
+C01462,88,5,494000.0,Loyal regulars
+C01830,105,2,301000.0,Occasional / new
+C02074,55,10,2048000.0,Champions (VIP)
+C04883,4,13,2852900.0,Champions (VIP)
+C00781,90,6,1803000.0,Loyal regulars
+C02787,7,23,4578000.0,Champions (VIP)
+C04361,66,2,358000.0,Occasional / new
+C01667,50,4,1022000.0,Loyal regulars
+C03098,59,5,1033000.0,Loyal regulars
+C01890,28,7,1405000.0,Loyal regulars
+C01789,15,5,837000.0,Loyal regulars
+C00520,26,13,1649950.0,Champions (VIP)
+C01091,41,7,1669000.0,Loyal regulars
+C01871,30,7,893000.0,Loyal regulars
+C02516,73,11,2182000.0,Champions (VIP)
+C00519,132,6,790000.0,Loyal regulars
+C00490,11,7,3171000.0,Champions (VIP)
+C00400,68,10,2284000.0,Champions (VIP)
+C02330,53,2,219000.0,Occasional / new
+C04631,13,9,1487000.0,Champions (VIP)
+C03451,10,9,2387000.0,Champions (VIP)
+C00056,15,25,7263250.0,Champions (VIP)
+C03672,28,11,3492000.0,Champions (VIP)
+C03043,47,4,483000.0,Loyal regulars
+C00062,112,5,770000.0,Loyal regulars
+C03297,3,9,2440000.0,Champions (VIP)
+C03319,33,6,660000.0,Loyal regulars
+C03917,32,3,392000.0,Loyal regulars
+C04088,43,4,205000.0,Occasional / new
+C04510,6,7,2952000.0,Champions (VIP)
+C00188,6,8,1871000.0,Champions (VIP)
+C02599,9,4,550000.0,Loyal regulars
+C02735,2,10,3954800.0,Champions (VIP)
+C00790,21,10,2999000.0,Champions (VIP)
+C00813,93,3,115000.0,Occasional / new
+C03129,133,9,2184100.0,Champions (VIP)
+C02844,42,5,466000.0,Loyal regulars
+C03239,2,14,2697500.0,Champions (VIP)
+C00550,130,4,1115000.0,Loyal regulars
+C04513,18,17,3918500.0,Champions (VIP)
+C00094,555,5,415000.0,Lost / churned
+C04222,156,13,1794000.0,Champions (VIP)
+C03182,366,5,1020000.0,Lost / churned
+C00394,464,5,577000.0,Lost / churned
+C00525,195,7,1347700.0,Loyal regulars
+C00253,371,5,822000.0,Lost / churned
+C04692,134,2,238000.0,Occasional / new
+C00865,95,10,1414000.0,Champions (VIP)
+C03877,72,13,1810700.0,Champions (VIP)
+C00682,186,4,679000.0,Loyal regulars
+C04996,256,8,2803650.0,Loyal regulars
+C03348,10,9,1955000.0,Champions (VIP)
+C03523,63,11,2416750.0,Champions (VIP)
+C01720,30,9,1948750.0,Champions (VIP)
+C03847,267,1,175000.0,Occasional / new
+C02553,4,5,1622500.0,Loyal regulars
+C00644,34,7,2070000.0,Loyal regulars
+C03464,15,4,211000.0,Occasional / new
+C01660,41,3,228000.0,Occasional / new
+C00904,9,24,9300000.0,Champions (VIP)
+C01274,550,1,12000.0,Lost / churned
+C00169,508,7,1125000.0,Lost / churned
+C02894,399,11,1725000.0,Lost / churned
+C02652,20,23,5873000.0,Champions (VIP)
+C02811,307,7,559600.0,Lost / churned
+C02487,297,6,766000.0,Lost / churned
+C01402,95,6,1579000.0,Loyal regulars
+C03358,119,5,622000.0,Loyal regulars
+C02638,161,7,670000.0,Loyal regulars
+C01839,192,7,510000.0,Loyal regulars
+C01833,226,2,259000.0,Occasional / new
+C03088,26,4,417000.0,Loyal regulars
+C03474,10,12,963200.0,Champions (VIP)
+C04188,29,13,3585000.0,Champions (VIP)
+C00166,35,6,1808000.0,Loyal regulars
+C04348,31,4,229000.0,Occasional / new
+C03594,51,13,2597500.0,Champions (VIP)
+C02258,8,9,1652000.0,Champions (VIP)
+C04795,4,16,2872000.0,Champions (VIP)
+C01429,115,5,545000.0,Loyal regulars
+C04445,14,6,1055000.0,Loyal regulars
+C00297,51,4,489000.0,Loyal regulars
+C00373,93,4,926000.0,Loyal regulars
+C02994,43,2,126000.0,Occasional / new
+C00653,35,4,621000.0,Loyal regulars
+C01632,181,2,513000.0,Occasional / new
+C04754,24,13,2900500.0,Champions (VIP)
+C00899,43,5,511000.0,Loyal regulars
+C03723,27,4,296000.0,Loyal regulars
+C03257,108,7,3427000.0,Champions (VIP)
+C01756,3,11,2501700.0,Champions (VIP)
+C00338,59,8,1351000.0,Loyal regulars
+C00971,16,10,2746000.0,Champions (VIP)
+C00787,13,10,1154000.0,Loyal regulars
+C00667,4,5,395000.0,Loyal regulars
+C01810,4,3,190300.0,Occasional / new
+C04664,7,8,1221500.0,Loyal regulars
+C03670,80,6,303750.0,Loyal regulars
+C03193,61,5,643000.0,Loyal regulars
+C00242,20,6,484500.0,Loyal regulars
+C00678,3,7,1183000.0,Loyal regulars
+C03056,63,3,330000.0,Occasional / new
+C02656,442,5,669000.0,Lost / churned
+C03063,574,1,9000.0,Lost / churned
+C04085,209,3,650000.0,Loyal regulars
+C02445,328,8,1210100.0,Lost / churned
+C03135,303,8,735950.0,Lost / churned
+C03632,20,20,4793000.0,Champions (VIP)
+C00629,359,4,5553000.0,Lost / churned
+C04825,400,2,298000.0,Lost / churned
+C00274,33,6,692000.0,Loyal regulars
+C03466,131,3,655000.0,Loyal regulars
+C00928,357,3,556600.0,Lost / churned
+C04503,245,7,1142300.0,Lost / churned
+C03279,53,11,2304250.0,Champions (VIP)
+C03988,4,7,1044000.0,Loyal regulars
+C04541,32,9,1729000.0,Champions (VIP)
+C03228,23,5,862100.0,Loyal regulars
+C00564,38,14,3957000.0,Champions (VIP)
+C03783,134,4,680500.0,Loyal regulars
+C01676,177,3,654500.0,Loyal regulars
+C01941,108,3,444000.0,Loyal regulars
+C04058,233,4,920000.0,Lost / churned
+C01220,23,11,1915000.0,Champions (VIP)
+C02309,45,5,1133000.0,Loyal regulars
+C00018,144,2,433000.0,Occasional / new
+C02036,161,3,1245000.0,Loyal regulars
+C01307,18,5,601000.0,Loyal regulars
+C04591,7,5,1027000.0,Loyal regulars
+C03171,119,2,269000.0,Occasional / new
+C04720,1,7,859000.0,Loyal regulars
+C02613,146,4,796000.0,Loyal regulars
+C04492,61,6,1705000.0,Loyal regulars
+C02507,44,5,625000.0,Loyal regulars
+C04220,59,1,162000.0,Occasional / new
+C00284,3,13,1452500.0,Champions (VIP)
+C04554,8,12,1940000.0,Champions (VIP)
+C00246,49,7,2098000.0,Loyal regulars
+C03891,145,8,1775000.0,Loyal regulars
+C02501,48,5,1386000.0,Loyal regulars
+C02846,155,2,212000.0,Occasional / new
+C04895,150,1,36000.0,Occasional / new
+C04330,136,4,206000.0,Occasional / new
+C03704,123,1,530000.0,Occasional / new
+C02044,28,8,962000.0,Loyal regulars
+C04122,116,1,114000.0,Occasional / new
+C00768,105,6,790200.0,Loyal regulars
+C01375,65,4,547000.0,Loyal regulars
+C03294,1,11,2355000.0,Champions (VIP)
+C04491,40,2,490000.0,Occasional / new
+C00872,13,4,260000.0,Loyal regulars
+C01928,9,3,448600.0,Loyal regulars
+C01449,1,4,546750.0,Loyal regulars
+C01855,1,16,4505000.0,Champions (VIP)
+C03656,10,3,107000.0,Occasional / new
+C04351,210,5,252000.0,Occasional / new
+C01942,38,3,191000.0,Occasional / new
+C02683,45,9,1886000.0,Champions (VIP)
+C02077,465,3,757000.0,Lost / churned
+C01016,79,3,525000.0,Loyal regulars
+C03885,165,9,2333500.0,Champions (VIP)
+C00382,1,4,492000.0,Loyal regulars
+C01052,38,4,554000.0,Loyal regulars
+C04574,60,6,1076000.0,Loyal regulars
+C01092,475,5,808000.0,Lost / churned
+C01005,104,4,1943000.0,Loyal regulars
+C00553,32,4,383000.0,Loyal regulars
+C00922,7,4,710000.0,Loyal regulars
+C00026,40,13,1975000.0,Champions (VIP)
+C03170,8,4,629000.0,Loyal regulars
+C00638,147,6,801600.0,Loyal regulars
+C04706,3,6,478300.0,Loyal regulars
+C01426,52,4,428000.0,Loyal regulars
+C03181,119,4,703000.0,Loyal regulars
+C03382,109,1,24000.0,Occasional / new
+C04452,104,8,1453000.0,Loyal regulars
+C02273,43,3,421000.0,Loyal regulars
+C01750,46,2,281000.0,Occasional / new
+C02565,58,4,617000.0,Loyal regulars
+C04345,3,5,457950.0,Loyal regulars
+C03777,205,7,1351000.0,Loyal regulars
+C02645,114,6,1410000.0,Loyal regulars
+C02595,72,8,2579000.0,Champions (VIP)
+C02600,115,2,86000.0,Occasional / new
+C04315,58,2,208000.0,Occasional / new
+C01579,6,1,69000.0,Occasional / new
+C04696,4,3,675000.0,Loyal regulars
+C01114,2,1,80400.0,Occasional / new
+C02111,473,3,376000.0,Lost / churned
+C01042,265,6,953000.0,Lost / churned
+C00707,11,4,1005500.0,Loyal regulars
+C04709,343,5,696950.0,Lost / churned
+C03240,308,2,450000.0,Lost / churned
+C04164,61,14,1950250.0,Champions (VIP)
+C00366,267,1,439000.0,Occasional / new
+C01436,48,2,233000.0,Occasional / new
+C04160,153,4,635000.0,Loyal regulars
+C02620,80,4,425000.0,Loyal regulars
+C01826,340,1,69450.0,Occasional / new
+C02495,302,2,975000.0,Lost / churned
+C02733,4,4,1047500.0,Loyal regulars
+C01224,89,6,1804000.0,Loyal regulars
+C04730,1,7,1478000.0,Loyal regulars
+C04046,189,2,102000.0,Occasional / new
+C01138,72,5,690650.0,Loyal regulars
+C02543,4,10,895900.0,Loyal regulars
+C04472,148,4,575000.0,Loyal regulars
+C00772,113,1,210000.0,Occasional / new
+C02943,71,3,518000.0,Loyal regulars
+C03522,13,4,820000.0,Loyal regulars
+C03643,29,3,318000.0,Occasional / new
+C03517,84,3,555000.0,Loyal regulars
+C04850,55,12,2913000.0,Champions (VIP)
+C00929,156,1,193000.0,Occasional / new
+C02992,4,6,3334000.0,Champions (VIP)
+C01433,74,4,601000.0,Loyal regulars
+C03698,74,5,628000.0,Loyal regulars
+C00942,113,1,110000.0,Occasional / new
+C04856,49,3,806000.0,Loyal regulars
+C04043,101,2,132000.0,Occasional / new
+C03364,69,4,576000.0,Loyal regulars
+C04437,22,4,1062000.0,Loyal regulars
+C03200,6,2,326000.0,Occasional / new
+C00509,2,7,2146650.0,Loyal regulars
+C02392,121,4,593200.0,Loyal regulars
+C00511,234,3,385100.0,Lost / churned
+C03146,124,5,2020500.0,Loyal regulars
+C04417,319,6,557950.0,Lost / churned
+C03224,65,6,519250.0,Loyal regulars
+C04325,287,3,538900.0,Lost / churned
+C02478,299,2,98000.0,Occasional / new
+C04340,121,4,353000.0,Loyal regulars
+C01832,39,2,1071000.0,Loyal regulars
+C00346,15,3,573000.0,Loyal regulars
+C01177,50,5,689000.0,Loyal regulars
+C03489,105,2,129000.0,Occasional / new
+C03775,4,5,1716000.0,Loyal regulars
+C01574,17,3,315000.0,Occasional / new
+C02165,36,3,511000.0,Loyal regulars
+C03947,30,3,1244000.0,Loyal regulars
+C02921,22,7,1097000.0,Loyal regulars
+C03532,40,8,853000.0,Loyal regulars
+C02117,2,5,555500.0,Loyal regulars
+C00175,80,4,963000.0,Loyal regulars
+C03955,258,3,95000.0,Occasional / new
+C04062,426,4,629000.0,Lost / churned
+C02978,27,4,674200.0,Loyal regulars
+C03085,251,3,375000.0,Lost / churned
+C01210,249,4,520400.0,Lost / churned
+C00283,15,5,792000.0,Loyal regulars
+C00545,312,2,211000.0,Lost / churned
+C04322,42,3,300000.0,Occasional / new
+C00687,161,1,134000.0,Occasional / new
+C03660,125,2,260000.0,Occasional / new
+C00940,100,1,105000.0,Occasional / new
+C04399,94,1,73000.0,Occasional / new
+C01815,30,2,74000.0,Occasional / new
+C04904,41,2,313000.0,Occasional / new
+C03985,4,3,859000.0,Loyal regulars
+C01335,29,7,771000.0,Loyal regulars
+C02012,26,3,580000.0,Loyal regulars
+C03916,71,5,1025000.0,Loyal regulars
+C00221,109,2,88000.0,Occasional / new
+C02148,98,8,774000.0,Loyal regulars
+C03687,163,3,110000.0,Occasional / new
+C00305,74,1,36000.0,Occasional / new
+C04011,51,6,432000.0,Loyal regulars
+C00938,18,4,847000.0,Loyal regulars
+C02360,33,5,812000.0,Loyal regulars
+C04579,185,1,28000.0,Occasional / new
+C00562,117,3,1103000.0,Loyal regulars
+C01416,122,4,492000.0,Loyal regulars
+C00931,17,5,1361000.0,Loyal regulars
+C04678,441,3,261000.0,Lost / churned
+C03754,62,4,1007000.0,Loyal regulars
+C02049,458,1,210000.0,Lost / churned
+C02878,17,3,319000.0,Loyal regulars
+C01414,96,2,395700.0,Occasional / new
+C02127,36,3,815000.0,Loyal regulars
+C02845,11,1,66000.0,Occasional / new
+C00211,144,3,357000.0,Occasional / new
+C00418,83,7,1786000.0,Loyal regulars
+C04099,17,3,308000.0,Occasional / new
+C04822,186,1,210000.0,Occasional / new
+C02522,123,2,182000.0,Occasional / new
+C01959,111,4,643000.0,Loyal regulars
+C03743,86,3,397000.0,Occasional / new
+C02677,580,2,518000.0,Lost / churned
+C00557,589,1,220000.0,Lost / churned
+C03697,406,5,1725000.0,Lost / churned
+C00423,80,3,566000.0,Loyal regulars
+C01722,193,1,48000.0,Occasional / new
+C00441,4,3,232800.0,Occasional / new
+C04617,1,1,150000.0,Occasional / new
+C02523,332,1,192000.0,Lost / churned
+C00126,72,2,98000.0,Occasional / new
+C00286,57,3,322000.0,Occasional / new
+C03161,52,2,263000.0,Occasional / new
+C04328,80,2,275000.0,Occasional / new
+C02119,213,3,265000.0,Occasional / new
+C01937,194,3,1165000.0,Loyal regulars
+C00105,151,1,70000.0,Occasional / new
+C02849,54,1,322000.0,Occasional / new
+C04086,20,1,75000.0,Occasional / new
+C04262,5,4,313000.0,Loyal regulars
+C01365,180,2,183000.0,Occasional / new
+C04645,458,2,117000.0,Lost / churned
+C03346,377,2,130000.0,Lost / churned
+C02472,28,7,1545000.0,Loyal regulars
+C00912,161,2,260000.0,Occasional / new
+C01233,52,1,70000.0,Occasional / new
+C00336,199,1,70000.0,Occasional / new
+C01955,38,6,476000.0,Loyal regulars
+C04247,143,2,201000.0,Occasional / new
+C04544,94,2,396500.0,Occasional / new
+C01922,182,3,386000.0,Occasional / new
+C02202,2,8,2291000.0,Champions (VIP)
+C02555,46,5,262000.0,Loyal regulars
+C00856,203,2,312000.0,Occasional / new
+C03666,118,1,359000.0,Occasional / new
+C00045,233,1,235000.0,Occasional / new
+C01666,336,1,22950.0,Occasional / new
+C02370,631,2,340000.0,Lost / churned
+C02069,87,1,110000.0,Occasional / new
+C00010,5,1,110000.0,Occasional / new
+C04620,106,1,455000.0,Occasional / new
+C03763,122,3,223000.0,Occasional / new
+C01165,24,1,116000.0,Occasional / new
+C01258,212,1,72000.0,Occasional / new
+C03592,1,1,70000.0,Occasional / new
+C01066,200,2,60000.0,Occasional / new
+C04008,115,1,30000.0,Occasional / new
+C02057,87,1,80000.0,Occasional / new
+C04741,48,1,86000.0,Occasional / new
+C01478,109,1,6000.0,Occasional / new
+C01924,219,1,170000.0,Occasional / new
+C04923,143,1,65000.0,Occasional / new
+C04772,69,1,185000.0,Occasional / new
+C04260,32,2,273000.0,Occasional / new
+C03938,514,1,35000.0,Lost / churned
+C01781,190,1,35000.0,Occasional / new
+C03194,291,1,12000.0,Occasional / new
+C04025,78,1,65000.0,Occasional / new
+C02033,184,1,180000.0,Occasional / new
+C02347,13,5,183500.0,Loyal regulars
+C00290,163,7,957000.0,Loyal regulars
+C02766,43,5,792000.0,Loyal regulars
+C01863,21,6,776000.0,Loyal regulars
+C01281,22,5,974000.0,Loyal regulars
+C03438,16,6,1142000.0,Loyal regulars
+C01023,4,6,944750.0,Loyal regulars
+C03445,316,3,317100.0,Lost / churned
+C01261,84,4,1261000.0,Loyal regulars
+C01343,41,3,282000.0,Occasional / new
+C03442,408,1,18000.0,Occasional / new
+C00323,180,1,200000.0,Occasional / new
+C00374,91,2,140000.0,Occasional / new
+C03338,475,2,215000.0,Lost / churned
+C01062,334,1,300000.0,Lost / churned
+C01544,1,14,2862550.0,Champions (VIP)
+C01520,3,22,2951900.0,Champions (VIP)
+C04538,4,23,7324400.0,Champions (VIP)
+C00896,2,4,1111000.0,Loyal regulars
+C04347,473,7,2456000.0,Lost / churned
+C00206,357,5,1739500.0,Lost / churned
+C00730,3,30,13567000.0,Champions (VIP)
+C01584,2,35,11029400.0,Champions (VIP)
+C02325,2,34,9657350.0,Champions (VIP)
+C04239,2,9,1119400.0,Loyal regulars
+C04054,367,5,1173000.0,Lost / churned
+C04955,378,4,579000.0,Lost / churned
+C03280,3,32,13482900.0,Champions (VIP)
+C00698,504,2,246000.0,Lost / churned
+C00106,454,4,295000.0,Lost / churned
+C01377,51,6,1243000.0,Loyal regulars
+C02210,63,14,6877000.0,Champions (VIP)
+C01931,32,29,9292000.0,Champions (VIP)
+C01731,87,10,1217000.0,Loyal regulars
+C02858,60,25,5447250.0,Champions (VIP)
+C04192,12,25,7316000.0,Champions (VIP)
+C03549,393,7,1154000.0,Lost / churned
+C04665,35,12,1413900.0,Champions (VIP)
+C00057,11,26,9355100.0,Champions (VIP)
+C00558,4,25,5788600.0,Champions (VIP)
+C03588,115,7,1845000.0,Loyal regulars
+C02502,6,6,509000.0,Loyal regulars
+C02883,287,3,380400.0,Lost / churned
+C04949,167,3,349500.0,Occasional / new
+C03461,39,9,1105450.0,Loyal regulars
+C03862,44,26,9205000.0,Champions (VIP)
+C01640,354,3,866250.0,Lost / churned
+C00144,25,9,1428700.0,Loyal regulars
+C00965,29,5,2041000.0,Loyal regulars
+C01765,12,29,8292250.0,Champions (VIP)
+C01952,314,3,132000.0,Lost / churned
+C02203,10,16,3651000.0,Champions (VIP)
+C04940,37,8,1019750.0,Loyal regulars
+C00579,10,9,1787000.0,Champions (VIP)
+C01665,2,20,5676000.0,Champions (VIP)
+C01582,60,5,563000.0,Loyal regulars
+C03731,2,29,7089800.0,Champions (VIP)
+C04624,5,31,7310850.0,Champions (VIP)
+C01680,8,13,4710000.0,Champions (VIP)
+C04266,142,6,743000.0,Loyal regulars
+C02449,194,3,306000.0,Occasional / new
+C02905,63,6,384000.0,Loyal regulars
+C04307,158,8,1401250.0,Loyal regulars
+C00619,276,5,754000.0,Lost / churned
+C01619,463,3,421000.0,Lost / churned
+C04905,419,7,684000.0,Lost / churned
+C02689,460,2,142000.0,Lost / churned
+C01623,111,8,1920200.0,Loyal regulars
+C02386,3,31,10937650.0,Champions (VIP)
+C04382,50,18,4767750.0,Champions (VIP)
+C02114,100,6,989000.0,Loyal regulars
+C03226,64,29,5479400.0,Champions (VIP)
+C01223,360,7,1315000.0,Lost / churned
+C03737,242,4,515000.0,Lost / churned
+C02353,4,8,1371400.0,Loyal regulars
+C01324,116,7,893000.0,Loyal regulars
+C00599,2,33,5378100.0,Champions (VIP)
+C00167,352,4,884050.0,Lost / churned
+C03983,110,5,1798000.0,Loyal regulars
+C04432,33,9,1794000.0,Champions (VIP)
+C03696,8,17,2070000.0,Champions (VIP)
+C04509,8,14,2765000.0,Champions (VIP)
+C00412,44,8,2280000.0,Champions (VIP)
+C00623,297,6,1154000.0,Lost / churned
+C01576,32,9,1414000.0,Loyal regulars
+C01719,22,7,1567000.0,Loyal regulars
+C02986,26,4,902000.0,Loyal regulars
+C00915,194,3,519000.0,Occasional / new
+C03841,2,10,1785800.0,Champions (VIP)
+C01363,41,11,1935000.0,Champions (VIP)
+C02195,40,15,3868000.0,Champions (VIP)
+C01964,65,8,1702500.0,Loyal regulars
+C00462,224,5,747000.0,Loyal regulars
+C02650,32,26,7093600.0,Champions (VIP)
+C04636,29,17,4856050.0,Champions (VIP)
+C03216,168,7,989000.0,Loyal regulars
+C00464,18,6,357300.0,Loyal regulars
+C04633,1,4,681000.0,Loyal regulars
+C03155,5,13,1892000.0,Champions (VIP)
+C03949,179,8,984000.0,Loyal regulars
+C04304,118,5,538000.0,Loyal regulars
+C01827,72,5,814000.0,Loyal regulars
+C02361,9,26,5595000.0,Champions (VIP)
+C02397,27,18,2700000.0,Champions (VIP)
+C01093,3,13,2334200.0,Champions (VIP)
+C03153,164,4,402000.0,Loyal regulars
+C03537,21,25,7248500.0,Champions (VIP)
+C01821,48,5,726000.0,Loyal regulars
+C00096,8,16,2989500.0,Champions (VIP)
+C03387,12,15,3950000.0,Champions (VIP)
+C02924,24,29,11366950.0,Champions (VIP)
+C01459,6,8,1358000.0,Loyal regulars
+C01693,3,14,2841000.0,Champions (VIP)
+C01785,2,9,5491750.0,Champions (VIP)
+C03422,14,4,1345000.0,Loyal regulars
+C01469,6,12,1476000.0,Champions (VIP)
+C02279,118,3,160000.0,Occasional / new
+C01540,21,6,704000.0,Loyal regulars
+C04938,3,12,2236000.0,Champions (VIP)
+C01104,51,4,1181000.0,Loyal regulars
+C02380,13,9,1976000.0,Champions (VIP)
+C02005,94,3,285000.0,Occasional / new
+C04682,101,7,1182000.0,Loyal regulars
+C01435,100,8,1333450.0,Loyal regulars
+C02024,90,7,922600.0,Loyal regulars
+C01851,3,13,2611900.0,Champions (VIP)
+C04287,87,8,1927000.0,Loyal regulars
+C03703,81,5,455500.0,Loyal regulars
+C04915,10,13,1591000.0,Champions (VIP)
+C01918,4,4,1223000.0,Loyal regulars
+C04562,11,12,2898000.0,Champions (VIP)
+C00437,2,30,6193100.0,Champions (VIP)
+C02159,46,6,678000.0,Loyal regulars
+C01349,20,9,1784000.0,Champions (VIP)
+C01201,40,4,880000.0,Loyal regulars
+C03738,38,15,2797000.0,Champions (VIP)
+C04733,32,8,1122000.0,Loyal regulars
+C04190,5,11,1847000.0,Champions (VIP)
+C04185,41,4,262000.0,Loyal regulars
+C04420,3,8,1898000.0,Champions (VIP)
+C02514,18,9,2939200.0,Champions (VIP)
+C02144,10,14,2409000.0,Champions (VIP)
+C04520,2,6,1661000.0,Loyal regulars
+C04196,3,12,2074500.0,Champions (VIP)
+C01187,99,9,2932000.0,Champions (VIP)
+C03255,102,6,1319700.0,Loyal regulars
+C03302,18,6,589000.0,Loyal regulars
+C04044,6,21,3956100.0,Champions (VIP)
+C00467,18,11,2570000.0,Champions (VIP)
+C02701,16,5,976000.0,Loyal regulars
+C00310,29,17,5347500.0,Champions (VIP)
+C01690,45,18,7322000.0,Champions (VIP)
+C02837,132,9,980000.0,Loyal regulars
+C00882,149,1,105000.0,Occasional / new
+C02757,144,2,480000.0,Occasional / new
+C02942,24,37,9363450.0,Champions (VIP)
+C04529,21,12,5519000.0,Champions (VIP)
+C01029,1,13,2810800.0,Champions (VIP)
+C00361,5,19,3173000.0,Champions (VIP)
+C04060,80,6,629000.0,Loyal regulars
+C00783,30,6,768000.0,Loyal regulars
+C03030,3,15,4852100.0,Champions (VIP)
+C02918,96,2,221000.0,Occasional / new
+C01080,92,4,300000.0,Loyal regulars
+C03705,8,9,2820000.0,Champions (VIP)
+C04751,4,12,2290600.0,Champions (VIP)
+C03281,3,21,4152600.0,Champions (VIP)
+C04098,53,5,719000.0,Loyal regulars
+C04512,3,15,2428100.0,Champions (VIP)
+C01639,82,3,1084000.0,Loyal regulars
+C03124,5,7,784000.0,Loyal regulars
+C01200,45,6,1258000.0,Loyal regulars
+C03966,2,4,835000.0,Loyal regulars
+C01109,3,14,2667300.0,Champions (VIP)
+C02323,36,9,1002000.0,Loyal regulars
+C00832,5,35,11356500.0,Champions (VIP)
+C03188,48,3,560000.0,Loyal regulars
+C01996,45,2,330000.0,Occasional / new
+C03041,3,15,2816250.0,Champions (VIP)
+C03412,36,7,999000.0,Loyal regulars
+C03707,2,22,7647900.0,Champions (VIP)
+C03593,3,16,3400600.0,Champions (VIP)
+C03935,24,2,188000.0,Occasional / new
+C03818,2,8,1295600.0,Loyal regulars
+C03261,15,10,2200000.0,Champions (VIP)
+C03176,14,6,877000.0,Loyal regulars
+C04542,4,18,4764500.0,Champions (VIP)
+C03494,7,9,5049000.0,Champions (VIP)
+C02256,6,6,506000.0,Loyal regulars
+C01913,18,2,290000.0,Occasional / new
+C03446,17,9,1523000.0,Champions (VIP)
+C02537,4,14,3972500.0,Champions (VIP)
+C03897,7,7,1360000.0,Loyal regulars
+C01838,3,4,1041500.0,Loyal regulars
+C00826,14,5,998000.0,Loyal regulars
+C00593,145,3,315000.0,Occasional / new
+C00968,2,7,2632000.0,Champions (VIP)
+C04573,54,5,1134000.0,Loyal regulars
+C02188,16,6,942000.0,Loyal regulars
+C03371,1,15,2966000.0,Champions (VIP)
+C04277,528,6,683000.0,Lost / churned
+C01155,35,20,5288250.0,Champions (VIP)
+C03408,468,5,853000.0,Lost / churned
+C02026,44,14,2785700.0,Champions (VIP)
+C02297,11,5,1208000.0,Loyal regulars
+C02035,103,10,2925200.0,Champions (VIP)
+C00704,321,6,888000.0,Lost / churned
+C00565,8,5,476000.0,Loyal regulars
+C03157,22,7,1578000.0,Loyal regulars
+C02655,292,6,1438000.0,Lost / churned
+C03199,13,5,968800.0,Loyal regulars
+C03711,338,7,893900.0,Lost / churned
+C01797,31,15,5484000.0,Champions (VIP)
+C04548,86,6,1240500.0,Loyal regulars
+C02315,114,17,5298350.0,Champions (VIP)
+C00621,33,2,234000.0,Occasional / new
+C02095,4,32,10549200.0,Champions (VIP)
+C04908,152,8,551000.0,Loyal regulars
+C02294,2,16,2417550.0,Champions (VIP)
+C01371,47,15,2513800.0,Champions (VIP)
+C02647,537,4,599000.0,Lost / churned
+C01588,527,5,3175000.0,Lost / churned
+C02632,4,10,2632750.0,Champions (VIP)
+C03144,435,2,300000.0,Lost / churned
+C04131,62,6,585000.0,Loyal regulars
+C01886,300,7,568000.0,Lost / churned
+C00788,13,29,7198000.0,Champions (VIP)
+C03263,227,3,218000.0,Occasional / new
+C00390,399,6,643000.0,Lost / churned
+C02563,1,15,3593600.0,Champions (VIP)
+C04656,137,5,645250.0,Loyal regulars
+C03210,1,17,3225000.0,Champions (VIP)
+C00120,16,9,2541350.0,Champions (VIP)
+C02538,305,1,325000.0,Lost / churned
+C01047,154,6,2000000.0,Loyal regulars
+C02130,45,11,1659000.0,Champions (VIP)
+C02444,21,7,1542000.0,Loyal regulars
+C04714,4,14,4548900.0,Champions (VIP)
+C04306,66,15,3753000.0,Champions (VIP)
+C02948,264,5,1164000.0,Lost / churned
+C03792,130,4,505000.0,Loyal regulars
+C02092,275,3,332000.0,Lost / churned
+C04710,248,2,304000.0,Occasional / new
+C02443,254,1,54000.0,Occasional / new
+C03682,243,3,2495000.0,Lost / churned
+C03884,2,12,3139200.0,Champions (VIP)
+C03072,61,11,2433750.0,Champions (VIP)
+C02769,56,4,638000.0,Loyal regulars
+C01699,4,15,3018250.0,Champions (VIP)
+C00204,61,4,609000.0,Loyal regulars
+C04598,174,2,475000.0,Occasional / new
+C02625,29,5,1844000.0,Loyal regulars
+C04521,75,2,420000.0,Occasional / new
+C03953,26,3,448000.0,Loyal regulars
+C04798,7,10,2148000.0,Champions (VIP)
+C02549,5,28,9047000.0,Champions (VIP)
+C03277,3,3,407500.0,Loyal regulars
+C02368,84,9,3741000.0,Champions (VIP)
+C01748,120,1,80000.0,Occasional / new
+C03370,3,8,1946600.0,Champions (VIP)
+C00745,62,3,889000.0,Loyal regulars
+C04936,49,7,1202000.0,Loyal regulars
+C04169,4,7,1261800.0,Loyal regulars
+C03113,77,4,366000.0,Loyal regulars
+C03596,18,3,466000.0,Loyal regulars
+C02685,2,13,1487300.0,Champions (VIP)
+C03552,2,5,1220200.0,Loyal regulars
+C01341,4,5,1408000.0,Loyal regulars
+C03201,65,5,775000.0,Loyal regulars
+C00007,58,10,1657000.0,Champions (VIP)
+C03795,48,1,65000.0,Occasional / new
+C01275,47,2,138000.0,Occasional / new
+C02966,20,2,365000.0,Occasional / new
+C03233,36,13,2734250.0,Champions (VIP)
+C02792,10,17,3684000.0,Champions (VIP)
+C03125,2,5,1009400.0,Loyal regulars
+C01800,19,6,749000.0,Loyal regulars
+C03062,20,7,866500.0,Loyal regulars
+C04960,197,2,338000.0,Occasional / new
+C04629,173,2,286000.0,Occasional / new
+C04876,166,2,61000.0,Occasional / new
+C03655,1,9,1868000.0,Champions (VIP)
+C01757,77,8,1769500.0,Loyal regulars
+C01737,6,21,3125000.0,Champions (VIP)
+C02901,4,7,1749000.0,Loyal regulars
+C01775,8,14,3693000.0,Champions (VIP)
+C02288,10,16,2063000.0,Champions (VIP)
+C00379,1,13,3564750.0,Champions (VIP)
+C01798,79,2,433000.0,Occasional / new
+C01986,63,6,2051000.0,Loyal regulars
+C03828,64,3,238000.0,Occasional / new
+C00676,3,7,2128500.0,Loyal regulars
+C00958,44,1,110000.0,Occasional / new
+C01762,3,9,1331450.0,Loyal regulars
+C01912,28,14,1780500.0,Champions (VIP)
+C01943,2,17,3677750.0,Champions (VIP)
+C01994,4,5,464500.0,Loyal regulars
+C03143,14,11,2216500.0,Champions (VIP)
+C04595,2,8,1376750.0,Loyal regulars
+C03878,12,6,1261000.0,Loyal regulars
+C03733,16,5,754000.0,Loyal regulars
+C00493,5,17,5530000.0,Champions (VIP)
+C04786,139,2,82000.0,Occasional / new
+C02355,333,5,1059000.0,Lost / churned
+C02630,333,5,512000.0,Lost / churned
+C00727,103,10,2946000.0,Champions (VIP)
+C04246,480,2,188000.0,Lost / churned
+C01415,83,4,532000.0,Loyal regulars
+C03260,7,29,11115300.0,Champions (VIP)
+C02446,388,6,1216000.0,Lost / churned
+C02810,330,3,254000.0,Lost / churned
+C00022,2,3,293250.0,Occasional / new
+C03849,263,5,808500.0,Lost / churned
+C02285,48,16,2325600.0,Champions (VIP)
+C01845,45,7,1631000.0,Loyal regulars
+C03772,152,2,176950.0,Occasional / new
+C02560,219,2,260000.0,Occasional / new
+C02046,84,10,1926000.0,Champions (VIP)
+C01652,16,7,571000.0,Loyal regulars
+C02882,201,7,953000.0,Loyal regulars
+C03016,257,1,112000.0,Occasional / new
+C00719,54,2,135000.0,Occasional / new
+C00907,130,7,994000.0,Loyal regulars
+C01962,19,9,1340000.0,Loyal regulars
+C04138,61,5,1015200.0,Loyal regulars
+C04639,25,16,5961000.0,Champions (VIP)
+C01678,45,9,1222250.0,Loyal regulars
+C03117,407,3,555000.0,Lost / churned
+C01468,467,2,945000.0,Lost / churned
+C04681,425,2,305000.0,Lost / churned
+C04982,43,2,505000.0,Occasional / new
+C01232,27,8,660000.0,Loyal regulars
+C03520,213,4,349000.0,Occasional / new
+C01272,172,1,212000.0,Occasional / new
+C04372,44,3,247000.0,Occasional / new
+C01862,35,7,1288000.0,Loyal regulars
+C03709,159,4,538000.0,Loyal regulars
+C02066,155,6,795000.0,Loyal regulars
+C03598,34,25,4302300.0,Champions (VIP)
+C03781,59,8,2392000.0,Champions (VIP)
+C01877,5,10,2740000.0,Champions (VIP)
+C00252,97,8,1230000.0,Loyal regulars
+C03313,54,6,1025000.0,Loyal regulars
+C03620,72,4,368000.0,Loyal regulars
+C03225,82,2,976000.0,Loyal regulars
+C01447,80,5,410000.0,Loyal regulars
+C04925,80,1,145000.0,Occasional / new
+C00661,41,4,327000.0,Loyal regulars
+C00110,4,3,339000.0,Loyal regulars
+C02861,46,3,979000.0,Loyal regulars
+C00551,37,12,1916000.0,Champions (VIP)
+C04389,217,3,1021750.0,Loyal regulars
+C02485,7,6,999000.0,Loyal regulars
+C03998,138,5,1323000.0,Loyal regulars
+C01539,4,8,1011000.0,Loyal regulars
+C02544,86,3,345000.0,Occasional / new
+C01361,4,9,1635900.0,Champions (VIP)
+C01134,36,4,1007000.0,Loyal regulars
+C04917,40,11,3672000.0,Champions (VIP)
+C03166,6,12,3311000.0,Champions (VIP)
+C01828,17,9,2462800.0,Champions (VIP)
+C00884,8,2,105000.0,Occasional / new
+C03458,7,3,392000.0,Loyal regulars
+C00335,2,5,406000.0,Loyal regulars
+C03814,20,3,576000.0,Loyal regulars
+C00590,349,2,411700.0,Lost / churned
+C02205,215,3,526000.0,Occasional / new
+C01040,4,6,1190900.0,Loyal regulars
+C00353,543,7,1276000.0,Lost / churned
+C03332,288,2,664000.0,Lost / churned
+C01004,71,3,261000.0,Occasional / new
+C03640,17,4,594000.0,Loyal regulars
+C01933,16,7,543500.0,Loyal regulars
+C02310,11,5,1028000.0,Loyal regulars
+C02920,39,9,2656000.0,Champions (VIP)
+C03112,279,2,2635000.0,Lost / churned
+C00369,336,4,852000.0,Lost / churned
+C04308,66,5,933000.0,Loyal regulars
+C03036,493,4,1339000.0,Lost / churned
+C02570,487,5,1051000.0,Lost / churned
+C01907,319,5,852000.0,Lost / churned
+C04981,160,4,387500.0,Loyal regulars
+C00949,406,7,1586000.0,Lost / churned
+C01013,60,8,1473000.0,Loyal regulars
+C02003,32,2,400000.0,Occasional / new
+C00071,213,2,140000.0,Occasional / new
+C01111,81,5,304000.0,Loyal regulars
+C02164,209,3,475000.0,Occasional / new
+C01978,292,2,76000.0,Occasional / new
+C00825,158,5,516500.0,Loyal regulars
+C00680,160,3,392500.0,Occasional / new
+C03652,77,3,375000.0,Occasional / new
+C00046,50,5,576000.0,Loyal regulars
+C03499,78,4,362000.0,Loyal regulars
+C02679,76,9,1253000.0,Loyal regulars
+C02075,39,12,1661000.0,Champions (VIP)
+C03096,24,6,857000.0,Loyal regulars
+C03782,116,5,424000.0,Loyal regulars
+C02814,80,7,1870000.0,Loyal regulars
+C02720,7,5,840200.0,Loyal regulars
+C01119,36,4,930000.0,Loyal regulars
+C03664,4,11,1286250.0,Champions (VIP)
+C02321,73,2,230000.0,Occasional / new
+C03555,11,8,1796000.0,Champions (VIP)
+C00444,2,12,1405250.0,Champions (VIP)
+C04140,44,9,2322000.0,Champions (VIP)
+C01836,140,2,130000.0,Occasional / new
+C04070,66,6,1580000.0,Loyal regulars
+C04020,112,2,329000.0,Occasional / new
+C02180,2,3,990500.0,Loyal regulars
+C00405,39,3,383000.0,Loyal regulars
+C02925,32,4,1118000.0,Loyal regulars
+C04226,21,4,304000.0,Loyal regulars
+C00303,21,8,901000.0,Loyal regulars
+C04205,15,3,777000.0,Loyal regulars
+C01327,60,2,801000.0,Loyal regulars
+C02277,508,6,1391000.0,Lost / churned
+C00606,55,4,478000.0,Loyal regulars
+C01064,3,4,336000.0,Loyal regulars
+C04045,165,2,91000.0,Occasional / new
+C04323,205,4,342000.0,Occasional / new
+C04618,5,6,682000.0,Loyal regulars
+C04344,374,7,1713000.0,Lost / churned
+C04894,10,3,530000.0,Loyal regulars
+C02912,222,8,970100.0,Loyal regulars
+C02493,53,6,1522000.0,Loyal regulars
+C03836,6,3,229000.0,Occasional / new
+C02592,345,4,1404000.0,Lost / churned
+C02128,106,8,1484000.0,Loyal regulars
+C04640,151,2,360000.0,Occasional / new
+C00470,217,2,112000.0,Occasional / new
+C01179,183,2,150000.0,Occasional / new
+C01054,136,3,449000.0,Occasional / new
+C02001,40,4,327000.0,Loyal regulars
+C02853,27,5,470000.0,Loyal regulars
+C02017,96,3,407000.0,Occasional / new
+C04882,95,2,157250.0,Occasional / new
+C04396,82,2,228000.0,Occasional / new
+C03411,2,6,527000.0,Loyal regulars
+C01709,9,6,1005000.0,Loyal regulars
+C04672,41,5,787000.0,Loyal regulars
+C04039,51,17,2654000.0,Champions (VIP)
+C00053,3,7,1629000.0,Loyal regulars
+C04498,171,1,105000.0,Occasional / new
+C00773,134,1,192000.0,Occasional / new
+C04143,91,1,210000.0,Occasional / new
+C03989,10,3,937000.0,Loyal regulars
+C00173,41,2,310000.0,Occasional / new
+C04243,33,1,128000.0,Occasional / new
+C03553,4,9,1568000.0,Champions (VIP)
+C04830,24,4,884000.0,Loyal regulars
+C03060,5,4,333000.0,Loyal regulars
+C02880,123,1,430000.0,Occasional / new
+C01971,16,5,1027000.0,Loyal regulars
+C02067,43,4,658000.0,Loyal regulars
+C01130,378,1,71000.0,Lost / churned
+C04276,37,2,796250.0,Loyal regulars
+C03373,339,7,778700.0,Lost / churned
+C01597,27,4,694000.0,Loyal regulars
+C04998,199,4,1308000.0,Loyal regulars
+C01273,245,3,3558000.0,Lost / churned
+C02795,6,13,3536000.0,Champions (VIP)
+C00729,161,5,1090000.0,Loyal regulars
+C02509,455,2,187000.0,Lost / churned
+C01849,412,1,225000.0,Lost / churned
+C00451,330,5,413900.0,Lost / churned
+C01768,57,5,973000.0,Loyal regulars
+C04519,201,3,191000.0,Occasional / new
+C03066,218,11,837000.0,Loyal regulars
+C04961,186,3,456000.0,Occasional / new
+C01031,198,3,844000.0,Loyal regulars
+C03159,33,2,340000.0,Occasional / new
+C02669,72,6,963000.0,Loyal regulars
+C00594,12,6,1384000.0,Loyal regulars
+C01892,136,5,440000.0,Loyal regulars
+C01615,8,5,682900.0,Loyal regulars
+C01025,5,4,436000.0,Loyal regulars
+C04738,37,5,867000.0,Loyal regulars
+C01872,115,2,226000.0,Occasional / new
+C01293,36,5,585000.0,Loyal regulars
+C03101,49,3,245000.0,Occasional / new
+C03290,3,3,1930000.0,Loyal regulars
+C02068,33,3,362000.0,Loyal regulars
+C01409,106,4,582000.0,Loyal regulars
+C03904,114,2,307000.0,Occasional / new
+C03405,32,4,655000.0,Loyal regulars
+C01315,36,3,386000.0,Loyal regulars
+C03334,67,1,140000.0,Occasional / new
+C00612,37,1,100000.0,Occasional / new
+C02345,10,4,316000.0,Loyal regulars
+C01387,7,9,1582550.0,Champions (VIP)
+C00393,25,3,493000.0,Loyal regulars
+C04987,25,3,488000.0,Loyal regulars
+C01129,24,3,560000.0,Loyal regulars
+C01159,13,1,295000.0,Occasional / new
+C00946,423,6,773000.0,Lost / churned
+C04009,401,1,177000.0,Lost / churned
+C04553,33,7,668700.0,Loyal regulars
+C00078,459,1,250000.0,Lost / churned
+C03133,398,5,754000.0,Lost / churned
+C00455,335,1,53000.0,Occasional / new
+C03362,266,2,133000.0,Occasional / new
+C00547,221,3,488000.0,Occasional / new
+C02686,30,4,458000.0,Loyal regulars
+C02673,113,4,683000.0,Loyal regulars
+C01629,29,5,824000.0,Loyal regulars
+C01772,34,8,1352000.0,Loyal regulars
+C02887,79,5,1473000.0,Loyal regulars
+C01010,317,2,816000.0,Lost / churned
+C02631,158,4,652000.0,Loyal regulars
+C04951,194,2,194000.0,Occasional / new
+C04729,193,4,802000.0,Loyal regulars
+C00758,90,4,503000.0,Loyal regulars
+C00398,192,3,114250.0,Occasional / new
+C00009,176,2,143000.0,Occasional / new
+C00664,120,2,237000.0,Occasional / new
+C00709,117,1,93000.0,Occasional / new
+C03341,6,3,386000.0,Loyal regulars
+C04110,10,7,766000.0,Loyal regulars
+C04871,29,6,748000.0,Loyal regulars
+C01568,69,2,756000.0,Loyal regulars
+C03198,1,7,442000.0,Loyal regulars
+C02305,36,3,210000.0,Occasional / new
+C03340,19,5,349000.0,Loyal regulars
+C01192,475,6,965000.0,Lost / churned
+C04769,454,1,55000.0,Lost / churned
+C02529,299,1,205000.0,Occasional / new
+C00941,398,5,550000.0,Lost / churned
+C03511,230,2,148000.0,Occasional / new
+C00352,304,2,220200.0,Lost / churned
+C00549,167,1,140000.0,Occasional / new
+C02366,67,1,120000.0,Occasional / new
+C01908,7,3,251000.0,Occasional / new
+C03533,52,4,1255000.0,Loyal regulars
+C03137,317,4,341000.0,Lost / churned
+C04968,365,1,36000.0,Occasional / new
+C04793,23,3,565000.0,Loyal regulars
+C04114,27,8,659000.0,Loyal regulars
+C03204,177,2,460000.0,Occasional / new
+C02786,5,3,2789000.0,Loyal regulars
+C04797,128,1,28000.0,Occasional / new
+C03508,45,2,95000.0,Occasional / new
+C00037,2,3,126000.0,Occasional / new
+C03164,92,1,18000.0,Occasional / new
+C01216,85,4,602600.0,Loyal regulars
+C01302,49,4,567000.0,Loyal regulars
+C04807,391,2,184000.0,Lost / churned
+C02103,12,3,453000.0,Loyal regulars
+C00757,204,4,399000.0,Occasional / new
+C04851,170,1,60000.0,Occasional / new
+C00190,132,1,175000.0,Occasional / new
+C04586,188,5,934000.0,Loyal regulars
+C01975,35,3,394000.0,Loyal regulars
+C04176,46,2,135000.0,Occasional / new
+C03606,1,1,6000.0,Occasional / new
+C03354,113,3,150000.0,Occasional / new
+C04281,303,3,518000.0,Lost / churned
+C04286,15,4,409000.0,Loyal regulars
+C01501,113,4,699000.0,Loyal regulars
+C04355,97,6,454000.0,Loyal regulars
+C01059,4,3,468000.0,Loyal regulars
+C01812,4,5,711900.0,Loyal regulars
+C04963,7,5,827000.0,Loyal regulars
+C03506,294,3,561000.0,Lost / churned
+C04578,353,2,254500.0,Lost / churned
+C01288,63,3,931000.0,Loyal regulars
+C03077,163,1,52000.0,Occasional / new
+C00006,9,2,116000.0,Occasional / new
+C03974,2,4,422000.0,Loyal regulars
+C01587,24,2,370000.0,Occasional / new
+C04113,10,5,503000.0,Loyal regulars
+C03434,191,3,520000.0,Occasional / new
+C01028,17,6,598000.0,Loyal regulars
+C03811,51,3,232000.0,Occasional / new
+C00165,78,2,513000.0,Occasional / new
+C01417,126,2,750000.0,Loyal regulars
+C04865,1,2,138000.0,Occasional / new
+C00087,36,1,80000.0,Occasional / new
+C02262,513,3,234000.0,Lost / churned
+C03503,399,3,795000.0,Lost / churned
+C00348,33,4,487500.0,Loyal regulars
+C01746,280,1,70000.0,Occasional / new
+C02271,3,4,566750.0,Loyal regulars
+C03561,6,1,210000.0,Occasional / new
+C01239,169,2,920000.0,Loyal regulars
+C03051,3,2,214800.0,Occasional / new
+C02798,34,4,424000.0,Loyal regulars
+C01455,33,2,325000.0,Occasional / new
+C01571,238,3,281000.0,Occasional / new
+C02264,93,1,35000.0,Occasional / new
+C04561,4,1,18700.0,Occasional / new
+C03718,550,3,523000.0,Lost / churned
+C02755,64,3,339000.0,Occasional / new
+C00608,81,2,150000.0,Occasional / new
+C02623,301,2,275000.0,Lost / churned
+C04273,221,2,235000.0,Occasional / new
+C02342,77,1,95000.0,Occasional / new
+C04638,73,1,174000.0,Occasional / new
+C03268,319,2,92000.0,Occasional / new
+C03359,277,1,45000.0,Occasional / new
+C02571,101,1,65000.0,Occasional / new
+C00640,44,2,288000.0,Occasional / new
+C03724,201,1,475000.0,Occasional / new
+C01403,1,1,65000.0,Occasional / new
+C03376,347,1,650000.0,Lost / churned
+C02331,40,3,498000.0,Loyal regulars
+C00855,65,1,55000.0,Occasional / new
+C01621,3,2,312000.0,Occasional / new
+C00978,252,1,45000.0,Occasional / new
+C02423,333,1,100000.0,Occasional / new
+C02872,89,1,38000.0,Occasional / new
+C02960,155,1,210000.0,Occasional / new
+C01549,46,2,175000.0,Occasional / new
+C01388,256,1,18000.0,Occasional / new
+C01500,129,1,87000.0,Occasional / new
+C04292,127,1,88000.0,Occasional / new
+C00544,439,1,22000.0,Lost / churned
+C03392,310,1,12000.0,Occasional / new
+C04580,502,1,52000.0,Lost / churned
+C00236,262,1,75000.0,Occasional / new
+C02569,136,1,110000.0,Occasional / new
+C01708,113,1,90000.0,Occasional / new
+C01550,199,1,70000.0,Occasional / new
+C00665,74,1,85000.0,Occasional / new
+C02770,33,1,478000.0,Occasional / new
+C03568,165,1,291000.0,Occasional / new
+C03386,24,3,1685000.0,Loyal regulars
+C00977,38,1,30000.0,Occasional / new
+C03539,290,1,123000.0,Occasional / new
+C03676,88,1,90000.0,Occasional / new
+C00539,116,1,75000.0,Occasional / new
+C04525,165,1,28000.0,Occasional / new
+C04630,20,1,245000.0,Occasional / new
+C01820,501,5,784000.0,Lost / churned
+C02338,501,4,2025000.0,Lost / churned
+C03496,62,5,491000.0,Loyal regulars
+C01022,53,3,362000.0,Loyal regulars
+C00378,95,4,698000.0,Loyal regulars
+C01060,25,5,691000.0,Loyal regulars
+C01081,3,5,733100.0,Loyal regulars
+C03010,58,5,606000.0,Loyal regulars
+C01472,193,4,773000.0,Loyal regulars
+C00271,344,1,736000.0,Lost / churned
+C00602,242,1,71000.0,Occasional / new
+C03440,288,1,580000.0,Lost / churned
+C02809,21,4,306000.0,Loyal regulars
+C01493,13,3,541000.0,Loyal regulars
+C03874,86,2,145000.0,Occasional / new
+C04238,526,5,675000.0,Lost / churned
+C01573,20,35,6439050.0,Champions (VIP)
+C03956,590,5,1256000.0,Lost / churned
+C01688,612,3,1045000.0,Lost / churned
+C02371,573,3,762000.0,Lost / churned
+C02519,10,26,6480600.0,Champions (VIP)
+C03804,624,6,1336000.0,Lost / churned
+C02373,14,35,10965000.0,Champions (VIP)
+C03061,11,10,1105000.0,Loyal regulars
+C02329,26,9,1841000.0,Champions (VIP)
+C01278,54,16,3118400.0,Champions (VIP)
+C02867,426,7,564000.0,Lost / churned
+C02018,6,28,10968000.0,Champions (VIP)
+C03246,27,31,9090000.0,Champions (VIP)
+C03931,399,8,1628000.0,Lost / churned
+C01229,3,26,8413700.0,Champions (VIP)
+C01020,456,6,1062000.0,Lost / churned
+C02166,19,7,2042000.0,Loyal regulars
+C03416,2,18,4802400.0,Champions (VIP)
+C04889,35,29,9496050.0,Champions (VIP)
+C00923,31,10,1455600.0,Champions (VIP)
+C03788,442,5,1183000.0,Lost / churned
+C01369,27,15,2418000.0,Champions (VIP)
+C00956,60,7,755750.0,Loyal regulars
+C01546,248,5,1177000.0,Lost / churned
+C00322,28,8,2289000.0,Champions (VIP)
+C03790,78,11,2493000.0,Champions (VIP)
+C00991,94,20,6651750.0,Champions (VIP)
+C04175,264,6,816500.0,Lost / churned
+C00428,381,3,401000.0,Lost / churned
+C03518,59,31,11300400.0,Champions (VIP)
+C01606,66,29,9650250.0,Champions (VIP)
+C03735,321,7,1298200.0,Lost / churned
+C03353,16,26,7213750.0,Champions (VIP)
+C00082,138,8,1602200.0,Loyal regulars
+C03910,311,8,1269000.0,Lost / churned
+C04023,92,11,2412600.0,Champions (VIP)
+C02504,37,24,4217400.0,Champions (VIP)
+C03797,56,18,4250000.0,Champions (VIP)
+C02714,324,3,276200.0,Lost / churned
+C00015,17,12,5963800.0,Champions (VIP)
+C00881,234,8,1278000.0,Loyal regulars
+C03646,37,6,706000.0,Loyal regulars
+C03192,25,15,3058000.0,Champions (VIP)
+C03865,123,13,3344000.0,Champions (VIP)
+C02949,291,2,277450.0,Lost / churned
+C01561,18,32,10744000.0,Champions (VIP)
+C03498,273,1,965000.0,Lost / churned
+C04770,2,36,13049900.0,Champions (VIP)
+C03118,49,21,5262000.0,Champions (VIP)
+C02243,35,12,4437000.0,Champions (VIP)
+C02834,3,13,1678050.0,Champions (VIP)
+C01881,214,9,1803000.0,Loyal regulars
+C03149,135,4,988000.0,Loyal regulars
+C04056,50,30,10436700.0,Champions (VIP)
+C03032,7,28,7041000.0,Champions (VIP)
+C02255,233,1,557000.0,Occasional / new
+C00316,16,15,2467000.0,Champions (VIP)
+C01367,476,7,1912000.0,Lost / churned
+C04081,7,30,6960000.0,Champions (VIP)
+C01437,583,10,1293000.0,Lost / churned
+C01143,541,3,412000.0,Lost / churned
+C04069,413,7,1174000.0,Lost / churned
+C03668,38,19,4194000.0,Champions (VIP)
+C01189,12,22,3638000.0,Champions (VIP)
+C02411,121,3,366000.0,Occasional / new
+C02232,107,13,2701000.0,Champions (VIP)
+C01444,286,4,502000.0,Lost / churned
+C00090,111,8,1843300.0,Loyal regulars
+C02245,4,37,8620000.0,Champions (VIP)
+C04326,18,5,928000.0,Loyal regulars
+C00100,356,5,612600.0,Lost / churned
+C01146,220,7,1110200.0,Loyal regulars
+C01850,2,9,2367500.0,Champions (VIP)
+C01373,4,8,1510300.0,Loyal regulars
+C04130,272,8,947250.0,Lost / churned
+C03997,5,11,3091000.0,Champions (VIP)
+C00092,10,10,4893000.0,Champions (VIP)
+C04881,2,8,1301000.0,Loyal regulars
+C00237,37,12,4680000.0,Champions (VIP)
+C04427,22,11,2408500.0,Champions (VIP)
+C03747,31,4,1224000.0,Loyal regulars
+C04834,20,14,5505000.0,Champions (VIP)
+C01382,73,8,1683000.0,Loyal regulars
+C03378,24,7,1134000.0,Loyal regulars
+C00307,22,14,2225900.0,Champions (VIP)
+C03769,33,13,2448000.0,Champions (VIP)
+C04436,30,13,4236600.0,Champions (VIP)
+C01169,7,26,6966000.0,Champions (VIP)
+C01895,24,9,974000.0,Loyal regulars
+C04916,207,3,522000.0,Occasional / new
+C01280,15,15,3460500.0,Champions (VIP)
+C00764,10,12,2465000.0,Champions (VIP)
+C03432,70,13,3511000.0,Champions (VIP)
+C01889,31,31,10489800.0,Champions (VIP)
+C04180,3,8,1144000.0,Loyal regulars
+C02006,23,2,261000.0,Occasional / new
+C01610,20,5,903000.0,Loyal regulars
+C02280,138,6,913000.0,Loyal regulars
+C02108,135,7,1158000.0,Loyal regulars
+C03269,24,15,2999150.0,Champions (VIP)
+C00818,2,10,1781500.0,Champions (VIP)
+C03759,34,18,3169000.0,Champions (VIP)
+C01565,2,16,4170000.0,Champions (VIP)
+C04055,61,9,1243000.0,Loyal regulars
+C02041,37,12,1172000.0,Champions (VIP)
+C03122,41,10,1537000.0,Champions (VIP)
+C02676,113,4,583000.0,Loyal regulars
+C04181,8,14,3381000.0,Champions (VIP)
+C01212,147,6,723000.0,Loyal regulars
+C02719,8,13,2408750.0,Champions (VIP)
+C03254,1,18,3193000.0,Champions (VIP)
+C03245,3,8,1794500.0,Champions (VIP)
+C02197,61,3,335000.0,Occasional / new
+C01291,73,7,802000.0,Loyal regulars
+C01246,30,6,664000.0,Loyal regulars
+C03322,14,6,910000.0,Loyal regulars
+C01323,5,11,1275000.0,Champions (VIP)
+C04759,3,10,1761000.0,Champions (VIP)
+C00807,104,8,3687550.0,Champions (VIP)
+C04453,23,5,876000.0,Loyal regulars
+C03894,2,24,4934050.0,Champions (VIP)
+C02618,9,15,3941000.0,Champions (VIP)
+C04295,116,2,190000.0,Occasional / new
+C03220,33,14,5624650.0,Champions (VIP)
+C04303,9,13,2990000.0,Champions (VIP)
+C04446,50,6,913000.0,Loyal regulars
+C04644,98,6,2022000.0,Loyal regulars
+C00935,4,10,1385250.0,Champions (VIP)
+C00195,2,19,3411350.0,Champions (VIP)
+C00199,28,11,1438000.0,Champions (VIP)
+C03776,1,14,2959100.0,Champions (VIP)
+C03586,52,8,1396000.0,Loyal regulars
+C01927,4,5,326200.0,Loyal regulars
+C04944,47,4,559000.0,Loyal regulars
+C04395,2,5,759250.0,Loyal regulars
+C04777,49,4,269000.0,Loyal regulars
+C02886,10,5,616000.0,Loyal regulars
+C01847,17,9,2337000.0,Champions (VIP)
+C02023,31,7,1474000.0,Loyal regulars
+C01612,39,5,1289000.0,Loyal regulars
+C02217,1,17,4042000.0,Champions (VIP)
+C03768,1,4,1283000.0,Loyal regulars
+C02556,41,7,1635000.0,Loyal regulars
+C04193,181,7,690000.0,Loyal regulars
+C02642,18,2,95000.0,Occasional / new
+C02644,118,5,448000.0,Loyal regulars
+C01616,15,33,12076800.0,Champions (VIP)
+C03633,22,5,278000.0,Loyal regulars
+C01752,114,5,699000.0,Loyal regulars
+C02029,171,6,658750.0,Loyal regulars
+C03229,37,7,5593000.0,Champions (VIP)
+C02418,30,7,1489000.0,Loyal regulars
+C00489,1,14,3550000.0,Champions (VIP)
+C01524,17,9,1404000.0,Loyal regulars
+C02022,49,2,249000.0,Occasional / new
+C01650,142,2,392000.0,Occasional / new
+C01656,15,15,5160000.0,Champions (VIP)
+C03628,32,7,1289000.0,Loyal regulars
+C02808,35,11,1459000.0,Champions (VIP)
+C00081,46,15,2346000.0,Champions (VIP)
+C02157,18,9,1303000.0,Loyal regulars
+C00042,4,3,667000.0,Loyal regulars
+C00103,15,4,701000.0,Loyal regulars
+C00563,57,9,1665000.0,Champions (VIP)
+C02025,47,10,3124000.0,Champions (VIP)
+C01035,2,5,510000.0,Loyal regulars
+C00543,10,5,445000.0,Loyal regulars
+C03948,34,6,558000.0,Loyal regulars
+C01614,44,7,1379000.0,Loyal regulars
+C03053,37,11,3198000.0,Champions (VIP)
+C00925,5,26,7013900.0,Champions (VIP)
+C04163,88,6,1030000.0,Loyal regulars
+C01319,3,14,2646850.0,Champions (VIP)
+C03180,80,2,628000.0,Loyal regulars
+C04611,78,1,147000.0,Occasional / new
+C01286,1,11,1198000.0,Champions (VIP)
+C03287,71,5,993000.0,Loyal regulars
+C03050,12,10,3091000.0,Champions (VIP)
+C02308,60,6,1477000.0,Loyal regulars
+C02851,17,5,458000.0,Loyal regulars
+C00003,28,16,2913000.0,Champions (VIP)
+C00702,3,12,2028500.0,Champions (VIP)
+C00747,2,15,4312250.0,Champions (VIP)
+C01285,1,30,10651600.0,Champions (VIP)
+C03605,3,7,2013000.0,Loyal regulars
+C03649,1,24,9521200.0,Champions (VIP)
+C04128,438,11,1291000.0,Lost / churned
+C01776,33,34,8073000.0,Champions (VIP)
+C02868,54,5,432000.0,Loyal regulars
+C03208,9,11,4236000.0,Champions (VIP)
+C04648,30,11,2619000.0,Champions (VIP)
+C01835,13,11,2337000.0,Champions (VIP)
+C01767,51,13,2227000.0,Champions (VIP)
+C00263,86,7,686000.0,Loyal regulars
+C03207,543,2,550000.0,Lost / churned
+C04713,29,12,2988000.0,Champions (VIP)
+C04599,390,10,2046000.0,Lost / churned
+C04715,136,9,2382000.0,Champions (VIP)
+C03544,3,11,1292300.0,Champions (VIP)
+C04583,447,8,1784000.0,Lost / churned
+C04456,45,13,2276200.0,Champions (VIP)
+C02060,388,7,892000.0,Lost / churned
+C02559,329,9,2573650.0,Lost / churned
+C04848,103,12,1476000.0,Champions (VIP)
+C04166,252,5,670000.0,Lost / churned
+C04722,176,3,417500.0,Occasional / new
+C03813,2,13,5981550.0,Champions (VIP)
+C04106,119,5,1128000.0,Loyal regulars
+C00043,324,2,495000.0,Lost / churned
+C01116,50,12,2723250.0,Champions (VIP)
+C00649,45,5,1175000.0,Loyal regulars
+C02192,254,6,823750.0,Lost / churned
+C04208,27,7,330000.0,Loyal regulars
+C02206,56,6,1232750.0,Loyal regulars
+C03120,78,6,1546000.0,Loyal regulars
+C03009,72,3,578000.0,Loyal regulars
+C00630,57,9,2247000.0,Champions (VIP)
+C00686,134,4,999000.0,Loyal regulars
+C03469,517,7,2128000.0,Lost / churned
+C01537,604,5,1540000.0,Lost / churned
+C00934,26,7,1373000.0,Loyal regulars
+C01024,387,5,1083000.0,Lost / churned
+C03154,65,6,1014250.0,Loyal regulars
+C00670,386,4,486000.0,Lost / churned
+C03945,35,8,1378000.0,Loyal regulars
+C02765,109,3,136000.0,Occasional / new
+C04918,25,11,3034250.0,Champions (VIP)
+C04157,270,6,747200.0,Lost / churned
+C01965,17,5,658200.0,Loyal regulars
+C04606,43,6,1793000.0,Loyal regulars
+C01917,11,12,2353500.0,Champions (VIP)
+C03486,7,11,1154000.0,Champions (VIP)
+C01869,10,10,1982400.0,Champions (VIP)
+C00720,1,13,2470000.0,Champions (VIP)
+C00529,233,1,35000.0,Occasional / new
+C03851,30,9,2546500.0,Champions (VIP)
+C00582,107,8,2786000.0,Champions (VIP)
+C00983,28,17,1962000.0,Champions (VIP)
+C02107,10,8,1912000.0,Champions (VIP)
+C04187,2,5,742600.0,Loyal regulars
+C04414,146,7,1889000.0,Loyal regulars
+C04244,25,6,1577000.0,Loyal regulars
+C02803,3,9,3635500.0,Champions (VIP)
+C00770,4,7,1806000.0,Loyal regulars
+C02391,153,1,36000.0,Occasional / new
+C01556,2,17,4512750.0,Champions (VIP)
+C04197,2,17,3837000.0,Champions (VIP)
+C00140,37,9,1214000.0,Loyal regulars
+C01799,17,3,132000.0,Occasional / new
+C00656,82,11,2718700.0,Champions (VIP)
+C00834,30,5,995000.0,Loyal regulars
+C03114,2,36,6001000.0,Champions (VIP)
+C01465,1,6,2121000.0,Loyal regulars
+C01729,22,10,1243250.0,Champions (VIP)
+C02885,20,10,1606000.0,Champions (VIP)
+C03994,25,11,1042000.0,Champions (VIP)
+C03536,30,3,466000.0,Loyal regulars
+C04454,192,6,313000.0,Loyal regulars
+C02706,1,6,2033000.0,Loyal regulars
+C04912,66,7,1518000.0,Loyal regulars
+C03755,3,10,1013000.0,Loyal regulars
+C02489,33,10,2313750.0,Champions (VIP)
+C00069,1,15,2185800.0,Champions (VIP)
+C04802,4,6,496300.0,Loyal regulars
+C01399,21,6,898000.0,Loyal regulars
+C00538,39,5,1095000.0,Loyal regulars
+C02228,59,5,930000.0,Loyal regulars
+C03850,51,8,1686000.0,Loyal regulars
+C04063,26,11,1565200.0,Champions (VIP)
+C03762,84,12,4573000.0,Champions (VIP)
+C04852,10,7,828000.0,Loyal regulars
+C00961,2,18,3161800.0,Champions (VIP)
+C02420,9,9,1410000.0,Champions (VIP)
+C03984,72,5,1364000.0,Loyal regulars
+C02223,4,10,1328000.0,Champions (VIP)
+C01381,30,4,650000.0,Loyal regulars
+C04874,46,2,715000.0,Loyal regulars
+C02598,30,4,615000.0,Loyal regulars
+C01974,25,5,1084000.0,Loyal regulars
+C04780,25,3,573000.0,Loyal regulars
+C04920,24,13,2727000.0,Champions (VIP)
+C01535,21,4,695000.0,Loyal regulars
+C00138,10,4,652250.0,Loyal regulars
+C00450,3,7,1437400.0,Loyal regulars
+C00695,3,14,4370200.0,Champions (VIP)
+C03521,2,4,626500.0,Loyal regulars
+C04079,23,3,496000.0,Loyal regulars
+C03343,80,5,821000.0,Loyal regulars
+C00276,23,6,1172000.0,Loyal regulars
+C00897,39,2,234000.0,Occasional / new
+C03794,486,8,1090000.0,Lost / churned
+C04506,438,3,180000.0,Lost / churned
+C00554,334,8,1797250.0,Lost / churned
+C04728,1,7,1918000.0,Loyal regulars
+C02847,213,4,667200.0,Loyal regulars
+C00820,3,8,1065000.0,Loyal regulars
+C00828,112,5,858600.0,Loyal regulars
+C04476,4,8,2518250.0,Champions (VIP)
+C04405,46,2,426000.0,Occasional / new
+C02198,164,4,1592000.0,Loyal regulars
+C02602,1,12,1804250.0,Champions (VIP)
+C03351,437,3,411000.0,Lost / churned
+C01260,10,17,3840000.0,Champions (VIP)
+C03986,427,3,113000.0,Lost / churned
+C03961,256,3,328000.0,Lost / churned
+C01217,344,4,350000.0,Lost / churned
+C01844,70,7,2707950.0,Champions (VIP)
+C01247,112,2,196200.0,Occasional / new
+C00945,316,3,181000.0,Lost / churned
+C04413,26,3,800000.0,Loyal regulars
+C00796,2,6,1956000.0,Loyal regulars
+C03837,21,5,1470000.0,Loyal regulars
+C03582,5,4,514000.0,Loyal regulars
+C04311,16,9,2086000.0,Champions (VIP)
+C04428,31,3,475000.0,Loyal regulars
+C03766,3,5,1184000.0,Loyal regulars
+C02860,18,12,2424000.0,Champions (VIP)
+C01570,41,3,461000.0,Loyal regulars
+C03025,155,6,1022000.0,Loyal regulars
+C03350,193,3,531000.0,Occasional / new
+C04972,14,11,2484000.0,Champions (VIP)
+C01410,154,3,384000.0,Occasional / new
+C03409,26,7,1228000.0,Loyal regulars
+C04358,121,2,548000.0,Occasional / new
+C00910,57,5,587000.0,Loyal regulars
+C03547,51,5,707000.0,Loyal regulars
+C02781,104,4,1278250.0,Loyal regulars
+C00014,112,3,312000.0,Occasional / new
+C03830,44,6,2105000.0,Loyal regulars
+C03333,20,6,554000.0,Loyal regulars
+C00866,50,3,284500.0,Occasional / new
+C00906,65,5,1308000.0,Loyal regulars
+C00761,33,11,3151000.0,Champions (VIP)
+C02654,28,7,877000.0,Loyal regulars
+C03771,18,12,1756000.0,Champions (VIP)
+C04789,4,17,2817250.0,Champions (VIP)
+C03638,198,5,967000.0,Loyal regulars
+C04255,123,2,600000.0,Occasional / new
+C04115,126,12,1406000.0,Champions (VIP)
+C00873,4,7,690100.0,Loyal regulars
+C00568,178,4,328500.0,Occasional / new
+C00660,121,3,695000.0,Loyal regulars
+C01723,123,4,591000.0,Loyal regulars
+C00504,64,6,1419000.0,Loyal regulars
+C04412,74,9,1950000.0,Champions (VIP)
+C00569,18,15,3107250.0,Champions (VIP)
+C02143,89,5,446000.0,Loyal regulars
+C03421,89,2,195000.0,Occasional / new
+C01753,86,4,741500.0,Loyal regulars
+C01870,51,2,285000.0,Occasional / new
+C00604,1,12,2081000.0,Champions (VIP)
+C03629,10,4,425000.0,Loyal regulars
+C04748,12,10,2381500.0,Champions (VIP)
+C01859,26,4,1300500.0,Loyal regulars
+C03895,11,9,2245000.0,Champions (VIP)
+C00116,2,9,1296000.0,Loyal regulars
+C04842,19,4,1536000.0,Loyal regulars
+C00868,2,12,3406800.0,Champions (VIP)
+C00334,11,2,414000.0,Occasional / new
+C04212,2,12,2993350.0,Champions (VIP)
+C01822,3,3,798000.0,Loyal regulars
+C04094,1,11,2771000.0,Champions (VIP)
+C02216,232,1,250000.0,Occasional / new
+C00607,4,6,1480700.0,Loyal regulars
+C02694,505,7,1380000.0,Lost / churned
+C00677,388,4,409000.0,Lost / churned
+C04615,509,5,419000.0,Lost / churned
+C01457,434,2,783000.0,Lost / churned
+C02888,7,5,999000.0,Loyal regulars
+C03148,27,9,2262000.0,Champions (VIP)
+C04343,48,10,1142000.0,Loyal regulars
+C03603,128,6,848200.0,Loyal regulars
+C04767,206,2,255000.0,Occasional / new
+C03805,31,2,1030000.0,Loyal regulars
+C00108,61,4,1473700.0,Loyal regulars
+C03864,21,9,1966000.0,Champions (VIP)
+C02658,102,6,1019000.0,Loyal regulars
+C03892,61,6,497000.0,Loyal regulars
+C01599,478,3,792000.0,Lost / churned
+C02490,361,2,293750.0,Lost / churned
+C00666,271,7,761350.0,Lost / churned
+C04031,343,2,193500.0,Lost / churned
+C01084,92,3,593350.0,Loyal regulars
+C01801,267,2,213600.0,Occasional / new
+C00995,2,8,1320000.0,Loyal regulars
+C04731,13,9,2897400.0,Champions (VIP)
+C02899,45,4,795000.0,Loyal regulars
+C03853,275,4,1459000.0,Lost / churned
+C02661,3,9,1762000.0,Champions (VIP)
+C02233,25,9,1966350.0,Champions (VIP)
+C03551,45,7,1868000.0,Loyal regulars
+C01017,249,4,725000.0,Lost / churned
+C01677,26,5,681000.0,Loyal regulars
+C02183,10,4,485000.0,Loyal regulars
+C00867,11,5,1163000.0,Loyal regulars
+C03834,112,1,110000.0,Occasional / new
+C03251,99,2,215000.0,Occasional / new
+C01663,92,4,841000.0,Loyal regulars
+C01136,11,4,465000.0,Loyal regulars
+C01207,85,7,1638000.0,Loyal regulars
+C01283,59,6,725000.0,Loyal regulars
+C01503,22,3,260000.0,Occasional / new
+C00117,33,2,405000.0,Occasional / new
+C04383,29,2,408000.0,Occasional / new
+C00969,89,2,845000.0,Loyal regulars
+C01398,115,2,660000.0,Occasional / new
+C00803,2,7,1640000.0,Loyal regulars
+C03361,80,2,1542000.0,Loyal regulars
+C03824,142,3,278000.0,Occasional / new
+C01160,148,5,794750.0,Loyal regulars
+C04274,147,1,18000.0,Occasional / new
+C02378,17,8,1902000.0,Champions (VIP)
+C04123,4,10,1624000.0,Champions (VIP)
+C04150,48,2,105000.0,Occasional / new
+C04426,22,5,1315000.0,Loyal regulars
+C04385,17,4,1195000.0,Loyal regulars
+C02462,9,3,184000.0,Occasional / new
+C00876,2,19,3266250.0,Champions (VIP)
+C04614,25,2,766000.0,Loyal regulars
+C00309,247,3,210000.0,Occasional / new
+C00780,120,10,1780250.0,Champions (VIP)
+C02693,11,8,1094750.0,Loyal regulars
+C04924,13,4,450000.0,Loyal regulars
+C02215,5,5,857000.0,Loyal regulars
+C02672,193,5,678000.0,Loyal regulars
+C03410,533,10,1685000.0,Lost / churned
+C01174,2,10,2440000.0,Champions (VIP)
+C00417,271,6,1832750.0,Lost / churned
+C03854,33,5,1287500.0,Loyal regulars
+C03690,65,12,850000.0,Loyal regulars
+C00886,5,6,851000.0,Loyal regulars
+C03575,82,5,1442000.0,Loyal regulars
+C02201,244,1,30000.0,Occasional / new
+C00805,139,2,348000.0,Occasional / new
+C01108,133,2,402000.0,Occasional / new
+C00262,11,10,907000.0,Loyal regulars
+C02311,118,2,250000.0,Occasional / new
+C01769,95,5,819000.0,Loyal regulars
+C00827,23,7,1223000.0,Loyal regulars
+C00076,143,10,1766000.0,Champions (VIP)
+C04419,2,6,772500.0,Loyal regulars
+C01804,17,11,1869900.0,Champions (VIP)
+C02548,15,3,935000.0,Loyal regulars
+C01657,3,4,370000.0,Loyal regulars
+C02343,1,2,303000.0,Occasional / new
+C03295,7,3,362000.0,Loyal regulars
+C04568,4,5,1081750.0,Loyal regulars
+C04430,172,5,404000.0,Loyal regulars
+C04236,222,3,281000.0,Occasional / new
+C00688,278,1,63000.0,Occasional / new
+C00671,174,3,930000.0,Loyal regulars
+C00471,93,5,614000.0,Loyal regulars
+C03214,462,5,570000.0,Lost / churned
+C04096,73,2,209000.0,Occasional / new
+C03890,339,3,580000.0,Lost / churned
+C00993,31,6,3700000.0,Champions (VIP)
+C02713,5,11,2284500.0,Champions (VIP)
+C02854,3,5,570000.0,Loyal regulars
+C03131,158,2,171000.0,Occasional / new
+C02910,67,6,1345000.0,Loyal regulars
+C04932,127,2,518000.0,Occasional / new
+C03000,203,6,869500.0,Loyal regulars
+C00333,163,4,594000.0,Loyal regulars
+C02482,105,4,1214000.0,Loyal regulars
+C03093,93,3,366000.0,Occasional / new
+C04061,35,4,985000.0,Loyal regulars
+C04826,47,1,49000.0,Occasional / new
+C02160,38,3,255000.0,Occasional / new
+C00716,36,2,255000.0,Occasional / new
+C01944,15,5,507000.0,Loyal regulars
+C00261,137,2,324000.0,Occasional / new
+C04112,139,6,743000.0,Loyal regulars
+C00561,104,4,500000.0,Loyal regulars
+C03234,207,2,500000.0,Occasional / new
+C00385,227,2,116000.0,Occasional / new
+C01809,224,3,420000.0,Occasional / new
+C01647,11,3,341000.0,Loyal regulars
+C00363,18,4,1147000.0,Loyal regulars
+C01711,226,5,740000.0,Loyal regulars
+C02246,181,2,178000.0,Occasional / new
+C01485,18,13,2276000.0,Champions (VIP)
+C02468,93,3,707000.0,Loyal regulars
+C03158,154,4,510000.0,Loyal regulars
+C01033,50,4,480000.0,Loyal regulars
+C00766,2,4,406000.0,Loyal regulars
+C00824,45,4,1129000.0,Loyal regulars
+C01759,112,4,876000.0,Loyal regulars
+C03480,1,6,525000.0,Loyal regulars
+C02113,4,1,849500.0,Loyal regulars
+C01900,16,7,910000.0,Loyal regulars
+C00115,186,5,995000.0,Loyal regulars
+C04073,350,3,307800.0,Lost / churned
+C04135,16,5,636000.0,Loyal regulars
+C01313,3,6,1484000.0,Loyal regulars
+C03126,41,4,675000.0,Loyal regulars
+C01046,68,7,685000.0,Loyal regulars
+C04474,37,7,1322000.0,Loyal regulars
+C02510,56,4,1582000.0,Loyal regulars
+C03679,62,2,306000.0,Occasional / new
+C03022,68,3,345000.0,Occasional / new
+C01124,117,4,596000.0,Loyal regulars
+C04532,66,4,885000.0,Loyal regulars
+C02634,47,3,1019000.0,Loyal regulars
+C00344,6,2,272000.0,Occasional / new
+C04159,556,10,950000.0,Lost / churned
+C04433,336,7,1455200.0,Lost / churned
+C00124,169,3,1550000.0,Loyal regulars
+C00254,41,4,1225000.0,Loyal regulars
+C03045,191,4,369000.0,Occasional / new
+C01617,79,4,594000.0,Loyal regulars
+C04557,171,1,75000.0,Occasional / new
+C02937,68,5,570000.0,Loyal regulars
+C01190,144,1,70000.0,Occasional / new
+C04623,37,3,331000.0,Occasional / new
+C01654,106,3,372000.0,Occasional / new
+C04439,24,7,709000.0,Loyal regulars
+C04747,90,2,715000.0,Loyal regulars
+C04240,51,1,118000.0,Occasional / new
+C02369,44,3,716000.0,Loyal regulars
+C01067,21,3,289000.0,Occasional / new
+C02947,66,1,75000.0,Occasional / new
+C00245,350,2,340500.0,Lost / churned
+C00324,39,3,240000.0,Occasional / new
+C03812,451,3,607000.0,Lost / churned
+C02430,96,5,933000.0,Loyal regulars
+C04999,23,3,320000.0,Occasional / new
+C04141,250,2,127000.0,Occasional / new
+C00396,17,3,341000.0,Loyal regulars
+C04670,84,3,516000.0,Loyal regulars
+C03727,79,2,561000.0,Occasional / new
+C02841,1,7,1167000.0,Loyal regulars
+C02064,4,3,228000.0,Occasional / new
+C00413,354,3,967700.0,Lost / churned
+C03800,143,4,1233400.0,Loyal regulars
+C02100,102,4,365000.0,Loyal regulars
+C00950,152,5,948000.0,Loyal regulars
+C00775,247,2,210000.0,Occasional / new
+C03453,40,1,189000.0,Occasional / new
+C01982,103,2,107000.0,Occasional / new
+C02690,53,3,210000.0,Occasional / new
+C00982,3,2,259000.0,Occasional / new
+C02670,171,2,136000.0,Occasional / new
+C04861,368,1,66500.0,Lost / churned
+C04518,177,3,491000.0,Occasional / new
+C02051,61,1,153000.0,Occasional / new
+C02465,118,4,499000.0,Loyal regulars
+C02156,94,2,500000.0,Occasional / new
+C03680,4,1,38550.0,Occasional / new
+C03397,1,4,669000.0,Loyal regulars
+C04524,86,1,279000.0,Occasional / new
+C04952,384,2,325000.0,Lost / churned
+C03381,245,3,1083000.0,Lost / churned
+C04660,23,2,395000.0,Occasional / new
+C02221,130,2,255000.0,Occasional / new
+C00347,150,1,55000.0,Occasional / new
+C02723,139,1,75000.0,Occasional / new
+C03075,63,2,118000.0,Occasional / new
+C00840,156,1,210000.0,Occasional / new
+C01486,189,1,70000.0,Occasional / new
+C03564,192,1,140000.0,Occasional / new
+C03374,72,2,192000.0,Occasional / new
+C02435,187,3,594400.0,Loyal regulars
+C03128,8,1,107000.0,Occasional / new
+C03399,58,2,260200.0,Occasional / new
+C02526,281,3,225000.0,Lost / churned
+C01669,80,2,220000.0,Occasional / new
+C02466,17,3,404000.0,Loyal regulars
+C01523,21,2,720000.0,Loyal regulars
+C03882,14,3,218000.0,Occasional / new
+C02821,252,1,155000.0,Occasional / new
+C02014,11,4,220000.0,Occasional / new
+C02692,375,2,208000.0,Lost / churned
+C01560,78,1,103000.0,Occasional / new
+C04658,174,3,132250.0,Occasional / new
+C04836,311,1,131000.0,Occasional / new
+C02667,135,3,345000.0,Occasional / new
+C03205,65,1,126000.0,Occasional / new
+C04945,89,1,100000.0,Occasional / new
+C02263,123,1,117000.0,Occasional / new
+C04868,3,1,215600.0,Occasional / new
+C00514,395,2,320000.0,Lost / churned
+C02619,15,1,70000.0,Occasional / new
+C02283,38,3,304000.0,Occasional / new
+C01321,96,1,70000.0,Occasional / new
+C01793,192,1,35000.0,Occasional / new
+C01532,11,1,18000.0,Occasional / new
+C01696,7,2,158000.0,Occasional / new
+C01484,193,1,110000.0,Occasional / new
+C04592,563,1,35000.0,Lost / churned
+C04939,90,1,120000.0,Occasional / new
+C02897,127,1,54000.0,Occasional / new
+C04886,458,1,35000.0,Lost / churned
+C02804,105,1,120000.0,Occasional / new
+C03513,143,1,65000.0,Occasional / new
+C01554,33,2,437000.0,Occasional / new
+C00966,272,3,253500.0,Lost / churned
+C03331,297,1,55000.0,Occasional / new
+C00013,179,1,35000.0,Occasional / new
+C04409,17,1,325000.0,Occasional / new
+C02699,81,14,2467200.0,Champions (VIP)
+C00751,45,6,1076000.0,Loyal regulars
+C02768,445,5,1105000.0,Lost / churned
+C03217,1,9,2097400.0,Champions (VIP)
+C01038,29,4,1934000.0,Loyal regulars
+C01492,1,14,4837000.0,Champions (VIP)
+C03443,316,5,829000.0,Lost / churned
+C01466,46,9,2133550.0,Champions (VIP)
+C02764,10,12,2580000.0,Champions (VIP)
+C02008,17,4,888000.0,Loyal regulars
+C00750,109,5,624000.0,Loyal regulars
+C03265,400,1,210000.0,Lost / churned
+C01244,17,5,776000.0,Loyal regulars
+C03848,5,4,441000.0,Loyal regulars
+C00713,39,7,1468000.0,Loyal regulars
+C01495,77,5,1472000.0,Loyal regulars
+C03307,300,3,222000.0,Lost / churned
+C02828,58,4,561000.0,Loyal regulars
+C01297,386,2,172000.0,Lost / churned
+C02007,307,1,41000.0,Occasional / new
+C00454,412,3,518000.0,Lost / churned
+C00793,466,4,740000.0,Lost / churned
+C04601,157,5,1033000.0,Loyal regulars
+C00477,17,12,3711000.0,Champions (VIP)
+C04280,29,8,374000.0,Loyal regulars
+C02484,99,11,2087000.0,Champions (VIP)
+C03610,31,29,10301000.0,Champions (VIP)
+C01664,7,29,11610500.0,Champions (VIP)
+C03909,67,22,5951000.0,Champions (VIP)
+C03160,31,11,1580000.0,Champions (VIP)
+C04093,102,15,4187000.0,Champions (VIP)
+C01362,9,28,18098600.0,Champions (VIP)
+C03252,60,26,12179700.0,Champions (VIP)
+C03250,27,24,6860300.0,Champions (VIP)
+C04232,498,5,618000.0,Lost / churned
+C02208,5,15,2390550.0,Champions (VIP)
+C01420,3,29,7432300.0,Champions (VIP)
+C01298,93,16,3035350.0,Champions (VIP)
+C01811,17,8,1073000.0,Loyal regulars
+C00250,25,15,1765800.0,Champions (VIP)
+C02480,5,27,5194250.0,Champions (VIP)
+C04077,10,12,2020500.0,Champions (VIP)
+C00814,4,29,5671950.0,Champions (VIP)
+C00133,368,2,552000.0,Lost / churned
+C01320,215,7,832000.0,Loyal regulars
+C03932,28,33,8087400.0,Champions (VIP)
+C03566,26,13,1803000.0,Champions (VIP)
+C02227,372,2,927000.0,Lost / churned
+C00715,38,29,5056500.0,Champions (VIP)
+C04854,61,16,4316000.0,Champions (VIP)
+C03716,3,17,4851500.0,Champions (VIP)
+C00596,31,10,2761500.0,Champions (VIP)
+C03457,288,8,1084500.0,Lost / churned
+C00320,4,27,5525450.0,Champions (VIP)
+C04030,11,8,2321550.0,Champions (VIP)
+C01055,9,31,7049850.0,Champions (VIP)
+C01934,7,19,2927950.0,Champions (VIP)
+C04241,42,4,1330000.0,Loyal regulars
+C00658,45,18,4350100.0,Champions (VIP)
+C04068,1,29,8793500.0,Champions (VIP)
+C02984,115,5,1097000.0,Loyal regulars
+C00449,4,25,5785200.0,Champions (VIP)
+C01675,3,20,4970000.0,Champions (VIP)
+C00731,226,4,1043100.0,Loyal regulars
+C00657,3,11,2671800.0,Champions (VIP)
+C02179,1,18,4534500.0,Champions (VIP)
+C04559,270,3,908000.0,Lost / churned
+C03770,2,16,3884200.0,Champions (VIP)
+C04602,28,9,5329000.0,Champions (VIP)
+C00285,24,10,1384000.0,Champions (VIP)
+C03691,1,34,5973850.0,Champions (VIP)
+C04746,215,5,868000.0,Loyal regulars
+C00506,30,13,3011000.0,Champions (VIP)
+C00228,245,3,875500.0,Lost / churned
+C04766,3,18,3859200.0,Champions (VIP)
+C02902,37,7,1890000.0,Loyal regulars
+C04900,640,6,786000.0,Lost / churned
+C01115,99,9,2274800.0,Champions (VIP)
+C03602,555,4,965000.0,Lost / churned
+C00074,90,9,1676200.0,Champions (VIP)
+C01476,99,7,1603000.0,Loyal regulars
+C04893,520,7,778000.0,Lost / churned
+C03630,11,13,3569100.0,Champions (VIP)
+C04760,3,13,2896000.0,Champions (VIP)
+C00298,403,3,243000.0,Lost / churned
+C00052,542,2,175000.0,Lost / churned
+C00496,2,24,9312200.0,Champions (VIP)
+C02660,51,24,7583850.0,Champions (VIP)
+C00381,90,2,482000.0,Occasional / new
+C00740,10,9,2051100.0,Champions (VIP)
+C04400,45,4,1041000.0,Loyal regulars
+C01553,61,21,5582500.0,Champions (VIP)
+C01170,3,47,16580000.0,Champions (VIP)
+C02722,3,29,6619000.0,Champions (VIP)
+C03873,57,20,7951500.0,Champions (VIP)
+C04666,20,31,10110550.0,Champions (VIP)
+C00066,367,2,111200.0,Lost / churned
+C00642,3,20,3624500.0,Champions (VIP)
+C03525,36,7,1806000.0,Loyal regulars
+C03978,208,4,803000.0,Loyal regulars
+C02408,94,5,2134500.0,Loyal regulars
+C03283,29,6,2013400.0,Loyal regulars
+C00643,2,42,12214000.0,Champions (VIP)
+C03001,130,5,1012000.0,Loyal regulars
+C03424,52,9,2171600.0,Champions (VIP)
+C02467,76,24,7795950.0,Champions (VIP)
+C01131,4,12,1310400.0,Champions (VIP)
+C03002,35,17,3818000.0,Champions (VIP)
+C03748,2,12,1477000.0,Champions (VIP)
+C03701,87,8,1002000.0,Loyal regulars
+C04914,115,2,305000.0,Occasional / new
+C03168,50,11,2543000.0,Champions (VIP)
+C04038,30,14,2066700.0,Champions (VIP)
+C00269,26,9,1975000.0,Champions (VIP)
+C01301,101,2,90000.0,Occasional / new
+C02979,80,15,3632250.0,Champions (VIP)
+C04442,14,15,2032000.0,Champions (VIP)
+C04724,119,11,3545000.0,Champions (VIP)
+C02457,150,5,845000.0,Loyal regulars
+C00217,224,3,608000.0,Lost / churned
+C00266,73,4,1053000.0,Loyal regulars
+C04596,17,14,3419000.0,Champions (VIP)
+C02230,2,11,2705000.0,Champions (VIP)
+C03514,210,1,110000.0,Occasional / new
+C00662,74,3,319000.0,Occasional / new
+C00277,2,13,4920000.0,Champions (VIP)
+C04946,18,7,852350.0,Loyal regulars
+C00368,123,6,643000.0,Loyal regulars
+C03881,116,3,316000.0,Occasional / new
+C01771,3,9,1850000.0,Champions (VIP)
+C03915,68,5,1706000.0,Loyal regulars
+C04397,88,12,1905000.0,Champions (VIP)
+C03750,9,15,3013000.0,Champions (VIP)
+C04001,38,4,279000.0,Loyal regulars
+C03589,51,2,491000.0,Occasional / new
+C00960,48,4,892000.0,Loyal regulars
+C02239,9,17,2984800.0,Champions (VIP)
+C04017,28,31,7426000.0,Champions (VIP)
+C03478,4,9,1498000.0,Champions (VIP)
+C04256,118,8,1356000.0,Loyal regulars
+C03625,9,12,1165000.0,Champions (VIP)
+C01077,50,16,3382000.0,Champions (VIP)
+C03231,4,12,1685000.0,Champions (VIP)
+C01754,15,8,5705000.0,Champions (VIP)
+C02743,91,2,586000.0,Occasional / new
+C00909,8,5,769000.0,Loyal regulars
+C02710,3,16,4613000.0,Champions (VIP)
+C00512,62,8,1850000.0,Loyal regulars
+C03940,73,1,345000.0,Occasional / new
+C00736,4,4,678000.0,Loyal regulars
+C02473,8,27,7144650.0,Champions (VIP)
+C02153,3,21,6305750.0,Champions (VIP)
+C03472,56,15,2399500.0,Champions (VIP)
+C02842,48,8,1604000.0,Loyal regulars
+C02304,17,15,2860000.0,Champions (VIP)
+C03197,31,2,294000.0,Occasional / new
+C03049,21,13,2061250.0,Champions (VIP)
+C00457,143,10,998000.0,Loyal regulars
+C03286,182,9,1747000.0,Loyal regulars
+C04531,202,5,1784000.0,Loyal regulars
+C02414,21,11,1396000.0,Champions (VIP)
+C02750,24,7,2301000.0,Loyal regulars
+C03760,124,3,217000.0,Occasional / new
+C04227,94,5,967000.0,Loyal regulars
+C00979,4,12,3745250.0,Champions (VIP)
+C02588,119,5,654000.0,Loyal regulars
+C01021,109,7,1030000.0,Loyal regulars
+C01624,59,9,1174000.0,Loyal regulars
+C04032,3,22,3890500.0,Champions (VIP)
+C01685,73,7,1662000.0,Loyal regulars
+C02797,68,5,755000.0,Loyal regulars
+C04003,39,5,938000.0,Loyal regulars
+C04511,12,13,3565000.0,Champions (VIP)
+C03580,45,10,2918000.0,Champions (VIP)
+C03958,8,2,153000.0,Occasional / new
+C03320,37,5,968000.0,Loyal regulars
+C01876,33,18,3465250.0,Champions (VIP)
+C03105,3,10,3379500.0,Champions (VIP)
+C01715,24,5,474000.0,Loyal regulars
+C03452,17,6,1107000.0,Loyal regulars
+C01673,33,7,1092000.0,Loyal regulars
+C02110,22,5,609000.0,Loyal regulars
+C00358,1,4,471000.0,Loyal regulars
+C01107,44,2,154000.0,Occasional / new
+C02363,23,12,4616000.0,Champions (VIP)
+C02470,20,3,327000.0,Loyal regulars
+C03398,1,11,2388000.0,Champions (VIP)
+C04293,2,9,1066500.0,Loyal regulars
+C00733,3,12,3531500.0,Champions (VIP)
+C00838,3,5,1097000.0,Loyal regulars
+C04199,23,7,1324600.0,Loyal regulars
+C03578,13,5,438000.0,Loyal regulars
+C04839,4,4,213100.0,Occasional / new
+C01594,2,7,776000.0,Loyal regulars
+C00815,36,4,523000.0,Loyal regulars
+C04450,2,9,1802100.0,Champions (VIP)
+C00101,25,12,2498000.0,Champions (VIP)
+C01305,39,11,2054000.0,Champions (VIP)
+C01113,296,2,254000.0,Lost / churned
+C04632,2,14,5131000.0,Champions (VIP)
+C01742,53,11,1209000.0,Champions (VIP)
+C01506,52,6,1256000.0,Loyal regulars
+C01122,3,14,4888800.0,Champions (VIP)
+C00880,1,9,3018000.0,Champions (VIP)
+C00475,465,8,3228000.0,Lost / churned
+C03272,19,10,2730400.0,Champions (VIP)
+C04203,143,13,3066750.0,Champions (VIP)
+C00430,70,8,1420500.0,Loyal regulars
+C01906,8,13,3722800.0,Champions (VIP)
+C00403,505,8,1387000.0,Lost / churned
+C01390,10,28,7210000.0,Champions (VIP)
+C01857,188,3,480000.0,Occasional / new
+C02213,473,4,944000.0,Lost / churned
+C02126,270,8,744000.0,Lost / churned
+C03546,27,11,3358000.0,Champions (VIP)
+C04627,33,15,3763000.0,Champions (VIP)
+C01515,11,13,2171500.0,Champions (VIP)
+C00012,395,1,56000.0,Lost / churned
+C01521,19,40,15314250.0,Champions (VIP)
+C03601,2,4,772000.0,Loyal regulars
+C03394,16,5,302000.0,Loyal regulars
+C03108,156,4,403800.0,Loyal regulars
+C02738,7,6,1265900.0,Loyal regulars
+C04152,80,4,674000.0,Loyal regulars
+C03104,274,5,435000.0,Lost / churned
+C01692,52,14,2126250.0,Champions (VIP)
+C00692,11,16,4141400.0,Champions (VIP)
+C03906,44,12,1843500.0,Champions (VIP)
+C00785,50,14,4806250.0,Champions (VIP)
+C01831,228,4,336000.0,Lost / churned
+C00584,62,5,2987000.0,Loyal regulars
+C01846,24,8,1331650.0,Loyal regulars
+C03611,654,4,795000.0,Lost / churned
+C01026,634,4,527000.0,Lost / churned
+C04765,38,12,2447000.0,Champions (VIP)
+C01518,531,3,355000.0,Lost / churned
+C02278,9,26,7821000.0,Champions (VIP)
+C03282,17,4,553000.0,Loyal regulars
+C01470,306,8,987000.0,Lost / churned
+C04481,33,16,6531250.0,Champions (VIP)
+C01101,130,3,435000.0,Occasional / new
+C02533,100,5,944000.0,Loyal regulars
+C02455,219,7,1119000.0,Loyal regulars
+C00839,74,8,1144000.0,Loyal regulars
+C00411,119,4,1023000.0,Loyal regulars
+C00129,214,7,723000.0,Loyal regulars
+C01141,329,2,154000.0,Lost / churned
+C03023,2,23,7029300.0,Champions (VIP)
+C04019,269,4,794000.0,Lost / churned
+C03573,265,5,339000.0,Lost / churned
+C02870,235,4,557000.0,Lost / churned
+C00714,201,4,890000.0,Loyal regulars
+C03247,171,7,1200000.0,Loyal regulars
+C02123,56,9,2891000.0,Champions (VIP)
+C00095,8,9,1162500.0,Loyal regulars
+C01238,159,7,1152250.0,Loyal regulars
+C01162,220,2,69000.0,Occasional / new
+C00027,2,19,3547250.0,Champions (VIP)
+C01397,17,9,1657000.0,Champions (VIP)
+C04065,178,2,205000.0,Occasional / new
+C02829,3,16,3978000.0,Champions (VIP)
+C02812,164,2,216000.0,Occasional / new
+C00669,55,7,1110000.0,Loyal regulars
+C01269,134,1,105000.0,Occasional / new
+C02301,109,4,1261000.0,Loyal regulars
+C02357,47,5,606000.0,Loyal regulars
+C00943,2,12,4374750.0,Champions (VIP)
+C02662,22,4,1673000.0,Loyal regulars
+C02926,9,12,2287750.0,Champions (VIP)
+C02410,10,18,4287000.0,Champions (VIP)
+C03872,49,4,993000.0,Loyal regulars
+C04324,18,5,1424000.0,Loyal regulars
+C02235,31,6,1061000.0,Loyal regulars
+C02957,4,8,2784300.0,Champions (VIP)
+C02417,96,6,1658000.0,Loyal regulars
+C00157,4,16,2206000.0,Champions (VIP)
+C04530,43,21,4194000.0,Champions (VIP)
+C03732,87,5,736000.0,Loyal regulars
+C02102,4,13,2106000.0,Champions (VIP)
+C00627,2,10,1489000.0,Champions (VIP)
+C03524,161,6,689000.0,Loyal regulars
+C00878,140,6,502800.0,Loyal regulars
+C03327,6,12,1637000.0,Champions (VIP)
+C01453,11,7,858000.0,Loyal regulars
+C01548,3,11,1611500.0,Champions (VIP)
+C03714,92,3,206000.0,Occasional / new
+C02891,16,11,2309000.0,Champions (VIP)
+C00243,11,12,1794800.0,Champions (VIP)
+C01605,20,7,996000.0,Loyal regulars
+C01030,42,5,726000.0,Loyal regulars
+C04049,39,6,352500.0,Loyal regulars
+C00797,18,3,282000.0,Occasional / new
+C04745,8,9,1099000.0,Loyal regulars
+C00574,2,2,237000.0,Occasional / new
+C04136,3,5,1235000.0,Loyal regulars
+C00178,4,15,3175500.0,Champions (VIP)
+C02629,35,6,1387000.0,Loyal regulars
+C03604,47,10,4074000.0,Champions (VIP)
+C00142,473,6,1382000.0,Lost / churned
+C03846,560,4,429000.0,Lost / churned
+C02703,444,8,1584000.0,Lost / churned
+C02320,528,1,22000.0,Lost / churned
+C00908,24,13,3028400.0,Champions (VIP)
+C00605,391,1,117000.0,Lost / churned
+C01037,225,2,434000.0,Occasional / new
+C04460,64,15,3711600.0,Champions (VIP)
+C01249,217,5,1550400.0,Loyal regulars
+C01076,4,8,1421900.0,Loyal regulars
+C02615,343,1,101000.0,Occasional / new
+C01045,94,14,2230000.0,Champions (VIP)
+C02996,55,23,3985250.0,Champions (VIP)
+C00176,63,3,571000.0,Loyal regulars
+C02442,214,5,1362000.0,Loyal regulars
+C01761,20,17,3156200.0,Champions (VIP)
+C02094,200,6,847000.0,Loyal regulars
+C03223,31,5,613000.0,Loyal regulars
+C04080,61,10,1982000.0,Champions (VIP)
+C00576,3,13,2761400.0,Champions (VIP)
+C03936,23,5,781000.0,Loyal regulars
+C00853,75,5,883400.0,Loyal regulars
+C03481,346,3,149200.0,Lost / churned
+C00754,509,6,894000.0,Lost / churned
+C00365,332,5,442000.0,Lost / churned
+C01956,393,5,1231000.0,Lost / churned
+C02459,248,3,314000.0,Lost / churned
+C02133,312,5,589300.0,Lost / churned
+C04411,12,9,1880500.0,Champions (VIP)
+C02705,78,3,360250.0,Occasional / new
+C03336,107,7,1557750.0,Loyal regulars
+C00819,35,9,2034950.0,Champions (VIP)
+C04959,29,11,2218000.0,Champions (VIP)
+C04950,317,3,481000.0,Lost / churned
+C04528,95,4,827000.0,Loyal regulars
+C01659,21,31,9544100.0,Champions (VIP)
+C04097,65,15,6398200.0,Champions (VIP)
+C02610,23,8,1406000.0,Loyal regulars
+C00532,99,6,1208000.0,Loyal regulars
+C02728,250,5,458100.0,Lost / churned
+C01834,93,4,929000.0,Loyal regulars
+C01770,204,7,976400.0,Loyal regulars
+C01932,20,18,1954000.0,Champions (VIP)
+C04283,209,1,111000.0,Occasional / new
+C03310,147,7,1000000.0,Loyal regulars
+C04482,52,7,1619000.0,Loyal regulars
+C04828,178,1,150000.0,Occasional / new
+C02879,139,11,7125000.0,Champions (VIP)
+C00573,168,2,101000.0,Occasional / new
+C03288,37,3,1675000.0,Loyal regulars
+C02086,157,2,540000.0,Occasional / new
+C04015,134,5,540000.0,Loyal regulars
+C04901,129,8,2329000.0,Champions (VIP)
+C01507,125,5,892000.0,Loyal regulars
+C01118,53,12,2468000.0,Champions (VIP)
+C00479,12,6,1313000.0,Loyal regulars
+C01997,8,9,1428000.0,Champions (VIP)
+C00020,29,8,1967000.0,Champions (VIP)
+C04171,11,3,535000.0,Loyal regulars
+C03852,1,7,1496000.0,Loyal regulars
+C01425,41,20,3199500.0,Champions (VIP)
+C00835,64,9,1082000.0,Loyal regulars
+C01528,32,4,617000.0,Loyal regulars
+C02586,30,4,1120000.0,Loyal regulars
+C04360,24,7,902000.0,Loyal regulars
+C01995,47,2,310000.0,Occasional / new
+C00097,11,6,633000.0,Loyal regulars
+C00494,132,4,372000.0,Loyal regulars
+C01299,16,11,1997250.0,Champions (VIP)
+C04569,204,3,473000.0,Occasional / new
+C01631,96,7,859300.0,Loyal regulars
+C00516,3,7,2470100.0,Champions (VIP)
+C02777,133,4,374000.0,Loyal regulars
+C01411,2,8,1595000.0,Loyal regulars
+C01706,17,8,3726000.0,Champions (VIP)
+C02741,3,25,7797050.0,Champions (VIP)
+C00693,72,4,396000.0,Loyal regulars
+C03662,53,4,901000.0,Loyal regulars
+C01117,83,2,300000.0,Occasional / new
+C04626,62,3,876000.0,Loyal regulars
+C03266,52,6,571600.0,Loyal regulars
+C02303,30,7,1922000.0,Loyal regulars
+C01903,95,2,967000.0,Loyal regulars
+C00844,48,3,370000.0,Loyal regulars
+C02980,3,14,2211500.0,Champions (VIP)
+C03699,39,6,1648000.0,Loyal regulars
+C02950,72,6,1309000.0,Loyal regulars
+C00047,150,8,1165000.0,Loyal regulars
+C03441,447,8,1151000.0,Lost / churned
+C00822,151,3,829000.0,Loyal regulars
+C02451,17,6,1172000.0,Loyal regulars
+C01940,128,2,151000.0,Occasional / new
+C04016,168,5,772000.0,Loyal regulars
+C04207,16,15,2207000.0,Champions (VIP)
+C02775,314,7,708800.0,Lost / churned
+C02105,23,8,4226250.0,Champions (VIP)
+C02709,192,5,252700.0,Occasional / new
+C01079,239,7,773000.0,Lost / churned
+C03512,6,12,2060000.0,Champions (VIP)
+C00137,67,12,2320000.0,Champions (VIP)
+C03485,2,6,1187000.0,Loyal regulars
+C01277,189,2,773000.0,Occasional / new
+C00572,144,6,1542000.0,Loyal regulars
+C00703,92,12,1889400.0,Champions (VIP)
+C00830,2,2,435300.0,Occasional / new
+C03585,15,13,2295000.0,Champions (VIP)
+C00017,54,8,1107750.0,Loyal regulars
+C01358,169,3,135000.0,Occasional / new
+C03048,274,3,269000.0,Lost / churned
+C04291,4,5,1024700.0,Loyal regulars
+C01498,18,6,569000.0,Loyal regulars
+C00119,3,8,875600.0,Loyal regulars
+C00694,8,6,1449000.0,Loyal regulars
+C02621,46,5,837000.0,Loyal regulars
+C02089,34,5,869000.0,Loyal regulars
+C02177,29,2,185000.0,Occasional / new
+C04224,130,1,45000.0,Occasional / new
+C03383,90,3,350000.0,Occasional / new
+C02122,69,4,519000.0,Loyal regulars
+C03597,30,9,2448000.0,Champions (VIP)
+C04588,43,5,755000.0,Loyal regulars
+C00436,28,7,1331000.0,Loyal regulars
+C03722,13,13,3203000.0,Champions (VIP)
+C01213,102,7,1711000.0,Loyal regulars
+C03981,1,8,1305000.0,Loyal regulars
+C03067,56,3,414000.0,Loyal regulars
+C01214,143,3,630000.0,Loyal regulars
+C00614,70,6,1288000.0,Loyal regulars
+C01078,100,9,950000.0,Loyal regulars
+C03491,55,2,150000.0,Occasional / new
+C04550,24,7,393000.0,Loyal regulars
+C00386,23,5,1439000.0,Loyal regulars
+C01105,12,7,1457000.0,Loyal regulars
+C00434,3,6,2526000.0,Loyal regulars
+C02790,20,1,155000.0,Occasional / new
+C02234,9,4,553000.0,Loyal regulars
+C04555,53,9,2005000.0,Champions (VIP)
+C01034,135,3,602000.0,Loyal regulars
+C03791,384,6,899000.0,Lost / churned
+C03291,359,7,1429400.0,Lost / churned
+C00765,72,6,827000.0,Loyal regulars
+C02062,4,7,1513500.0,Loyal regulars
+C03454,328,1,41000.0,Occasional / new
+C02058,168,2,748000.0,Occasional / new
+C00712,508,3,848000.0,Lost / churned
+C00024,403,5,1009000.0,Lost / churned
+C01049,376,1,320000.0,Lost / churned
+C04890,67,12,2424000.0,Champions (VIP)
+C04845,40,4,540000.0,Loyal regulars
+C00207,151,2,178000.0,Occasional / new
+C01456,70,4,1399000.0,Loyal regulars
+C00209,60,10,2218000.0,Champions (VIP)
+C02816,202,3,511450.0,Occasional / new
+C00570,200,2,330000.0,Occasional / new
+C02091,48,2,296000.0,Occasional / new
+C00575,24,5,474000.0,Loyal regulars
+C02302,56,7,1408000.0,Loyal regulars
+C03433,28,9,1115000.0,Loyal regulars
+C03889,64,4,1161000.0,Loyal regulars
+C02129,64,1,181000.0,Occasional / new
+C02578,5,4,498000.0,Loyal regulars
+C03657,175,2,315000.0,Occasional / new
+C03893,52,3,417000.0,Loyal regulars
+C02296,39,4,335000.0,Loyal regulars
+C01914,48,1,398000.0,Occasional / new
+C02933,16,5,690000.0,Loyal regulars
+C04214,2,4,691000.0,Loyal regulars
+C00148,24,4,505000.0,Loyal regulars
+C04435,87,6,1495000.0,Loyal regulars
+C03357,365,10,1893750.0,Lost / churned
+C01205,98,5,1013000.0,Loyal regulars
+C01000,291,2,270000.0,Lost / churned
+C01383,119,7,1584000.0,Loyal regulars
+C03845,466,3,285000.0,Lost / churned
+C04258,209,5,458000.0,Loyal regulars
+C01878,19,4,342000.0,Loyal regulars
+C01784,119,1,214000.0,Occasional / new
+C02316,109,1,28000.0,Occasional / new
+C02137,65,6,840000.0,Loyal regulars
+C01569,57,5,411000.0,Loyal regulars
+C01980,91,2,105000.0,Occasional / new
+C02608,81,2,479000.0,Occasional / new
+C01149,50,1,88000.0,Occasional / new
+C00645,39,2,222000.0,Occasional / new
+C02641,21,7,916000.0,Loyal regulars
+C03005,83,3,345000.0,Occasional / new
+C00833,76,4,730000.0,Loyal regulars
+C03939,14,3,363000.0,Loyal regulars
+C04416,4,3,652850.0,Loyal regulars
+C03267,19,2,255000.0,Occasional / new
+C00739,292,2,999000.0,Lost / churned
+C04742,39,11,2929350.0,Champions (VIP)
+C01921,66,3,435000.0,Loyal regulars
+C01173,4,4,956500.0,Loyal regulars
+C02145,36,5,1951000.0,Loyal regulars
+C02550,157,4,1039000.0,Loyal regulars
+C01925,81,3,193000.0,Occasional / new
+C00289,49,5,1161000.0,Loyal regulars
+C02855,135,4,853000.0,Loyal regulars
+C01763,122,1,106000.0,Occasional / new
+C03618,3,4,423700.0,Loyal regulars
+C03156,2,3,228000.0,Occasional / new
+C03179,17,2,887000.0,Loyal regulars
+C04363,207,4,544000.0,Loyal regulars
+C00384,558,2,670000.0,Lost / churned
+C05000,432,3,635000.0,Lost / churned
+C04931,246,5,616500.0,Lost / churned
+C03692,139,4,748000.0,Loyal regulars
+C04179,14,3,238000.0,Occasional / new
+C00408,184,3,1115000.0,Loyal regulars
+C00492,125,6,891000.0,Loyal regulars
+C04089,12,4,466000.0,Loyal regulars
+C01596,160,1,28000.0,Occasional / new
+C00864,101,5,613000.0,Loyal regulars
+C01088,131,1,54000.0,Occasional / new
+C02040,23,4,229000.0,Occasional / new
+C03550,64,3,329000.0,Occasional / new
+C04257,7,2,375000.0,Occasional / new
+C01056,69,3,864000.0,Loyal regulars
+C04752,219,5,1144000.0,Loyal regulars
+C00616,344,3,353750.0,Lost / churned
+C00265,278,4,485500.0,Lost / churned
+C00936,2,3,315000.0,Loyal regulars
+C04977,286,2,311000.0,Lost / churned
+C01536,3,9,1210500.0,Loyal regulars
+C04625,56,5,540000.0,Loyal regulars
+C02506,22,4,718000.0,Loyal regulars
+C04316,489,6,867000.0,Lost / churned
+C01276,40,2,129000.0,Occasional / new
+C03559,261,3,427250.0,Lost / churned
+C03875,12,4,994000.0,Loyal regulars
+C04610,38,4,980000.0,Loyal regulars
+C02751,43,3,488000.0,Loyal regulars
+C03312,34,6,750000.0,Loyal regulars
+C00472,65,2,400000.0,Occasional / new
+C02862,42,6,624000.0,Loyal regulars
+C02721,20,7,3535000.0,Champions (VIP)
+C01070,108,2,202000.0,Occasional / new
+C02115,150,1,140000.0,Occasional / new
+C01418,17,4,2658000.0,Loyal regulars
+C04037,65,3,230000.0,Occasional / new
+C04719,372,3,289000.0,Lost / churned
+C00019,131,3,590000.0,Loyal regulars
+C02385,294,1,98000.0,Occasional / new
+C01744,23,3,299000.0,Occasional / new
+C04071,107,2,200000.0,Occasional / new
+C01158,70,3,110000.0,Occasional / new
+C04394,17,3,995000.0,Loyal regulars
+C04864,89,2,160000.0,Occasional / new
+C03569,108,1,175000.0,Occasional / new
+C01825,206,2,266500.0,Occasional / new
+C03519,79,2,405000.0,Occasional / new
+C02711,52,3,255000.0,Occasional / new
+C02225,224,3,672500.0,Lost / churned
+C02965,129,4,750000.0,Loyal regulars
+C02991,34,4,203000.0,Occasional / new
+C02864,14,4,307000.0,Loyal regulars
+C01950,12,4,566000.0,Loyal regulars
+C03962,106,1,60000.0,Occasional / new
+C01598,16,3,236000.0,Occasional / new
+C04022,26,1,125000.0,Occasional / new
+C02187,338,2,225300.0,Lost / churned
+C00359,254,1,153000.0,Occasional / new
+C02138,125,4,437600.0,Loyal regulars
+C01653,305,1,283000.0,Lost / churned
+C03055,110,2,296000.0,Occasional / new
+C02314,66,6,2657000.0,Loyal regulars
+C02680,44,2,60000.0,Occasional / new
+C01100,560,1,18000.0,Lost / churned
+C03820,375,1,18000.0,Occasional / new
+C02594,432,1,25000.0,Lost / churned
+C04551,285,1,80000.0,Occasional / new
+C02437,51,1,85000.0,Occasional / new
+C02169,138,1,25000.0,Occasional / new
+C01634,32,1,90000.0,Occasional / new
+C01193,319,1,1370000.0,Lost / churned
+C04005,267,5,542950.0,Lost / churned
+C01694,222,1,25000.0,Occasional / new
+C04329,5,2,320000.0,Occasional / new
+C00823,29,2,202000.0,Occasional / new
+C00328,318,1,175000.0,Occasional / new
+C02172,10,6,434000.0,Loyal regulars
+C02791,100,1,65000.0,Occasional / new
+C00829,97,3,316000.0,Occasional / new
+C02300,101,3,518000.0,Loyal regulars
+C00458,81,3,504000.0,Loyal regulars
+C02989,210,2,285000.0,Occasional / new
+C01306,237,2,186000.0,Occasional / new
+C04148,128,2,340000.0,Occasional / new
+C04393,109,3,184000.0,Occasional / new
+C04388,278,1,210000.0,Occasional / new
+C03621,218,2,183000.0,Occasional / new
+C00008,7,1,144000.0,Occasional / new
+C00238,426,2,551000.0,Lost / churned
+C02313,24,2,273000.0,Occasional / new
+C00836,342,2,91000.0,Lost / churned
+C03898,416,1,50000.0,Lost / churned
+C01186,28,1,80000.0,Occasional / new
+C01999,167,1,106000.0,Occasional / new
+C00072,3,9,2297800.0,Champions (VIP)
+C01351,39,9,2557000.0,Champions (VIP)
+C01330,25,12,3085700.0,Champions (VIP)
+C00376,5,6,1037000.0,Loyal regulars
+C00721,58,4,762000.0,Loyal regulars
+C03308,18,5,900000.0,Loyal regulars
+C02756,170,2,983000.0,Loyal regulars
+C00292,109,6,996600.0,Loyal regulars
+C03303,21,8,851000.0,Loyal regulars
+C00312,2,10,3114550.0,Champions (VIP)
+C02027,94,6,493000.0,Loyal regulars
+C00302,111,3,649000.0,Loyal regulars
+C01262,467,6,1231000.0,Lost / churned
+C01471,210,6,2769000.0,Loyal regulars
+C02497,347,7,589000.0,Lost / churned
+C03870,475,5,1017000.0,Lost / churned
+C00370,520,7,809000.0,Lost / churned
+C01061,5,3,1005000.0,Loyal regulars
+C02326,350,3,472300.0,Lost / churned
+C01882,341,4,755050.0,Lost / churned
+C03495,5,5,482000.0,Loyal regulars
+C02742,272,3,1004000.0,Lost / churned
+C00362,58,4,480000.0,Loyal regulars
+C03316,36,3,360000.0,Loyal regulars
+C00270,6,2,193000.0,Occasional / new
+C00315,8,1,124000.0,Occasional / new
+C01899,37,1,1350000.0,Loyal regulars
+C01473,316,1,169000.0,Occasional / new
+C01386,15,38,11734750.0,Champions (VIP)
+C01423,3,10,2055000.0,Champions (VIP)
+C03492,4,26,4275300.0,Champions (VIP)
+C02348,443,4,1151000.0,Lost / churned
+C00523,2,29,6658250.0,Champions (VIP)
+C00613,2,22,4879200.0,Champions (VIP)
+C03021,503,4,1076000.0,Lost / churned
+C02093,11,17,4166500.0,Champions (VIP)
+C04182,14,8,2088000.0,Champions (VIP)
+C00990,3,15,3062000.0,Champions (VIP)
+C01674,3,12,1361500.0,Champions (VIP)
+C00524,13,8,1299700.0,Loyal regulars
+C04757,348,4,973000.0,Lost / churned
+C01063,2,31,5507200.0,Champions (VIP)
+C02962,17,7,1150000.0,Loyal regulars
+C02954,5,26,5528150.0,Champions (VIP)
+C01880,44,6,1549000.0,Loyal regulars
+C00404,16,12,2466000.0,Champions (VIP)
+C03516,16,5,870250.0,Loyal regulars
+C04879,1,17,2656100.0,Champions (VIP)
+C03637,366,6,490400.0,Lost / churned
+C02134,173,3,528000.0,Loyal regulars
+C04173,35,16,3408800.0,Champions (VIP)
+C02734,8,11,3745000.0,Champions (VIP)
+C03710,43,13,2202500.0,Champions (VIP)
+C01969,97,3,346000.0,Occasional / new
+C02913,12,29,6436750.0,Champions (VIP)
+C04294,119,12,2792950.0,Champions (VIP)
+C03907,13,15,4359500.0,Champions (VIP)
+C04683,29,13,3840000.0,Champions (VIP)
+C03092,58,6,1244000.0,Loyal regulars
+C04451,62,5,454000.0,Loyal regulars
+C01032,4,11,3220000.0,Champions (VIP)
+C01538,27,16,5712200.0,Champions (VIP)
+C03648,237,6,1482000.0,Loyal regulars
+C03242,66,7,662000.0,Loyal regulars
+C00325,259,5,774000.0,Lost / churned
+C02454,4,17,3086550.0,Champions (VIP)
+C02981,2,15,3510750.0,Champions (VIP)
+C00332,281,8,691800.0,Lost / churned
+C03925,3,9,2841000.0,Champions (VIP)
+C04641,91,6,1485200.0,Loyal regulars
+C03243,2,24,6618300.0,Champions (VIP)
+C03031,234,3,318000.0,Occasional / new
+C03825,107,14,3659000.0,Champions (VIP)
+C02822,122,7,882500.0,Loyal regulars
+C02784,10,21,3895750.0,Champions (VIP)
+C00668,3,12,2514500.0,Champions (VIP)
+C03191,552,4,335000.0,Lost / churned
+C03046,219,7,2264000.0,Loyal regulars
+C03764,246,6,968000.0,Lost / churned
+C03560,554,1,21000.0,Lost / churned
+C02628,10,6,1115000.0,Loyal regulars
+C03326,2,14,4347500.0,Champions (VIP)
+C02617,3,8,2152000.0,Champions (VIP)
+C03232,9,16,3968000.0,Champions (VIP)
+C04415,20,5,282000.0,Loyal regulars
+C00141,30,15,3035000.0,Champions (VIP)
+C03651,235,4,1435000.0,Lost / churned
+C02928,33,14,2872750.0,Champions (VIP)
+C03329,31,35,6730800.0,Champions (VIP)
+C02431,18,8,1028900.0,Loyal regulars
+C00130,154,5,920000.0,Loyal regulars
+C04234,18,7,747650.0,Loyal regulars
+C00816,36,15,2211100.0,Champions (VIP)
+C02403,7,17,3527000.0,Champions (VIP)
+C04835,25,13,3771400.0,Champions (VIP)
+C02401,336,2,441500.0,Lost / churned
+C02622,3,28,5078900.0,Champions (VIP)
+C03808,9,16,3668000.0,Champions (VIP)
+C04734,5,8,1311000.0,Loyal regulars
+C04230,2,18,3457000.0,Champions (VIP)
+C03965,14,15,2825000.0,Champions (VIP)
+C02344,4,9,2084000.0,Champions (VIP)
+C04367,37,9,1996500.0,Champions (VIP)
+C01749,2,29,7448200.0,Champions (VIP)
+C01552,25,14,4482450.0,Champions (VIP)
+C00778,72,6,2170200.0,Loyal regulars
+C02167,13,19,4278750.0,Champions (VIP)
+C02611,47,9,2666000.0,Champions (VIP)
+C00743,58,4,306000.0,Loyal regulars
+C04310,31,9,1726000.0,Champions (VIP)
+C03429,49,5,671000.0,Loyal regulars
+C02665,15,16,4272000.0,Champions (VIP)
+C01489,262,4,669800.0,Lost / churned
+C02788,49,4,316000.0,Loyal regulars
+C02412,22,11,2865000.0,Champions (VIP)
+C00107,203,6,871000.0,Loyal regulars
+C00244,2,14,3878700.0,Champions (VIP)
+C03344,26,5,623000.0,Loyal regulars
+C03253,101,7,1594000.0,Loyal regulars
+C03971,5,35,10357250.0,Champions (VIP)
+C01508,3,12,2782250.0,Champions (VIP)
+C01926,3,13,2736250.0,Champions (VIP)
+C01488,10,12,1789000.0,Champions (VIP)
+C04231,20,9,1283000.0,Loyal regulars
+C00023,1,4,915000.0,Loyal regulars
+C04677,168,7,1146950.0,Loyal regulars
+C04333,118,2,915000.0,Loyal regulars
+C04107,150,3,334000.0,Occasional / new
+C02584,3,18,2804000.0,Champions (VIP)
+C02265,136,5,1601000.0,Loyal regulars
+C01661,4,12,2164000.0,Champions (VIP)
+C02432,50,5,784000.0,Loyal regulars
+C02498,15,6,1302000.0,Loyal regulars
+C03694,121,7,2209000.0,Loyal regulars
+C03799,119,3,604000.0,Loyal regulars
+C00075,3,14,2257500.0,Champions (VIP)
+C00122,39,5,612000.0,Loyal regulars
+C02453,43,4,817000.0,Loyal regulars
+C04712,47,3,553000.0,Loyal regulars
+C01225,9,14,4875000.0,Champions (VIP)
+C02793,101,1,91000.0,Occasional / new
+C04425,16,9,1958000.0,Champions (VIP)
+C00696,75,2,560000.0,Occasional / new
+C00063,31,6,1290000.0,Loyal regulars
+C02149,82,3,676000.0,Loyal regulars
+C00555,78,2,435000.0,Occasional / new
+C00691,4,6,849800.0,Loyal regulars
+C04563,4,15,5502000.0,Champions (VIP)
+C03616,4,10,2115100.0,Champions (VIP)
+C04332,64,10,1857000.0,Champions (VIP)
+C03311,57,7,720000.0,Loyal regulars
+C01385,9,14,2001050.0,Champions (VIP)
+C04401,47,7,1736250.0,Loyal regulars
+C03388,2,16,5941650.0,Champions (VIP)
+C01824,32,8,1261000.0,Loyal regulars
+C00388,2,6,866000.0,Loyal regulars
+C00034,221,3,542000.0,Lost / churned
+C04132,17,10,1187000.0,Champions (VIP)
+C04127,94,7,1299000.0,Loyal regulars
+C03761,3,28,7327500.0,Champions (VIP)
+C01628,172,6,306000.0,Loyal regulars
+C02651,5,6,771000.0,Loyal regulars
+C00809,1,9,1078500.0,Loyal regulars
+C04202,101,5,488000.0,Loyal regulars
+C03527,3,9,1119450.0,Loyal regulars
+C03538,167,3,257000.0,Occasional / new
+C01958,28,15,5439000.0,Champions (VIP)
+C01635,35,11,1896000.0,Champions (VIP)
+C03911,3,18,3834500.0,Champions (VIP)
+C04229,16,9,1407500.0,Loyal regulars
+C04078,5,10,1954000.0,Champions (VIP)
+C02923,21,4,848000.0,Loyal regulars
+C01140,75,5,1219000.0,Loyal regulars
+C03642,8,12,1538000.0,Champions (VIP)
+C03035,4,16,3649000.0,Champions (VIP)
+C02724,49,8,1551000.0,Loyal regulars
+C01266,45,2,290000.0,Occasional / new
+C00756,2,12,2505900.0,Champions (VIP)
+C02474,23,4,662000.0,Loyal regulars
+C00859,30,28,9370000.0,Champions (VIP)
+C03579,68,5,706000.0,Loyal regulars
+C00771,26,11,2292000.0,Champions (VIP)
+C01043,17,7,1321000.0,Loyal regulars
+C04761,26,8,953000.0,Loyal regulars
+C04787,28,8,2407000.0,Champions (VIP)
+C04034,2,30,6438750.0,Champions (VIP)
+C02930,18,7,1095000.0,Loyal regulars
+C03274,3,11,1483000.0,Champions (VIP)
+C01930,2,29,8128550.0,Champions (VIP)
+C04906,1,7,1075250.0,Loyal regulars
+C02835,2,4,300500.0,Loyal regulars
+C00846,22,12,3004000.0,Champions (VIP)
+C02759,14,3,243000.0,Occasional / new
+C03635,2,13,1917350.0,Champions (VIP)
+C02248,6,18,3912550.0,Champions (VIP)
+C01282,5,4,228000.0,Loyal regulars
+C02218,17,8,1190000.0,Loyal regulars
+C03730,2,14,2999000.0,Champions (VIP)
+C02903,14,7,1338000.0,Loyal regulars
+C02626,141,12,1614000.0,Champions (VIP)
+C00399,488,4,455000.0,Lost / churned
+C03963,46,12,4201000.0,Champions (VIP)
+C03202,415,5,1060000.0,Lost / churned
+C00313,109,9,1057000.0,Loyal regulars
+C04872,18,10,2115750.0,Champions (VIP)
+C04969,457,5,632000.0,Lost / churned
+C02698,248,9,1098900.0,Loyal regulars
+C04438,77,7,1667000.0,Loyal regulars
+C02375,424,7,934000.0,Lost / churned
+C02085,3,15,3348000.0,Champions (VIP)
+C01819,9,27,4975500.0,Champions (VIP)
+C02426,32,9,3505000.0,Champions (VIP)
+C03631,8,12,2061800.0,Champions (VIP)
+C03918,87,8,2080400.0,Loyal regulars
+C04021,24,12,1996500.0,Champions (VIP)
+C02383,15,15,3747000.0,Champions (VIP)
+C04473,8,24,6977000.0,Champions (VIP)
+C00531,87,5,810000.0,Loyal regulars
+C01735,122,4,155000.0,Occasional / new
+C03887,11,14,3254000.0,Champions (VIP)
+C00487,10,14,3799000.0,Champions (VIP)
+C02399,11,8,1206000.0,Loyal regulars
+C01309,36,12,3795000.0,Champions (VIP)
+C04762,240,4,441000.0,Lost / churned
+C02356,30,14,2763850.0,Champions (VIP)
+C01097,328,2,377000.0,Lost / churned
+C03581,576,3,1085000.0,Lost / churned
+C01176,260,3,1000000.0,Lost / churned
+C03741,524,3,510000.0,Lost / churned
+C01405,83,8,1492000.0,Loyal regulars
+C01511,50,2,535000.0,Occasional / new
+C04866,185,8,1914000.0,Loyal regulars
+C04773,90,9,1845550.0,Champions (VIP)
+C04362,37,18,4379900.0,Champions (VIP)
+C03943,2,11,2328000.0,Champions (VIP)
+C00085,4,14,4639700.0,Champions (VIP)
+C01852,51,3,668000.0,Loyal regulars
+C00898,80,2,219000.0,Occasional / new
+C04843,9,6,2817000.0,Loyal regulars
+C04613,160,5,654300.0,Loyal regulars
+C03924,21,12,2083500.0,Champions (VIP)
+C00749,24,12,1398500.0,Champions (VIP)
+C03641,2,5,769500.0,Loyal regulars
+C02116,80,3,249000.0,Occasional / new
+C01345,55,4,914000.0,Loyal regulars
+C01603,212,2,329000.0,Occasional / new
+C02700,148,9,3022000.0,Champions (VIP)
+C03922,47,6,633000.0,Loyal regulars
+C04885,5,10,1998000.0,Champions (VIP)
+C00976,41,5,670000.0,Loyal regulars
+C04817,34,6,595000.0,Loyal regulars
+C00139,151,8,1577000.0,Loyal regulars
+C01935,4,8,1104000.0,Loyal regulars
+C04711,108,6,1092000.0,Loyal regulars
+C04800,33,4,2678000.0,Loyal regulars
+C00061,3,16,7126500.0,Champions (VIP)
+C04422,11,15,4242000.0,Champions (VIP)
+C00895,3,14,2588000.0,Champions (VIP)
+C00944,22,11,1542000.0,Champions (VIP)
+C01972,49,6,1632000.0,Loyal regulars
+C03502,23,3,225000.0,Occasional / new
+C00502,51,3,298000.0,Occasional / new
+C04458,12,15,1951000.0,Champions (VIP)
+C01161,6,7,1920000.0,Loyal regulars
+C01808,2,15,5195000.0,Champions (VIP)
+C03460,45,10,2408000.0,Champions (VIP)
+C03103,23,3,369000.0,Loyal regulars
+C02082,39,8,1782000.0,Loyal regulars
+C04539,49,3,210000.0,Occasional / new
+C00674,33,4,726000.0,Loyal regulars
+C00280,150,5,308000.0,Loyal regulars
+C04100,25,7,830000.0,Loyal regulars
+C00342,137,6,1210000.0,Loyal regulars
+C04057,33,6,1431000.0,Loyal regulars
+C01646,18,5,581000.0,Loyal regulars
+C01817,53,10,1649000.0,Champions (VIP)
+C02475,93,13,5243900.0,Champions (VIP)
+C01979,13,2,425000.0,Occasional / new
+C03099,47,10,2630000.0,Champions (VIP)
+C00371,75,1,165000.0,Occasional / new
+C02424,64,9,2532000.0,Champions (VIP)
+C00536,20,10,1585000.0,Champions (VIP)
+C00256,45,5,1772000.0,Loyal regulars
+C03840,2,11,2131000.0,Champions (VIP)
+C00155,22,4,626000.0,Loyal regulars
+C01534,6,4,237000.0,Loyal regulars
+C01805,6,8,1406000.0,Loyal regulars
+C03027,2,12,2009700.0,Champions (VIP)
+C01973,276,1,200000.0,Occasional / new
+C04317,100,3,744000.0,Loyal regulars
+C03141,4,8,2196000.0,Champions (VIP)
+C03673,10,6,741000.0,Loyal regulars
+C00999,83,3,289000.0,Occasional / new
+C03145,476,4,863000.0,Lost / churned
+C00592,499,2,1665000.0,Lost / churned
+C00050,346,2,209000.0,Lost / churned
+C00861,174,6,1225000.0,Loyal regulars
+C03969,25,14,1699250.0,Champions (VIP)
+C02190,82,5,803000.0,Loyal regulars
+C02291,393,5,3539000.0,Lost / churned
+C00753,115,4,605700.0,Loyal regulars
+C00389,382,4,660000.0,Lost / churned
+C02825,164,3,447350.0,Occasional / new
+C04809,329,2,201000.0,Lost / churned
+C04028,321,4,799000.0,Lost / churned
+C03110,9,12,1915000.0,Champions (VIP)
+C03599,147,4,782000.0,Loyal regulars
+C02106,75,5,739750.0,Loyal regulars
+C00136,151,3,786000.0,Loyal regulars
+C00711,130,9,2855000.0,Champions (VIP)
+C04002,9,4,728000.0,Loyal regulars
+C00184,246,7,2121000.0,Loyal regulars
+C04989,90,4,480000.0,Loyal regulars
+C01094,33,9,2325500.0,Champions (VIP)
+C02140,382,2,170000.0,Lost / churned
+C03951,160,8,1788200.0,Loyal regulars
+C01311,66,5,1295000.0,Loyal regulars
+C01058,319,4,649000.0,Lost / churned
+C00869,8,6,1478000.0,Loyal regulars
+C04102,286,6,403000.0,Lost / churned
+C01389,10,7,617000.0,Loyal regulars
+C00272,18,8,1230300.0,Loyal regulars
+C00799,284,3,269950.0,Lost / churned
+C01451,139,5,1135000.0,Loyal regulars
+C01686,16,8,1415000.0,Loyal regulars
+C03844,3,8,1496350.0,Loyal regulars
+C00500,139,4,1187000.0,Loyal regulars
+C01563,102,3,605000.0,Loyal regulars
+C00131,10,9,1068000.0,Loyal regulars
+C02419,6,10,1504000.0,Champions (VIP)
+C01545,11,5,872000.0,Loyal regulars
+C04072,59,3,655000.0,Loyal regulars
+C00755,183,3,377000.0,Occasional / new
+C00383,24,5,1178000.0,Loyal regulars
+C03729,46,6,766000.0,Loyal regulars
+C03591,4,10,2091100.0,Champions (VIP)
+C02931,33,4,604000.0,Loyal regulars
+C01751,134,6,639000.0,Loyal regulars
+C00259,41,9,1396000.0,Loyal regulars
+C04723,3,14,4560000.0,Champions (VIP)
+C04117,2,14,3220250.0,Champions (VIP)
+C01894,157,3,424000.0,Occasional / new
+C01864,4,15,3886200.0,Champions (VIP)
+C00483,24,8,980000.0,Loyal regulars
+C04685,96,5,534000.0,Loyal regulars
+C03784,54,5,1728000.0,Loyal regulars
+C01197,78,2,420000.0,Occasional / new
+C04869,18,14,3895000.0,Champions (VIP)
+C04736,21,8,1180000.0,Loyal regulars
+C00481,15,8,2207000.0,Champions (VIP)
+C01292,6,4,745000.0,Loyal regulars
+C04487,16,11,4057000.0,Champions (VIP)
+C04116,9,4,650000.0,Loyal regulars
+C02438,199,1,175000.0,Occasional / new
+C04995,165,6,1471000.0,Loyal regulars
+C03083,43,12,1023950.0,Champions (VIP)
+C03979,87,5,682000.0,Loyal regulars
+C00528,83,6,1393000.0,Loyal regulars
+C04815,129,1,25000.0,Occasional / new
+C03902,101,7,1198000.0,Loyal regulars
+C04379,12,7,1798000.0,Loyal regulars
+C00055,2,17,2677200.0,Champions (VIP)
+C01611,41,1,37000.0,Occasional / new
+C02056,18,3,415000.0,Loyal regulars
+C04785,18,2,455000.0,Occasional / new
+C02754,6,6,1689000.0,Loyal regulars
+C01121,1,5,811000.0,Loyal regulars
+C02941,34,6,2231000.0,Loyal regulars
+C02071,74,2,275000.0,Occasional / new
+C01885,25,7,1352000.0,Loyal regulars
+C03964,384,9,1982000.0,Lost / churned
+C03990,121,4,340700.0,Loyal regulars
+C02377,338,5,680750.0,Lost / churned
+C00160,37,8,1593000.0,Loyal regulars
+C01689,325,4,1030000.0,Lost / churned
+C02805,248,3,185000.0,Occasional / new
+C02745,151,4,888000.0,Loyal regulars
+C02324,102,8,1817600.0,Loyal regulars
+C03866,217,3,324000.0,Occasional / new
+C03404,71,7,1601000.0,Loyal regulars
+C03590,199,6,931250.0,Loyal regulars
+C02850,9,8,1977000.0,Champions (VIP)
+C00227,4,9,1392500.0,Loyal regulars
+C00380,34,5,718500.0,Loyal regulars
+C02511,344,1,45000.0,Occasional / new
+C01936,77,8,1040000.0,Loyal regulars
+C01627,41,4,751000.0,Loyal regulars
+C04699,42,2,284000.0,Occasional / new
+C04674,4,5,362000.0,Loyal regulars
+C02132,48,12,1515000.0,Champions (VIP)
+C01235,174,1,439000.0,Occasional / new
+C00123,6,19,2893000.0,Champions (VIP)
+C02354,2,6,920500.0,Loyal regulars
+C04755,89,4,872000.0,Loyal regulars
+C03276,3,6,492500.0,Loyal regulars
+C00542,10,5,894000.0,Loyal regulars
+C00705,3,8,1076000.0,Loyal regulars
+C02240,166,4,850000.0,Loyal regulars
+C02142,2,5,836000.0,Loyal regulars
+C00225,152,4,181000.0,Occasional / new
+C01440,108,1,79000.0,Occasional / new
+C02922,80,1,395000.0,Occasional / new
+C02429,26,4,1531000.0,Loyal regulars
+C02535,3,4,652750.0,Loyal regulars
+C01419,24,7,1069000.0,Loyal regulars
+C04811,3,4,398000.0,Loyal regulars
+C01725,55,1,73000.0,Occasional / new
+C00127,456,6,972000.0,Lost / churned
+C04267,20,8,1457000.0,Loyal regulars
+C02890,123,4,1166000.0,Loyal regulars
+C03044,3,3,390000.0,Loyal regulars
+C00255,215,3,777000.0,Loyal regulars
+C00308,2,4,560000.0,Loyal regulars
+C02037,462,3,669000.0,Lost / churned
+C01218,142,3,406000.0,Occasional / new
+C03473,38,8,2536750.0,Champions (VIP)
+C00425,95,2,846000.0,Loyal regulars
+C04380,252,6,563000.0,Lost / churned
+C03235,289,2,819000.0,Lost / churned
+C04796,113,6,843000.0,Loyal regulars
+C04373,2,5,1493000.0,Loyal regulars
+C01837,147,5,261600.0,Occasional / new
+C03468,116,7,1410000.0,Loyal regulars
+C01203,144,1,62000.0,Occasional / new
+C04698,3,8,1841600.0,Champions (VIP)
+C02839,107,11,1871000.0,Champions (VIP)
+C00172,74,7,817000.0,Loyal regulars
+C01740,58,4,726000.0,Loyal regulars
+C02636,3,3,361300.0,Loyal regulars
+C00288,6,3,313000.0,Loyal regulars
+C04986,198,2,393000.0,Occasional / new
+C04857,150,2,36000.0,Occasional / new
+C00468,41,7,1066000.0,Loyal regulars
+C02732,2,3,155800.0,Occasional / new
+C02101,2,9,2245500.0,Champions (VIP)
+C00044,18,5,1115000.0,Loyal regulars
+C00845,61,2,335000.0,Occasional / new
+C01786,31,5,423000.0,Loyal regulars
+C03483,20,11,2326000.0,Champions (VIP)
+C02299,22,3,272000.0,Occasional / new
+C03395,2,4,918000.0,Loyal regulars
+C04764,24,2,663000.0,Loyal regulars
+C04928,36,6,740000.0,Loyal regulars
+C01230,175,2,356000.0,Occasional / new
+C00202,3,3,452000.0,Loyal regulars
+C04622,501,7,1374000.0,Lost / churned
+C00168,528,4,266000.0,Lost / churned
+C03957,71,6,1261000.0,Loyal regulars
+C02039,315,4,565000.0,Lost / churned
+C02961,148,8,1565750.0,Loyal regulars
+C01542,162,5,642000.0,Loyal regulars
+C04014,221,3,845000.0,Lost / churned
+C01732,536,3,473000.0,Lost / churned
+C04929,29,5,570600.0,Loyal regulars
+C04593,8,5,885000.0,Loyal regulars
+C01526,49,4,594650.0,Loyal regulars
+C04887,313,3,382000.0,Lost / churned
+C02405,292,4,1064000.0,Lost / churned
+C03736,26,6,1859000.0,Loyal regulars
+C01413,25,6,701000.0,Loyal regulars
+C04366,31,5,331000.0,Loyal regulars
+C01057,125,4,436000.0,Loyal regulars
+C02381,114,5,1033000.0,Loyal regulars
+C02266,1,2,498000.0,Loyal regulars
+C00919,98,7,1105000.0,Loyal regulars
+C02158,34,7,1083000.0,Loyal regulars
+C00854,109,2,504000.0,Occasional / new
+C04027,95,4,1080000.0,Loyal regulars
+C00080,7,4,1776000.0,Loyal regulars
+C02287,95,2,435000.0,Occasional / new
+C01662,27,4,537000.0,Loyal regulars
+C03330,4,5,658000.0,Loyal regulars
+C04204,4,2,447000.0,Occasional / new
+C02911,104,3,124000.0,Occasional / new
+C01726,189,3,1481000.0,Loyal regulars
+C03908,44,3,1245000.0,Loyal regulars
+C04858,170,3,271000.0,Occasional / new
+C01773,57,2,301000.0,Occasional / new
+C01949,217,3,208000.0,Occasional / new
+C04053,272,1,168000.0,Occasional / new
+C02452,266,1,70000.0,Occasional / new
+C00932,24,3,827000.0,Loyal regulars
+C01989,232,8,1551500.0,Loyal regulars
+C00329,347,4,487100.0,Lost / churned
+C00774,273,2,170000.0,Occasional / new
+C02649,17,4,338000.0,Loyal regulars
+C02974,39,5,746000.0,Loyal regulars
+C02080,101,3,945000.0,Loyal regulars
+C00446,110,4,960000.0,Loyal regulars
+C00887,74,3,480000.0,Loyal regulars
+C01795,53,2,898000.0,Loyal regulars
+C03337,79,3,306000.0,Occasional / new
+C04899,60,6,546000.0,Loyal regulars
+C01703,10,2,107000.0,Occasional / new
+C02568,15,9,4801500.0,Champions (VIP)
+C03507,10,2,94000.0,Occasional / new
+C02494,389,6,1216000.0,Lost / churned
+C02090,19,4,270000.0,Loyal regulars
+C04349,335,3,477000.0,Lost / churned
+C01879,157,3,401000.0,Occasional / new
+C02691,12,3,604500.0,Loyal regulars
+C02076,17,8,1672400.0,Loyal regulars
+C00181,3,5,974000.0,Loyal regulars
+C02181,198,2,134000.0,Occasional / new
+C00626,116,4,1476000.0,Loyal regulars
+C03084,20,3,161000.0,Occasional / new
+C04970,7,7,863000.0,Loyal regulars
+C01741,61,2,369000.0,Occasional / new
+C02643,60,2,845000.0,Loyal regulars
+C01256,111,2,350000.0,Occasional / new
+C04064,59,1,160000.0,Occasional / new
+C00367,62,2,287000.0,Occasional / new
+C03345,3,2,98000.0,Occasional / new
+C03839,349,3,827000.0,Lost / churned
+C00135,313,4,510000.0,Lost / churned
+C00194,309,3,499450.0,Lost / churned
+C02539,70,3,500000.0,Loyal regulars
+C01590,73,4,362000.0,Loyal regulars
+C00954,26,3,890000.0,Loyal regulars
+C03360,20,4,1267000.0,Loyal regulars
+C03275,3,3,601000.0,Loyal regulars
+C02515,28,3,562000.0,Loyal regulars
+C02875,22,9,1122000.0,Loyal regulars
+C00125,2,5,459200.0,Loyal regulars
+C00738,41,4,519000.0,Loyal regulars
+C03183,43,10,2175000.0,Champions (VIP)
+C03024,5,2,168000.0,Occasional / new
+C04691,74,3,988000.0,Loyal regulars
+C03256,283,5,997000.0,Lost / churned
+C02079,176,2,205000.0,Occasional / new
+C01730,205,1,65000.0,Occasional / new
+C00792,53,4,719000.0,Loyal regulars
+C02047,144,2,120000.0,Occasional / new
+C04732,29,2,512000.0,Loyal regulars
+C04983,51,2,78000.0,Occasional / new
+C03347,69,3,218000.0,Occasional / new
+C04153,20,2,98000.0,Occasional / new
+C03927,479,1,172000.0,Lost / churned
+C01050,303,3,380400.0,Lost / churned
+C00777,68,2,368000.0,Occasional / new
+C00767,359,1,243000.0,Lost / churned
+C04813,53,2,420000.0,Occasional / new
+C04534,14,3,227000.0,Occasional / new
+C01764,85,2,52000.0,Occasional / new
+C04010,12,3,197000.0,Occasional / new
+C03195,117,3,359000.0,Occasional / new
+C03487,340,1,175000.0,Lost / churned
+C04829,293,2,193400.0,Lost / churned
+C00183,79,3,941000.0,Loyal regulars
+C02590,113,4,545000.0,Loyal regulars
+C00651,167,1,145000.0,Occasional / new
+C01139,116,1,95000.0,Occasional / new
+C01794,92,3,188000.0,Occasional / new
+C03078,98,5,456000.0,Loyal regulars
+C00926,3,3,415000.0,Loyal regulars
+C00811,40,2,313000.0,Occasional / new
+C03367,122,3,428000.0,Occasional / new
+C02295,24,3,360000.0,Loyal regulars
+C02831,86,2,185000.0,Occasional / new
+C00134,48,2,118000.0,Occasional / new
+C01920,42,4,443000.0,Loyal regulars
+C00784,54,2,188000.0,Occasional / new
+C03700,48,3,304000.0,Occasional / new
+C03801,15,1,55000.0,Occasional / new
+C04074,340,2,288500.0,Lost / churned
+C00419,24,4,377000.0,Loyal regulars
+C04083,137,2,1570000.0,Loyal regulars
+C03510,30,4,481000.0,Loyal regulars
+C03301,177,1,210000.0,Occasional / new
+C02648,62,3,266000.0,Occasional / new
+C02534,124,2,545000.0,Occasional / new
+C00875,361,1,96000.0,Lost / churned
+C04859,112,2,77000.0,Occasional / new
+C02532,27,1,104000.0,Occasional / new
+C04818,183,1,930000.0,Occasional / new
+C04312,25,3,189000.0,Occasional / new
+C02261,21,7,1027000.0,Loyal regulars
+C03430,321,2,178000.0,Lost / churned
+C02491,10,2,710000.0,Loyal regulars
+C00997,510,1,135000.0,Lost / churned
+C04488,63,2,36000.0,Occasional / new
+C00559,148,1,175000.0,Occasional / new
+C03713,119,2,316000.0,Occasional / new
+C01572,317,1,110000.0,Occasional / new
+C03082,66,1,35000.0,Occasional / new
+C01716,101,3,970750.0,Loyal regulars
+C01566,502,1,205000.0,Lost / churned
+C03867,12,13,2174000.0,Champions (VIP)
+C03339,2,14,2258300.0,Champions (VIP)
+C00314,452,2,435000.0,Lost / churned
+C03289,6,10,1719000.0,Champions (VIP)
+C01355,18,15,4535000.0,Champions (VIP)
+C01294,63,2,341000.0,Occasional / new
+C02758,108,3,496000.0,Loyal regulars
+C01464,48,5,1237000.0,Loyal regulars
+C00321,25,4,378000.0,Loyal regulars
+C01356,15,5,1376000.0,Loyal regulars
+C01296,262,2,295000.0,Occasional / new
+C02388,4,3,260000.0,Occasional / new
+C01840,25,8,1299000.0,Loyal regulars
+C03258,466,2,160000.0,Lost / churned
+C01481,269,4,402000.0,Lost / churned
+C00871,314,1,65000.0,Occasional / new
+C01861,205,2,170000.0,Occasional / new
+C02339,21,3,437000.0,Loyal regulars
+C03015,6,2,90000.0,Occasional / new
+C00724,197,1,110000.0,Occasional / new
+C00890,18,1,650000.0,Occasional / new
+C01607,25,31,8367800.0,Champions (VIP)
+C00789,4,31,7002150.0,Champions (VIP)
+C04725,3,35,6187000.0,Champions (VIP)
+C02800,46,18,2397650.0,Champions (VIP)
+C01783,59,18,4216450.0,Champions (VIP)
+C02579,437,7,606000.0,Lost / churned
+C00350,122,12,1750000.0,Champions (VIP)
+C00672,501,6,807000.0,Lost / churned
+C00970,81,5,1660000.0,Loyal regulars
+C01333,497,5,1418000.0,Lost / churned
+C02009,31,14,5177000.0,Champions (VIP)
+C01593,6,33,9753800.0,Champions (VIP)
+C03119,4,9,1668000.0,Champions (VIP)
+C02889,25,22,4714500.0,Champions (VIP)
+C00459,129,14,1696550.0,Champions (VIP)
+C04642,25,32,8715700.0,Champions (VIP)
+C02447,10,23,5033000.0,Champions (VIP)
+C00275,451,6,1554000.0,Lost / churned
+C01245,2,33,15644050.0,Champions (VIP)
+C01317,118,8,1525750.0,Loyal regulars
+C04483,3,32,8895900.0,Champions (VIP)
+C01454,84,6,599000.0,Loyal regulars
+C04870,39,26,5637350.0,Champions (VIP)
+C00021,2,19,3226600.0,Champions (VIP)
+C04170,86,11,2359000.0,Champions (VIP)
+C01618,179,7,1958000.0,Loyal regulars
+C02186,27,29,4860000.0,Champions (VIP)
+C01990,3,28,7748350.0,Champions (VIP)
+C01182,3,19,4441500.0,Champions (VIP)
+C02687,16,26,8259200.0,Champions (VIP)
+C03241,388,3,291000.0,Lost / churned
+C00892,14,21,5912050.0,Champions (VIP)
+C01529,53,12,3372000.0,Champions (VIP)
+C03619,37,10,2055000.0,Champions (VIP)
+C00911,198,4,418400.0,Loyal regulars
+C00070,4,14,2492250.0,Champions (VIP)
+C01698,217,13,4092000.0,Champions (VIP)
+C01208,65,13,2852000.0,Champions (VIP)
+C03912,27,32,6601550.0,Champions (VIP)
+C01379,18,5,1089000.0,Loyal regulars
+C03391,11,11,2873000.0,Champions (VIP)
+C01527,73,17,2530450.0,Champions (VIP)
+C03982,298,5,1012200.0,Lost / churned
+C01790,12,16,3665200.0,Champions (VIP)
+C04820,16,23,4188950.0,Champions (VIP)
+C02416,32,8,936000.0,Loyal regulars
+C03420,83,3,362000.0,Occasional / new
+C00102,3,15,5304050.0,Champions (VIP)
+C01649,2,11,2534100.0,Champions (VIP)
+C01803,247,5,437000.0,Lost / churned
+C03309,3,17,2761650.0,Champions (VIP)
+C04571,150,3,457000.0,Occasional / new
+C04896,302,2,420000.0,Lost / churned
+C03540,302,2,160000.0,Lost / churned
+C00841,59,24,7533600.0,Champions (VIP)
+C02581,296,1,113000.0,Occasional / new
+C00601,180,3,1012000.0,Loyal regulars
+C02362,9,6,1154000.0,Loyal regulars
+C04654,31,5,523000.0,Loyal regulars
+C01480,39,10,1926000.0,Champions (VIP)
+C01408,4,29,10478000.0,Champions (VIP)
+C04285,16,29,10344300.0,Champions (VIP)
+C01467,164,2,565000.0,Occasional / new
+C04891,2,15,2622250.0,Champions (VIP)
+C02527,3,26,6436900.0,Champions (VIP)
+C00149,24,14,4244000.0,Champions (VIP)
+C02050,31,4,862000.0,Loyal regulars
+C04198,5,21,4468200.0,Champions (VIP)
+C00143,31,16,4225000.0,Champions (VIP)
+C02915,25,16,4640250.0,Champions (VIP)
+C00700,131,7,856000.0,Loyal regulars
+C00355,56,15,2639800.0,Champions (VIP)
+C02496,11,8,1931000.0,Champions (VIP)
+C01314,535,12,2976000.0,Lost / churned
+C04321,501,3,348000.0,Lost / churned
+C03903,375,6,890000.0,Lost / churned
+C03475,2,35,12293550.0,Champions (VIP)
+C01875,31,7,3592000.0,Champions (VIP)
+C01156,16,27,11141000.0,Champions (VIP)
+C04823,132,10,2515000.0,Champions (VIP)
+C00327,19,14,2473000.0,Champions (VIP)
+C02546,40,8,933000.0,Loyal regulars
+C01966,201,7,1316000.0,Loyal regulars
+C03490,50,13,1881500.0,Champions (VIP)
+C03919,344,2,246000.0,Lost / churned
+C00294,14,12,3878400.0,Champions (VIP)
+C03467,3,20,4588300.0,Champions (VIP)
+C02869,25,10,2197000.0,Champions (VIP)
+C04737,57,14,1648000.0,Champions (VIP)
+C02678,165,7,1507000.0,Loyal regulars
+C03172,45,3,336000.0,Occasional / new
+C01012,2,39,9052550.0,Champions (VIP)
+C02434,4,24,7412400.0,Champions (VIP)
+C02518,4,14,3064500.0,Champions (VIP)
+C00038,3,11,2548000.0,Champions (VIP)
+C03121,38,6,960000.0,Loyal regulars
+C01739,74,13,1716000.0,Champions (VIP)
+C01242,58,6,1180000.0,Loyal regulars
+C04443,35,7,915000.0,Loyal regulars
+C01626,148,6,1801000.0,Loyal regulars
+C03106,44,6,1538000.0,Loyal regulars
+C00759,32,19,4545250.0,Champions (VIP)
+C01813,50,20,5712200.0,Champions (VIP)
+C04819,17,25,11438150.0,Champions (VIP)
+C00595,4,16,3831750.0,Champions (VIP)
+C04824,12,13,4321000.0,Champions (VIP)
+C00980,16,25,7638000.0,Champions (VIP)
+C01178,9,10,1776000.0,Champions (VIP)
+C03377,33,10,1270000.0,Champions (VIP)
+C00058,96,2,210000.0,Occasional / new
+C04374,18,7,773300.0,Loyal regulars
+C03219,3,25,5082350.0,Champions (VIP)
+C04791,23,14,4196000.0,Champions (VIP)
+C00994,40,3,320000.0,Occasional / new
+C00849,117,5,588000.0,Loyal regulars
+C04497,148,2,256000.0,Occasional / new
+C02997,55,4,744000.0,Loyal regulars
+C03688,33,9,840000.0,Loyal regulars
+C01048,11,9,1434000.0,Champions (VIP)
+C03111,132,2,160000.0,Occasional / new
+C03414,51,8,1747700.0,Loyal regulars
+C00438,27,13,4228000.0,Champions (VIP)
+C01328,8,10,2364000.0,Champions (VIP)
+C03355,10,15,3243000.0,Champions (VIP)
+C03684,83,12,4228600.0,Champions (VIP)
+C03659,27,28,9023700.0,Champions (VIP)
+C00226,23,10,1458000.0,Champions (VIP)
+C01234,5,14,2663000.0,Champions (VIP)
+C00079,36,4,740000.0,Loyal regulars
+C02260,3,13,2225000.0,Champions (VIP)
+C02794,38,7,1716000.0,Loyal regulars
+C02582,24,6,832000.0,Loyal regulars
+C00620,21,6,867000.0,Loyal regulars
+C02441,57,4,487200.0,Loyal regulars
+C00585,21,15,7898850.0,Champions (VIP)
+C01331,1,13,2554000.0,Champions (VIP)
+C00001,16,9,1412400.0,Loyal regulars
+C01304,15,10,1481000.0,Champions (VIP)
+C00985,32,3,660000.0,Loyal regulars
+C02292,31,1,285000.0,Occasional / new
+C01441,2,5,1008300.0,Loyal regulars
+C00624,26,5,969000.0,Loyal regulars
+C01148,8,13,2522000.0,Champions (VIP)
+C01395,24,29,8327550.0,Champions (VIP)
+C04237,79,3,214000.0,Occasional / new
+C00679,30,11,3575000.0,Champions (VIP)
+C04434,57,6,613000.0,Loyal regulars
+C04134,23,7,630000.0,Loyal regulars
+C04006,168,10,2596000.0,Champions (VIP)
+C03177,2,8,1199750.0,Loyal regulars
+C03595,95,9,1959000.0,Champions (VIP)
+C02774,18,8,2697000.0,Champions (VIP)
+C00885,110,4,1075000.0,Loyal regulars
+C03455,8,10,715000.0,Loyal regulars
+C02832,2,16,3012300.0,Champions (VIP)
+C01340,18,6,970400.0,Loyal regulars
+C00442,147,4,740750.0,Loyal regulars
+C04721,26,9,1133000.0,Loyal regulars
+C03284,3,11,2396500.0,Champions (VIP)
+C00435,12,9,3852000.0,Champions (VIP)
+C00485,114,3,431000.0,Occasional / new
+C01209,103,3,719000.0,Loyal regulars
+C02053,36,3,572000.0,Loyal regulars
+C02337,3,18,2845000.0,Champions (VIP)
+C00863,26,7,1666800.0,Loyal regulars
+C04956,19,8,1065000.0,Loyal regulars
+C04979,65,8,1446900.0,Loyal regulars
+C01954,12,5,1066000.0,Loyal regulars
+C00177,31,10,1779000.0,Champions (VIP)
+C00857,2,10,1960800.0,Champions (VIP)
+C04441,23,2,346000.0,Occasional / new
+C03142,22,2,619000.0,Loyal regulars
+C04590,3,6,1314000.0,Loyal regulars
+C03375,12,27,9274250.0,Champions (VIP)
+C01326,10,5,1915000.0,Loyal regulars
+C01458,5,16,3342000.0,Champions (VIP)
+C04067,6,6,1814000.0,Loyal regulars
+C01132,5,16,2357000.0,Champions (VIP)
+C02659,4,13,2780000.0,Champions (VIP)
+C04346,3,5,919000.0,Loyal regulars
+C02433,2,2,230750.0,Occasional / new
+C01555,1,8,825550.0,Loyal regulars
+C00850,4,14,2473400.0,Champions (VIP)
+C00717,67,19,5568700.0,Champions (VIP)
+C03798,79,8,1457000.0,Loyal regulars
+C01438,46,4,718000.0,Loyal regulars
+C04161,16,2,766000.0,Loyal regulars
+C03587,199,9,1461700.0,Loyal regulars
+C03774,63,4,645000.0,Loyal regulars
+C02593,487,7,938000.0,Lost / churned
+C04693,17,23,6740000.0,Champions (VIP)
+C00684,263,5,674000.0,Lost / churned
+C04570,111,3,654000.0,Loyal regulars
+C03006,570,5,1543000.0,Lost / churned
+C04523,20,11,4846000.0,Champions (VIP)
+C04947,4,23,10362300.0,Champions (VIP)
+C02740,398,6,1509000.0,Lost / churned
+C00701,331,5,666000.0,Lost / churned
+C01496,30,11,1510850.0,Champions (VIP)
+C01998,33,8,2993000.0,Champions (VIP)
+C03400,339,3,468550.0,Lost / churned
+C02558,8,12,2545000.0,Champions (VIP)
+C02191,319,5,524950.0,Lost / churned
+C00917,318,6,822100.0,Lost / churned
+C03780,110,3,244000.0,Occasional / new
+C00900,3,17,2860600.0,Champions (VIP)
+C00375,352,2,135000.0,Lost / churned
+C04505,346,8,1124750.0,Lost / churned
+C02038,347,2,117000.0,Lost / churned
+C04621,43,16,3730500.0,Champions (VIP)
+C03617,332,3,374000.0,Lost / churned
+C04744,311,3,91000.0,Lost / churned
+C04269,31,14,3923000.0,Champions (VIP)
+C04375,216,7,771000.0,Loyal regulars
+C04763,158,9,867000.0,Loyal regulars
+C03396,11,18,3734700.0,Champions (VIP)
+C02334,3,7,2035600.0,Loyal regulars
+C02646,21,19,5511000.0,Champions (VIP)
+C03529,197,5,834000.0,Loyal regulars
+C00957,10,5,1219000.0,Loyal regulars
+C03740,81,16,4347500.0,Champions (VIP)
+C02682,445,9,907000.0,Lost / churned
+C01073,48,8,1283500.0,Loyal regulars
+C04118,44,8,1618000.0,Loyal regulars
+C00424,110,8,5115550.0,Champions (VIP)
+C04253,22,11,2331000.0,Champions (VIP)
+C04168,102,3,165350.0,Occasional / new
+C02120,91,3,559000.0,Loyal regulars
+C04976,9,2,285000.0,Occasional / new
+C02557,2,16,3453750.0,Champions (VIP)
+C03014,36,6,886000.0,Loyal regulars
+C04468,31,17,3907000.0,Champions (VIP)
+C03236,9,7,907000.0,Loyal regulars
+C00293,8,15,2656800.0,Champions (VIP)
+C04026,25,12,2707000.0,Champions (VIP)
+C04634,45,5,439000.0,Loyal regulars
+C00208,149,9,1889000.0,Loyal regulars
+C02293,35,12,1687000.0,Champions (VIP)
+C00219,2,16,3766250.0,Champions (VIP)
+C01904,72,2,242000.0,Occasional / new
+C02282,130,4,652000.0,Loyal regulars
+C00432,19,7,1159000.0,Loyal regulars
+C00530,93,14,4393000.0,Champions (VIP)
+C01916,22,3,803000.0,Loyal regulars
+C00617,71,3,232000.0,Occasional / new
+C02744,50,11,2697000.0,Champions (VIP)
+C00011,69,4,924000.0,Loyal regulars
+C01370,57,3,427000.0,Loyal regulars
+C03152,2,6,915500.0,Loyal regulars
+C04607,3,7,705500.0,Loyal regulars
+C01479,33,7,1090000.0,Loyal regulars
+C00240,84,4,975000.0,Loyal regulars
+C02109,2,7,908600.0,Loyal regulars
+C02826,72,6,1345000.0,Loyal regulars
+C02541,58,6,958000.0,Loyal regulars
+C02402,17,4,655000.0,Loyal regulars
+C00068,7,11,2462000.0,Champions (VIP)
+C00016,31,1,27000.0,Occasional / new
+C04507,48,6,1179800.0,Loyal regulars
+C02818,3,8,1072000.0,Loyal regulars
+C01376,41,7,761000.0,Loyal regulars
+C01322,27,5,594000.0,Loyal regulars
+C01530,3,17,4406000.0,Champions (VIP)
+C00937,2,22,3237000.0,Champions (VIP)
+C01531,61,4,1120000.0,Loyal regulars
+C02624,88,5,705000.0,Loyal regulars
+C03644,57,6,1626000.0,Loyal regulars
+C02367,71,5,2898000.0,Loyal regulars
+C03349,22,5,856000.0,Loyal regulars
+C01196,96,6,1858000.0,Loyal regulars
+C04707,1,15,2236500.0,Champions (VIP)
+C03139,39,8,1382000.0,Loyal regulars
+C00196,49,6,726000.0,Loyal regulars
+C01289,36,5,1326000.0,Loyal regulars
+C03175,4,4,316500.0,Loyal regulars
+C03667,17,2,239000.0,Occasional / new
+C04126,16,14,3328000.0,Champions (VIP)
+C02318,15,6,653000.0,Loyal regulars
+C02161,11,2,579000.0,Loyal regulars
+C03425,4,2,211000.0,Occasional / new
+C04978,3,7,867400.0,Loyal regulars
+C03647,5,3,356000.0,Loyal regulars
+C03972,4,5,502550.0,Loyal regulars
+C01264,20,5,832000.0,Loyal regulars
+C02340,366,3,431500.0,Lost / churned
+C04667,100,15,2948400.0,Champions (VIP)
+C04888,71,6,1465000.0,Loyal regulars
+C02214,451,6,1265000.0,Lost / churned
+C03039,379,7,1014000.0,Lost / churned
+C00005,432,3,409000.0,Lost / churned
+C04756,235,5,857000.0,Lost / churned
+C02289,390,5,999000.0,Lost / churned
+C01199,19,10,1722850.0,Champions (VIP)
+C02365,360,6,665100.0,Lost / churned
+C03163,35,9,1300000.0,Loyal regulars
+C02118,200,7,1119000.0,Loyal regulars
+C03728,59,7,1369000.0,Loyal regulars
+C02220,2,15,2287000.0,Champions (VIP)
+C02488,31,15,4264000.0,Champions (VIP)
+C02827,510,6,1350000.0,Lost / churned
+C02959,361,4,577000.0,Lost / churned
+C04496,463,3,550000.0,Lost / churned
+C04560,482,1,108000.0,Lost / churned
+C04370,13,14,3110000.0,Champions (VIP)
+C04331,175,8,1715600.0,Loyal regulars
+C02028,53,6,813800.0,Loyal regulars
+C01318,11,9,2025900.0,Champions (VIP)
+C00812,109,4,752000.0,Loyal regulars
+C01755,79,4,1905750.0,Loyal regulars
+C00249,4,6,1393500.0,Loyal regulars
+C04377,14,9,1131000.0,Loyal regulars
+C04650,3,21,8001350.0,Champions (VIP)
+C02351,332,8,1332850.0,Lost / churned
+C04704,2,15,5092400.0,Champions (VIP)
+C03914,15,7,1810000.0,Loyal regulars
+C00377,2,16,3865600.0,Champions (VIP)
+C04575,92,3,216000.0,Occasional / new
+C03169,144,3,206000.0,Occasional / new
+C00486,10,7,2003000.0,Loyal regulars
+C04855,3,13,2508000.0,Champions (VIP)
+C01642,1,6,1230500.0,Loyal regulars
+C01848,39,6,2345000.0,Loyal regulars
+C04404,95,4,797000.0,Loyal regulars
+C01953,1,18,2527900.0,Champions (VIP)
+C00191,82,4,388000.0,Loyal regulars
+C04471,7,10,1684000.0,Champions (VIP)
+C03448,35,9,1041000.0,Loyal regulars
+C01051,31,8,1104800.0,Loyal regulars
+C03753,16,2,221000.0,Occasional / new
+C00646,47,4,2162000.0,Loyal regulars
+C01509,52,4,1191000.0,Loyal regulars
+C02946,10,9,1107000.0,Loyal regulars
+C03150,52,5,1008000.0,Loyal regulars
+C02427,3,11,1595400.0,Champions (VIP)
+C02352,17,4,580000.0,Loyal regulars
+C01901,12,15,3218000.0,Champions (VIP)
+C03450,7,8,755000.0,Loyal regulars
+C00112,183,2,404000.0,Occasional / new
+C03719,320,6,467700.0,Lost / churned
+C01019,261,4,290000.0,Lost / churned
+C00431,82,10,2578050.0,Champions (VIP)
+C01898,168,10,1134750.0,Loyal regulars
+C04964,293,7,1528000.0,Lost / churned
+C01645,67,4,880000.0,Loyal regulars
+C04048,3,4,2952000.0,Loyal regulars
+C02884,22,5,1168000.0,Loyal regulars
+C04735,137,2,552000.0,Occasional / new
+C03449,378,3,1156000.0,Lost / churned
+C03583,33,10,2484000.0,Champions (VIP)
+C03393,116,5,2596400.0,Loyal regulars
+C00546,49,9,1475000.0,Loyal regulars
+C01957,3,2,358000.0,Occasional / new
+C03613,338,4,482600.0,Lost / churned
+C00860,13,8,1891000.0,Champions (VIP)
+C04668,54,4,544000.0,Loyal regulars
+C01137,2,8,1000800.0,Loyal regulars
+C03661,36,6,581000.0,Loyal regulars
+C04973,56,2,1010000.0,Loyal regulars
+C01106,46,2,430000.0,Occasional / new
+C02971,33,3,190000.0,Occasional / new
+C02084,129,3,326000.0,Occasional / new
+C03554,73,10,2156100.0,Champions (VIP)
+C04018,4,4,848900.0,Loyal regulars
+C00466,17,6,859000.0,Loyal regulars
+C02173,16,3,346000.0,Loyal regulars
+C01406,10,8,2818000.0,Champions (VIP)
+C04990,15,4,377000.0,Loyal regulars
+C00478,55,2,294000.0,Occasional / new
+C01874,44,5,1371000.0,Loyal regulars
+C02833,39,5,711000.0,Loyal regulars
+C00215,5,3,481000.0,Loyal regulars
+C04537,206,4,578000.0,Loyal regulars
+C04429,23,13,3691000.0,Champions (VIP)
+C01519,1,5,1495000.0,Loyal regulars
+C02479,53,4,480000.0,Loyal regulars
+C04191,313,2,353000.0,Lost / churned
+C04566,48,7,4370000.0,Champions (VIP)
+C01219,373,2,280000.0,Lost / churned
+C02276,83,7,974950.0,Loyal regulars
+C04457,58,4,358000.0,Loyal regulars
+C04556,230,3,317000.0,Occasional / new
+C04716,277,4,456400.0,Lost / churned
+C01378,438,5,1268000.0,Lost / churned
+C04853,424,2,600000.0,Lost / churned
+C00611,20,8,1368200.0,Loyal regulars
+C02898,15,4,1223800.0,Loyal regulars
+C02469,169,3,922000.0,Loyal regulars
+C02838,265,3,199000.0,Occasional / new
+C03249,22,5,1027000.0,Loyal regulars
+C04154,193,2,464000.0,Occasional / new
+C02919,193,6,1377000.0,Loyal regulars
+C01993,2,3,159000.0,Occasional / new
+C01714,177,1,176000.0,Occasional / new
+C02668,41,7,501000.0,Loyal regulars
+C02250,132,4,1383000.0,Loyal regulars
+C02098,18,2,380000.0,Occasional / new
+C00497,112,2,412000.0,Occasional / new
+C01745,11,10,2352000.0,Champions (VIP)
+C00098,24,6,1055200.0,Loyal regulars
+C01987,76,4,608000.0,Loyal regulars
+C00343,25,3,2135000.0,Loyal regulars
+C04459,68,3,417000.0,Loyal regulars
+C02574,41,2,199000.0,Occasional / new
+C04997,86,2,286000.0,Occasional / new
+C02771,156,5,1375000.0,Loyal regulars
+C01963,169,3,520000.0,Loyal regulars
+C03300,11,6,1596000.0,Loyal regulars
+C00984,16,5,363000.0,Loyal regulars
+C00391,62,3,436000.0,Loyal regulars
+C00421,17,5,700000.0,Loyal regulars
+C04402,1,3,511100.0,Loyal regulars
+C04313,23,1,117000.0,Occasional / new
+C04177,4,3,349000.0,Loyal regulars
+C03899,5,3,562000.0,Loyal regulars
+C01710,367,2,73000.0,Lost / churned
+C03488,191,4,620000.0,Loyal regulars
+C03803,71,5,595000.0,Loyal regulars
+C01705,6,7,1246300.0,Loyal regulars
+C04536,129,2,174000.0,Occasional / new
+C01211,41,5,613000.0,Loyal regulars
+C03315,110,5,637000.0,Loyal regulars
+C00164,66,4,404000.0,Loyal regulars
+C00212,108,3,368000.0,Occasional / new
+C02284,104,3,589000.0,Loyal regulars
+C03942,74,3,446000.0,Loyal regulars
+C00571,33,11,1167900.0,Champions (VIP)
+C03821,31,4,686000.0,Loyal regulars
+C04490,4,4,1450200.0,Loyal regulars
+C01533,188,3,1763000.0,Loyal regulars
+C03562,12,5,766000.0,Loyal regulars
+C03018,112,2,180000.0,Occasional / new
+C03190,9,6,753000.0,Loyal regulars
+C04384,17,5,1084000.0,Loyal regulars
+C04771,27,4,511500.0,Loyal regulars
+C02415,4,7,706700.0,Loyal regulars
+C04092,2,2,186000.0,Occasional / new
+C02350,112,5,1645000.0,Loyal regulars
+C04264,393,3,434000.0,Lost / churned
+C00641,63,5,1520200.0,Loyal regulars
+C03843,475,1,59000.0,Lost / churned
+C00158,114,2,505000.0,Occasional / new
+C02281,360,1,90000.0,Lost / churned
+C02760,267,1,120000.0,Occasional / new
+C04221,242,1,210000.0,Occasional / new
+C04133,362,6,1785200.0,Lost / churned
+C00625,257,1,203000.0,Occasional / new
+C04603,256,7,2693800.0,Loyal regulars
+C01310,178,2,713000.0,Occasional / new
+C04680,138,6,1600000.0,Loyal regulars
+C04485,81,3,550000.0,Loyal regulars
+C04941,127,5,841000.0,Loyal regulars
+C02382,9,7,1400000.0,Loyal regulars
+C03094,34,5,750000.0,Loyal regulars
+C00587,5,8,2121000.0,Champions (VIP)
+C04101,108,3,554000.0,Loyal regulars
+C02671,221,1,339000.0,Occasional / new
+C01504,97,3,456000.0,Loyal regulars
+C01497,90,1,110000.0,Occasional / new
+C03173,35,5,1170000.0,Loyal regulars
+C01970,14,6,1352000.0,Loyal regulars
+C04320,10,5,1093000.0,Loyal regulars
+C02002,50,3,583000.0,Loyal regulars
+C01807,3,3,556500.0,Loyal regulars
+C04821,495,1,190000.0,Lost / churned
+C03384,35,7,1536000.0,Loyal regulars
+C02998,149,4,371000.0,Loyal regulars
+C02547,117,5,1171300.0,Loyal regulars
+C04902,3,8,1034000.0,Loyal regulars
+C02789,272,2,304000.0,Lost / churned
+C00779,206,2,615000.0,Occasional / new
+C01150,175,2,500000.0,Occasional / new
+C03802,77,1,520000.0,Occasional / new
+C02589,37,1,83000.0,Occasional / new
+C02290,13,6,1100000.0,Loyal regulars
+C03299,26,7,2539000.0,Champions (VIP)
+C04298,76,3,545000.0,Loyal regulars
+C03600,8,2,194000.0,Occasional / new
+C01575,285,2,278000.0,Lost / churned
+C04120,289,5,493300.0,Lost / churned
+C04486,570,2,275000.0,Lost / churned
+C03860,294,1,370000.0,Lost / churned
+C04350,201,1,110000.0,Occasional / new
+C02182,29,3,215000.0,Occasional / new
+C00278,32,3,640000.0,Loyal regulars
+C04290,84,3,841000.0,Loyal regulars
+C01747,15,4,677000.0,Loyal regulars
+C04810,38,4,276750.0,Loyal regulars
+C04489,77,1,6000.0,Occasional / new
+C02349,464,6,750000.0,Lost / churned
+C00581,149,4,440000.0,Loyal regulars
+C03683,70,4,706000.0,Loyal regulars
+C03215,69,3,555000.0,Loyal regulars
+C04533,96,3,441000.0,Loyal regulars
+C02097,108,1,6000.0,Occasional / new
+C03081,76,2,684700.0,Loyal regulars
+C04387,12,4,1156000.0,Loyal regulars
+C01681,19,2,242000.0,Occasional / new
+C00033,14,1,376000.0,Occasional / new
+C01592,416,8,1268000.0,Lost / churned
+C02032,406,3,470000.0,Lost / churned
+C01946,57,2,268000.0,Occasional / new
+C04282,197,1,169000.0,Occasional / new
+C04803,158,5,982750.0,Loyal regulars
+C03548,84,2,182000.0,Occasional / new
+C03959,177,1,103000.0,Occasional / new
+C02524,5,4,654000.0,Loyal regulars
+C03950,256,2,113000.0,Occasional / new
+C02460,238,7,1965000.0,Loyal regulars
+C01779,311,1,385000.0,Lost / churned
+C00193,149,4,370000.0,Loyal regulars
+C02704,80,3,207750.0,Occasional / new
+C02135,106,3,484000.0,Loyal regulars
+C03209,23,6,851000.0,Loyal regulars
+C01191,28,2,603000.0,Loyal regulars
+C03645,5,4,894000.0,Loyal regulars
+C02359,22,4,515000.0,Loyal regulars
+C04921,4,4,207500.0,Occasional / new
+C03542,63,2,159000.0,Occasional / new
+C04216,75,3,401000.0,Loyal regulars
+C04084,20,2,375000.0,Occasional / new
+C02725,142,4,464000.0,Loyal regulars
+C04778,154,5,461400.0,Loyal regulars
+C04464,153,2,111000.0,Occasional / new
+C02486,105,2,179000.0,Occasional / new
+C03614,16,2,917000.0,Loyal regulars
+C00230,41,3,501500.0,Loyal regulars
+C03484,333,2,406000.0,Lost / churned
+C03534,196,2,325000.0,Occasional / new
+C04268,49,5,1303000.0,Loyal regulars
+C00145,12,7,785000.0,Loyal regulars
+C04846,314,1,90000.0,Occasional / new
+C01517,166,1,54000.0,Occasional / new
+C00035,115,3,422000.0,Occasional / new
+C04992,32,2,210000.0,Occasional / new
+C02268,74,3,540000.0,Loyal regulars
+C04966,36,1,20000.0,Occasional / new
+C01183,25,2,202000.0,Occasional / new
+C03102,16,3,283000.0,Occasional / new
+C00387,136,1,190000.0,Occasional / new
+C00029,19,2,260000.0,Occasional / new
+C03765,4,3,183500.0,Occasional / new
+C00517,68,2,375000.0,Occasional / new
+C01308,121,1,465000.0,Occasional / new
+C02893,41,3,526000.0,Loyal regulars
+C02813,458,1,135000.0,Lost / churned
+C03222,77,2,86000.0,Occasional / new
+C03189,65,2,470000.0,Occasional / new
+C01303,123,2,460000.0,Occasional / new
+C04066,32,1,35000.0,Occasional / new
+C04577,14,1,18000.0,Occasional / new
+C00821,485,1,210000.0,Lost / churned
+C03663,245,1,110000.0,Occasional / new
+C02566,244,1,72000.0,Occasional / new
+C02633,95,5,1108000.0,Loyal regulars
+C03658,132,2,88000.0,Occasional / new
+C02450,149,1,295000.0,Occasional / new
+C00416,116,2,59000.0,Occasional / new
+C02614,145,2,222000.0,Occasional / new
+C00521,338,2,126000.0,Lost / churned
+C01679,125,1,35000.0,Occasional / new
+C04873,164,1,175000.0,Occasional / new
+C03584,145,1,120000.0,Occasional / new
+C03734,203,1,54000.0,Occasional / new
+C02404,336,1,45000.0,Occasional / new
+C02175,40,2,170000.0,Occasional / new
+C03996,257,1,400000.0,Occasional / new
+C02054,92,2,621000.0,Loyal regulars
+C01672,79,1,210000.0,Occasional / new
+C03165,106,1,85000.0,Occasional / new
+C02131,572,1,88000.0,Lost / churned
+C03749,318,1,175000.0,Occasional / new
+C04703,429,1,51000.0,Lost / churned
+C02335,24,2,96000.0,Occasional / new
+C00748,65,6,730000.0,Loyal regulars
+C02398,50,5,1275000.0,Loyal regulars
+C03264,16,6,898000.0,Loyal regulars
+C02779,425,4,630000.0,Lost / churned
+C01342,433,6,1154000.0,Lost / churned
+C02395,60,5,1168000.0,Loyal regulars
+C00744,17,2,747000.0,Loyal regulars
+C01350,166,2,264000.0,Occasional / new
+C01842,29,4,1483000.0,Loyal regulars
+C03869,50,2,261000.0,Occasional / new
+C00710,62,2,101000.0,Occasional / new
+C03809,72,3,270000.0,Occasional / new
+C00306,196,3,415000.0,Occasional / new
+C00746,9,3,660000.0,Loyal regulars
+C02219,181,7,1204600.0,Loyal regulars
+C00992,84,8,2543000.0,Champions (VIP)
+C02969,107,12,3931000.0,Champions (VIP)
+C04386,25,17,5452000.0,Champions (VIP)
+C01717,3,9,2618000.0,Champions (VIP)
+C03324,343,9,1794100.0,Lost / churned
+C01691,122,5,2794000.0,Loyal regulars
+C04297,366,8,1715000.0,Lost / churned
+C02999,46,6,953000.0,Loyal regulars
+C00443,418,8,1101000.0,Lost / churned
+C01167,24,20,5135500.0,Champions (VIP)
+C00281,298,5,642800.0,Lost / churned
+C04493,98,4,734000.0,Loyal regulars
+C00600,1,9,2375000.0,Champions (VIP)
+C04547,40,8,1295150.0,Loyal regulars
+C02576,105,6,1106000.0,Loyal regulars
+C00151,3,27,6815000.0,Champions (VIP)
+C02019,10,4,462000.0,Loyal regulars
+C04753,350,8,764600.0,Lost / churned
+C04911,2,10,4381950.0,Champions (VIP)
+C01241,1,30,3943100.0,Champions (VIP)
+C02736,9,16,4635800.0,Champions (VIP)
+C04933,187,4,384000.0,Occasional / new
+C02421,17,24,7468200.0,Champions (VIP)
+C02393,335,3,450450.0,Lost / churned
+C00073,8,14,4122250.0,Champions (VIP)
+C01866,78,10,1777000.0,Champions (VIP)
+C02422,289,5,502000.0,Lost / churned
+C02146,11,13,3145000.0,Champions (VIP)
+C02975,2,25,6498900.0,Champions (VIP)
+C03389,4,14,2099100.0,Champions (VIP)
+C00299,39,21,4110800.0,Champions (VIP)
+C00415,9,40,14081750.0,Champions (VIP)
+C02580,45,25,6056550.0,Champions (VIP)
+C03570,3,27,7040900.0,Champions (VIP)
+C04144,81,3,511000.0,Loyal regulars
+C03237,103,4,720000.0,Loyal regulars
+C03296,110,3,950000.0,Loyal regulars
+C02528,59,7,1506000.0,Loyal regulars
+C04289,240,5,532000.0,Lost / churned
+C04356,239,6,1538100.0,Loyal regulars
+C03973,65,5,1811750.0,Loyal regulars
+C02396,113,6,1100000.0,Loyal regulars
+C00659,63,15,4174000.0,Champions (VIP)
+C03720,14,18,7085300.0,Champions (VIP)
+C01347,356,4,1099700.0,Lost / churned
+C00948,21,15,3713000.0,Champions (VIP)
+C03880,35,6,2332000.0,Loyal regulars
+C04337,545,6,773000.0,Lost / churned
+C03086,427,7,1169000.0,Lost / churned
+C01712,4,16,4663350.0,Champions (VIP)
+C01865,452,5,1300000.0,Lost / churned
+C03003,420,7,2008000.0,Lost / churned
+C01559,28,23,7343000.0,Champions (VIP)
+C02640,183,3,586000.0,Loyal regulars
+C01172,3,18,3322750.0,Champions (VIP)
+C00962,435,7,928000.0,Lost / churned
+C00996,429,1,180000.0,Lost / churned
+C02976,268,2,394000.0,Lost / churned
+C01039,359,3,836000.0,Lost / churned
+C04659,3,12,2170450.0,Champions (VIP)
+C02993,396,3,941000.0,Lost / churned
+C04440,191,5,411850.0,Loyal regulars
+C01128,1,16,2498500.0,Champions (VIP)
+C04408,28,14,3544000.0,Champions (VIP)
+C00279,38,18,4191100.0,Champions (VIP)
+C03773,110,2,163000.0,Occasional / new
+C03019,16,26,7349000.0,Champions (VIP)
+C04352,2,10,1442050.0,Champions (VIP)
+C03047,15,27,9783000.0,Champions (VIP)
+C03356,88,4,637000.0,Loyal regulars
+C04875,22,23,6423000.0,Champions (VIP)
+C00395,6,27,10130000.0,Champions (VIP)
+C00610,15,20,6176000.0,Champions (VIP)
+C01704,10,14,2810000.0,Champions (VIP)
+C02536,2,6,1015750.0,Loyal regulars
+C01668,2,9,1760750.0,Champions (VIP)
+C00041,3,21,3351000.0,Champions (VIP)
+C02244,3,18,4229750.0,Champions (VIP)
+C01421,221,5,943000.0,Loyal regulars
+C02716,66,16,3578500.0,Champions (VIP)
+C02461,6,9,1832000.0,Champions (VIP)
+C04758,2,11,925150.0,Loyal regulars
+C01780,3,14,2555300.0,Champions (VIP)
+C02121,58,16,2412700.0,Champions (VIP)
+C01981,11,3,290650.0,Occasional / new
+C01259,6,27,14489000.0,Champions (VIP)
+C01512,3,6,1857500.0,Loyal regulars
+C01483,102,5,872000.0,Loyal regulars
+C00648,18,5,769000.0,Loyal regulars
+C04897,2,3,457400.0,Loyal regulars
+C02439,76,7,1193000.0,Loyal regulars
+C04552,3,30,6023000.0,Champions (VIP)
+C00889,62,4,570000.0,Loyal regulars
+C03636,3,17,4344000.0,Champions (VIP)
+C02843,3,16,3464300.0,Champions (VIP)
+C00786,93,7,1485850.0,Loyal regulars
+C03069,60,10,2720400.0,Champions (VIP)
+C04898,56,6,574000.0,Loyal regulars
+C04965,8,9,973000.0,Loyal regulars
+C04271,3,14,2765700.0,Champions (VIP)
+C03034,88,2,519000.0,Occasional / new
+C01867,130,6,1633000.0,Loyal regulars
+C02606,28,14,3037000.0,Champions (VIP)
+C01368,58,31,8843700.0,Champions (VIP)
+C01558,6,13,3131000.0,Champions (VIP)
+C04478,90,1,381000.0,Occasional / new
+C01460,2,23,5246900.0,Champions (VIP)
+C04649,1,17,4312000.0,Champions (VIP)
+C01168,3,20,6194750.0,Champions (VIP)
+C02010,15,10,1589000.0,Champions (VIP)
+C04991,17,6,653000.0,Loyal regulars
+C03572,11,4,1190000.0,Loyal regulars
+C00495,3,31,9275200.0,Champions (VIP)
+C01818,56,3,438000.0,Loyal regulars
+C01396,48,7,1396000.0,Loyal regulars
+C04327,47,3,679000.0,Loyal regulars
+C01163,1,4,1357000.0,Loyal regulars
+C02531,14,13,1248000.0,Champions (VIP)
+C02147,71,8,3855000.0,Champions (VIP)
+C02483,46,4,832000.0,Loyal regulars
+C01222,1,15,3331250.0,Champions (VIP)
+C01983,3,15,3202000.0,Champions (VIP)
+C00760,204,6,576000.0,Loyal regulars
+C00356,132,7,2205000.0,Loyal regulars
+C04927,15,10,1782000.0,Champions (VIP)
+C01263,138,3,405000.0,Occasional / new
+C04145,4,13,3548650.0,Champions (VIP)
+C02163,3,8,1670500.0,Loyal regulars
+C03305,8,2,265000.0,Occasional / new
+C02836,4,7,1797600.0,Loyal regulars
+C00247,37,8,1404000.0,Loyal regulars
+C02815,28,4,405000.0,Loyal regulars
+C01510,16,7,1617000.0,Loyal regulars
+C02881,53,10,1910000.0,Champions (VIP)
+C04302,67,8,1958000.0,Loyal regulars
+C01442,53,19,2704250.0,Champions (VIP)
+C03822,3,9,1788450.0,Champions (VIP)
+C01564,5,9,2228000.0,Champions (VIP)
+C03905,74,8,826000.0,Loyal regulars
+C04953,57,10,2402000.0,Champions (VIP)
+C04565,18,3,287000.0,Occasional / new
+C00802,33,5,697000.0,Loyal regulars
+C03479,2,9,1272200.0,Loyal regulars
+C03823,11,5,1265000.0,Loyal regulars
+C02194,25,6,911000.0,Loyal regulars
+C04300,17,3,221000.0,Occasional / new
+C03026,4,9,1617800.0,Champions (VIP)
+C03786,13,7,909000.0,Loyal regulars
+C02059,8,16,3884500.0,Champions (VIP)
+C03463,3,29,12642700.0,Champions (VIP)
+C03706,15,7,1078000.0,Loyal regulars
+C02249,7,6,899000.0,Loyal regulars
+C03437,3,11,1197400.0,Champions (VIP)
+C00609,1,5,2247000.0,Loyal regulars
+C04149,3,11,2977300.0,Champions (VIP)
+C01591,2,3,532000.0,Loyal regulars
+C00508,114,5,1124000.0,Loyal regulars
+C00282,36,19,4808000.0,Champions (VIP)
+C00794,55,7,2260000.0,Loyal regulars
+C04540,10,7,970000.0,Loyal regulars
+C00482,109,5,750000.0,Loyal regulars
+C01475,46,3,250000.0,Occasional / new
+C01788,2,18,5035750.0,Champions (VIP)
+C02684,575,7,830000.0,Lost / churned
+C01984,5,7,1709000.0,Loyal regulars
+C00351,568,2,60000.0,Lost / churned
+C01300,31,8,1118000.0,Loyal regulars
+C00634,449,9,1947000.0,Lost / churned
+C03186,5,35,9925750.0,Champions (VIP)
+C01407,315,8,740000.0,Lost / churned
+C04686,384,6,1109000.0,Lost / churned
+C02990,66,4,560000.0,Loyal regulars
+C01153,223,6,716000.0,Loyal regulars
+C04589,101,9,1914000.0,Champions (VIP)
+C03221,42,3,939000.0,Loyal regulars
+C04469,41,9,1264000.0,Loyal regulars
+C03167,18,22,6790500.0,Champions (VIP)
+C00913,3,8,1854000.0,Champions (VIP)
+C03968,91,13,1934400.0,Champions (VIP)
+C04254,3,12,1954900.0,Champions (VIP)
+C02184,57,7,1231250.0,Loyal regulars
+C00040,50,4,790000.0,Loyal regulars
+C03318,162,4,321000.0,Occasional / new
+C00469,31,15,2919400.0,Champions (VIP)
+C03815,32,14,4708000.0,Champions (VIP)
+C04516,5,28,8129300.0,Champions (VIP)
+C03273,246,2,1408000.0,Lost / churned
+C00706,160,4,820000.0,Loyal regulars
+C00804,543,7,629000.0,Lost / churned
+C01127,50,14,2197300.0,Champions (VIP)
+C01700,38,9,3293000.0,Champions (VIP)
+C02176,495,5,819000.0,Lost / churned
+C01461,514,5,843000.0,Lost / churned
+C04750,27,9,2083000.0,Champions (VIP)
+C02000,366,5,580000.0,Lost / churned
+C00039,344,3,673000.0,Lost / churned
+C01702,81,7,1940000.0,Loyal regulars
+C00429,13,8,2085000.0,Champions (VIP)
+C00267,431,4,981000.0,Lost / churned
+C00540,6,7,1595000.0,Loyal regulars
+C04090,2,4,406000.0,Loyal regulars
+C01228,180,3,1059000.0,Loyal regulars
+C04619,330,4,444500.0,Lost / churned
+C02389,314,4,499000.0,Lost / churned
+C01339,14,11,1628000.0,Champions (VIP)
+C00156,1,14,1987000.0,Champions (VIP)
+C04108,157,5,926000.0,Loyal regulars
+C02178,70,4,1111000.0,Loyal regulars
+C03248,257,7,1322350.0,Lost / churned
+C01072,72,10,1413000.0,Champions (VIP)
+C03725,4,9,909000.0,Loyal regulars
+C03571,56,3,617600.0,Loyal regulars
+C01144,38,7,674000.0,Loyal regulars
+C02819,82,4,1015000.0,Loyal regulars
+C03901,3,14,2784000.0,Champions (VIP)
+C01434,13,8,2094000.0,Champions (VIP)
+C00874,182,3,843000.0,Loyal regulars
+C03040,67,6,1533000.0,Loyal regulars
+C01184,190,2,310000.0,Occasional / new
+C00410,180,3,265000.0,Occasional / new
+C00216,137,6,3418000.0,Loyal regulars
+C00808,9,10,1262000.0,Champions (VIP)
+C01945,161,7,1364000.0,Loyal regulars
+C03428,8,10,2504000.0,Champions (VIP)
+C04378,29,3,146000.0,Occasional / new
+C01551,4,16,2250600.0,Champions (VIP)
+C04504,130,9,1596000.0,Loyal regulars
+C02607,67,3,905000.0,Loyal regulars
+C00685,109,2,681000.0,Loyal regulars
+C00817,46,3,1642000.0,Loyal regulars
+C04000,35,10,1766000.0,Champions (VIP)
+C02956,103,3,664000.0,Loyal regulars
+C04087,102,5,1212000.0,Loyal regulars
+C04700,101,6,1009000.0,Loyal regulars
+C01463,54,5,1704000.0,Loyal regulars
+C03497,8,9,1405000.0,Loyal regulars
+C03838,55,9,3819000.0,Champions (VIP)
+C04926,66,7,1672000.0,Loyal regulars
+C03861,8,4,1192000.0,Loyal regulars
+C00036,4,7,1059700.0,Loyal regulars
+C04739,57,3,474650.0,Loyal regulars
+C00453,10,30,4649300.0,Champions (VIP)
+C01400,28,15,3817050.0,Champions (VIP)
+C02731,128,5,798000.0,Loyal regulars
+C00473,48,13,2185000.0,Champions (VIP)
+C01951,163,10,1524000.0,Loyal regulars
+C03576,1,12,2909000.0,Champions (VIP)
+C04675,24,5,960000.0,Loyal regulars
+C04137,72,5,327750.0,Loyal regulars
+C00077,4,6,1190500.0,Loyal regulars
+C03033,53,6,877000.0,Loyal regulars
+C00498,122,4,1760000.0,Loyal regulars
+C00174,5,4,381000.0,Loyal regulars
+C04111,23,7,972500.0,Loyal regulars
+C04628,2,6,1317000.0,Loyal regulars
+C03314,133,8,1619000.0,Loyal regulars
+C02945,6,12,4173000.0,Champions (VIP)
+C04502,3,21,3953500.0,Champions (VIP)
+C00654,45,5,548000.0,Loyal regulars
+C03746,59,2,305000.0,Occasional / new
+C02503,62,3,487000.0,Loyal regulars
+C04279,4,6,785000.0,Loyal regulars
+C00588,25,3,1328000.0,Loyal regulars
+C00848,11,8,2135100.0,Champions (VIP)
+C02270,1,9,1575000.0,Champions (VIP)
+C03020,1,9,888000.0,Loyal regulars
+C01074,23,4,809000.0,Loyal regulars
+C03876,3,5,792000.0,Loyal regulars
+C01651,4,5,849200.0,Loyal regulars
+C02477,9,13,1620000.0,Champions (VIP)
+C02987,42,10,2516200.0,Champions (VIP)
+C03928,131,11,1744000.0,Champions (VIP)
+C01829,24,7,3596000.0,Champions (VIP)
+C04726,9,14,2554000.0,Champions (VIP)
+C00461,249,4,1093000.0,Lost / churned
+C02328,297,5,613000.0,Lost / churned
+C02104,64,8,2095500.0,Champions (VIP)
+C03833,231,4,565500.0,Lost / churned
+C00737,155,4,763500.0,Loyal regulars
+C03419,66,9,3146200.0,Champions (VIP)
+C03767,104,12,2299000.0,Champions (VIP)
+C02400,250,1,160000.0,Occasional / new
+C04447,29,4,775000.0,Loyal regulars
+C01581,86,13,3275450.0,Champions (VIP)
+C03196,343,4,442000.0,Lost / churned
+C00488,40,11,2822000.0,Champions (VIP)
+C02505,33,14,2443000.0,Champions (VIP)
+C01069,539,2,394000.0,Lost / churned
+C01499,294,4,845000.0,Lost / churned
+C01194,23,3,185000.0,Occasional / new
+C00239,285,6,733000.0,Lost / churned
+C02968,93,14,3436000.0,Champions (VIP)
+C00972,62,14,1756000.0,Champions (VIP)
+C03413,49,5,609000.0,Loyal regulars
+C00121,59,10,3220000.0,Champions (VIP)
+C00004,79,4,2131000.0,Loyal regulars
+C03567,259,2,405000.0,Lost / churned
+C00059,174,7,1404000.0,Loyal regulars
+C00503,5,10,1513000.0,Champions (VIP)
+C01891,51,9,1050800.0,Loyal regulars
+C04840,25,7,1266000.0,Loyal regulars
+C01985,193,2,145000.0,Occasional / new
+C03671,113,4,585250.0,Loyal regulars
+C00535,105,9,1254000.0,Loyal regulars
+C04494,128,4,460000.0,Loyal regulars
+C01988,114,5,772000.0,Loyal regulars
+C04209,84,9,734000.0,Loyal regulars
+C03285,62,6,702000.0,Loyal regulars
+C00902,73,9,1537000.0,Loyal regulars
+C00633,58,2,365000.0,Occasional / new
+C02072,69,3,586000.0,Loyal regulars
+C03515,59,12,2974000.0,Champions (VIP)
+C02096,3,9,2430500.0,Champions (VIP)
+C00089,5,7,1761000.0,Loyal regulars
+C00048,143,8,2107750.0,Loyal regulars
+C04318,222,4,809500.0,Loyal regulars
+C04687,58,18,3286300.0,Champions (VIP)
+C01268,10,11,2575000.0,Champions (VIP)
+C03380,3,8,1995650.0,Champions (VIP)
+C03726,104,5,987000.0,Loyal regulars
+C02940,12,10,2697000.0,Champions (VIP)
+C02964,20,6,1258000.0,Loyal regulars
+C02895,75,4,288000.0,Loyal regulars
+C04860,5,17,3476000.0,Champions (VIP)
+C03558,34,7,426000.0,Loyal regulars
+C04109,33,12,2752250.0,Champions (VIP)
+C04545,65,3,134000.0,Occasional / new
+C01977,38,6,573000.0,Loyal regulars
+C02413,44,2,392000.0,Occasional / new
+C02762,22,3,270000.0,Occasional / new
+C03923,40,5,700900.0,Loyal regulars
+C04499,27,11,3650000.0,Champions (VIP)
+C01695,5,16,1620000.0,Champions (VIP)
+C03856,10,2,459000.0,Occasional / new
+C03563,18,7,1153250.0,Loyal regulars
+C04178,17,2,595000.0,Loyal regulars
+C00800,11,5,612000.0,Loyal regulars
+C00578,68,2,329000.0,Occasional / new
+C04671,8,11,2873000.0,Champions (VIP)
+C04749,26,6,796000.0,Loyal regulars
+C04535,66,9,2055000.0,Champions (VIP)
+C04587,148,4,893000.0,Loyal regulars
+C04594,169,6,999000.0,Loyal regulars
+C02428,5,11,1767000.0,Champions (VIP)
+C04013,24,5,872000.0,Loyal regulars
+C02817,329,9,3202250.0,Lost / churned
+C00722,322,1,135000.0,Occasional / new
+C00652,2,5,539000.0,Loyal regulars
+C03650,44,4,810500.0,Loyal regulars
+C03693,237,2,237000.0,Occasional / new
+C01856,304,5,559000.0,Lost / churned
+C04147,359,4,282000.0,Lost / churned
+C04249,23,10,2418200.0,Champions (VIP)
+C02238,199,2,275000.0,Occasional / new
+C03079,84,9,1757000.0,Champions (VIP)
+C04988,30,8,2301000.0,Champions (VIP)
+C00675,26,5,618000.0,Loyal regulars
+C03074,2,7,1506000.0,Loyal regulars
+C00456,270,6,1076300.0,Lost / churned
+C03100,165,6,533750.0,Loyal regulars
+C04690,9,4,950000.0,Loyal regulars
+C02099,11,13,3029500.0,Champions (VIP)
+C01364,37,9,1317000.0,Loyal regulars
+C01198,56,5,1401000.0,Loyal regulars
+C04167,86,5,1067000.0,Loyal regulars
+C04546,18,13,5273000.0,Champions (VIP)
+C00476,68,10,2049000.0,Champions (VIP)
+C02512,1,8,1570500.0,Loyal regulars
+C01724,11,12,1170000.0,Champions (VIP)
+C01911,50,4,712000.0,Loyal regulars
+C04047,4,7,1132600.0,Loyal regulars
+C04342,82,6,777000.0,Loyal regulars
+C02904,158,4,350000.0,Occasional / new
+C01227,49,3,273000.0,Occasional / new
+C00161,55,5,825000.0,Loyal regulars
+C01202,20,7,1400000.0,Loyal regulars
+C03365,79,10,1431450.0,Champions (VIP)
+C03132,23,5,471000.0,Loyal regulars
+C04564,98,4,563000.0,Loyal regulars
+C02583,12,9,2041000.0,Champions (VIP)
+C02251,3,3,180000.0,Occasional / new
+C00499,11,3,284000.0,Occasional / new
+C02970,3,7,1141450.0,Loyal regulars
+C01231,126,3,284000.0,Occasional / new
+C03070,347,3,348500.0,Lost / churned
+C04501,38,11,2687000.0,Champions (VIP)
+C00560,351,3,324500.0,Lost / churned
+C02286,6,9,898000.0,Loyal regulars
+C03293,59,3,960000.0,Loyal regulars
+C02953,191,7,1366000.0,Loyal regulars
+C01254,494,5,1456000.0,Lost / churned
+C01133,368,1,319000.0,Lost / churned
+C04922,2,5,823300.0,Loyal regulars
+C02078,24,8,778000.0,Loyal regulars
+C04788,287,9,1246000.0,Lost / churned
+C04993,318,2,418000.0,Lost / churned
+C04980,210,2,279000.0,Occasional / new
+C01053,190,3,260000.0,Occasional / new
+C04381,37,8,1310000.0,Loyal regulars
+C01009,222,2,810000.0,Lost / churned
+C01027,72,5,760000.0,Loyal regulars
+C01641,58,7,1447000.0,Loyal regulars
+C02707,20,8,1696000.0,Loyal regulars
+C04799,14,8,1888000.0,Champions (VIP)
+C00340,70,1,24000.0,Occasional / new
+C04278,43,5,716400.0,Loyal regulars
+C01707,33,3,136000.0,Occasional / new
+C02796,4,17,3236500.0,Champions (VIP)
+C01713,3,4,645000.0,Loyal regulars
+C04184,2,11,1118000.0,Champions (VIP)
+C03427,184,3,718000.0,Loyal regulars
+C01392,33,10,3806000.0,Champions (VIP)
+C01359,83,4,705000.0,Loyal regulars
+C00231,28,3,590000.0,Loyal regulars
+C02876,36,3,1120000.0,Loyal regulars
+C03827,48,6,933000.0,Loyal regulars
+C01448,114,2,195000.0,Occasional / new
+C04223,7,4,449000.0,Loyal regulars
+C00615,554,6,609000.0,Lost / churned
+C01915,86,2,170000.0,Occasional / new
+C03900,359,4,1197000.0,Lost / churned
+C01344,338,3,438000.0,Lost / churned
+C04299,142,2,275000.0,Occasional / new
+C03607,270,7,1637000.0,Lost / churned
+C00109,121,2,310000.0,Occasional / new
+C01384,23,8,1485000.0,Loyal regulars
+C01630,15,3,1397000.0,Loyal regulars
+C04958,160,2,415000.0,Occasional / new
+C03465,115,4,1522000.0,Loyal regulars
+C02567,134,3,219000.0,Occasional / new
+C04390,61,4,1265000.0,Loyal regulars
+C02824,4,2,280000.0,Occasional / new
+C00064,25,8,1530000.0,Loyal regulars
+C01316,50,4,1280000.0,Loyal regulars
+C02372,58,2,192000.0,Occasional / new
+C00597,194,1,90000.0,Occasional / new
+C04673,17,5,655000.0,Loyal regulars
+C01477,157,1,273000.0,Occasional / new
+C04695,156,3,384000.0,Occasional / new
+C04657,32,5,662000.0,Loyal regulars
+C00655,90,6,1996000.0,Loyal regulars
+C01015,41,7,867000.0,Loyal regulars
+C00988,35,5,522000.0,Loyal regulars
+C02520,34,2,405000.0,Occasional / new
+C00447,31,1,510000.0,Occasional / new
+C03715,11,7,677200.0,Loyal regulars
+C04217,33,5,855000.0,Loyal regulars
+C02939,461,2,250000.0,Lost / churned
+C01366,308,2,309000.0,Lost / churned
+C04165,430,2,255000.0,Lost / churned
+C04984,143,2,866000.0,Loyal regulars
+C04189,350,2,551200.0,Lost / churned
+C01002,5,3,313000.0,Loyal regulars
+C01938,42,3,199000.0,Occasional / new
+C03609,45,7,1801000.0,Loyal regulars
+C03980,158,1,30000.0,Occasional / new
+C02481,27,8,1099000.0,Loyal regulars
+C03674,101,4,360000.0,Loyal regulars
+C00180,34,5,494000.0,Loyal regulars
+C04935,35,6,3098000.0,Loyal regulars
+C04233,79,3,1180000.0,Loyal regulars
+C00537,45,2,378000.0,Occasional / new
+C02737,23,7,1731000.0,Loyal regulars
+C02521,180,2,300000.0,Occasional / new
+C04962,60,6,915000.0,Loyal regulars
+C03352,135,1,70000.0,Occasional / new
+C02341,39,3,353000.0,Loyal regulars
+C00484,80,2,855000.0,Loyal regulars
+C04033,10,6,1413000.0,Loyal regulars
+C02125,2,8,2150500.0,Champions (VIP)
+C02269,4,4,2172000.0,Loyal regulars
+C01774,3,3,2573500.0,Loyal regulars
+C02545,9,1,220000.0,Occasional / new
+C00708,39,7,510000.0,Loyal regulars
+C03042,539,1,265000.0,Lost / churned
+C04391,459,1,180000.0,Lost / churned
+C03073,60,5,554000.0,Loyal regulars
+C03471,3,7,1984000.0,Loyal regulars
+C02440,244,2,209000.0,Occasional / new
+C00843,2,8,817000.0,Loyal regulars
+C04697,571,2,255000.0,Lost / churned
+C00501,256,1,150000.0,Occasional / new
+C00891,207,2,145000.0,Occasional / new
+C00185,38,7,581000.0,Loyal regulars
+C02222,140,2,330000.0,Occasional / new
+C02065,10,3,549000.0,Loyal regulars
+C00364,67,2,320000.0,Occasional / new
+C04909,4,3,275000.0,Occasional / new
+C04215,2,3,925000.0,Loyal regulars
+C00326,11,3,205000.0,Occasional / new
+C02726,9,1,143000.0,Occasional / new
+C01251,3,3,215000.0,Occasional / new
+C00513,50,3,568000.0,Loyal regulars
+C02055,204,4,314000.0,Occasional / new
+C03744,300,1,75000.0,Occasional / new
+C01391,114,3,820000.0,Loyal regulars
+C04727,115,2,460000.0,Occasional / new
+C00598,170,3,327000.0,Occasional / new
+C00002,2,2,53250.0,Occasional / new
+C04250,32,4,471000.0,Loyal regulars
+C02856,185,1,60000.0,Occasional / new
+C04515,35,3,571000.0,Loyal regulars
+C02464,190,2,253000.0,Occasional / new
+C03665,39,4,748000.0,Loyal regulars
+C00933,404,2,115000.0,Lost / churned
+C04288,325,5,698500.0,Lost / churned
+C01595,14,2,210000.0,Occasional / new
+C00171,164,1,210000.0,Occasional / new
+C02865,102,2,220000.0,Occasional / new
+C03930,52,1,178000.0,Occasional / new
+C02807,124,5,1201000.0,Loyal regulars
+C04040,24,3,100000.0,Occasional / new
+C01655,18,1,175000.0,Occasional / new
+C03151,26,3,516000.0,Loyal regulars
+C03863,14,4,630000.0,Loyal regulars
+C02936,582,2,408000.0,Lost / churned
+C02591,360,3,369000.0,Lost / churned
+C03213,411,1,394000.0,Lost / churned
+C03967,239,1,85000.0,Occasional / new
+C03493,288,1,145000.0,Occasional / new
+C04782,51,3,175000.0,Occasional / new
+C00257,248,3,512000.0,Lost / churned
+C03379,156,2,102000.0,Occasional / new
+C04849,51,1,48000.0,Occasional / new
+C02070,213,1,153000.0,Occasional / new
+C01919,167,1,18000.0,Occasional / new
+C02958,37,3,1143000.0,Loyal regulars
+C04210,7,4,695000.0,Loyal regulars
+C03368,52,2,219000.0,Occasional / new
+C00718,87,5,919000.0,Loyal regulars
+C02376,73,2,499000.0,Occasional / new
+C00939,43,2,245000.0,Occasional / new
+C01583,227,2,311950.0,Occasional / new
+C04612,20,3,450000.0,Loyal regulars
+C02852,5,2,130000.0,Occasional / new
+C01888,5,2,88000.0,Occasional / new
+C00051,248,3,426000.0,Lost / churned
+C01125,444,3,576000.0,Lost / churned
+C04219,18,4,225200.0,Occasional / new
+C01701,134,4,777000.0,Loyal regulars
+C02034,587,2,150000.0,Lost / churned
+C04651,293,1,41000.0,Occasional / new
+C01671,254,1,75000.0,Occasional / new
+C04431,115,3,194000.0,Occasional / new
+C00635,28,6,930000.0,Loyal regulars
+C02983,335,1,117000.0,Occasional / new
+C00527,32,2,88000.0,Occasional / new
+C02162,86,1,132000.0,Occasional / new
+C00339,45,1,80000.0,Occasional / new
+C01237,19,1,140000.0,Occasional / new
+C00210,15,6,426700.0,Loyal regulars
+C03089,354,1,205500.0,Lost / churned
+C03717,346,1,70000.0,Occasional / new
+C03832,143,2,135000.0,Occasional / new
+C02458,358,4,374750.0,Lost / churned
+C03109,325,1,35000.0,Occasional / new
+C00251,125,1,860000.0,Occasional / new
+C00951,243,1,168000.0,Occasional / new
+C02801,28,2,698000.0,Loyal regulars
+C04479,14,2,153000.0,Occasional / new
+C03952,400,1,175000.0,Lost / churned
+C01580,294,1,180000.0,Occasional / new
+C04035,362,1,86200.0,Lost / churned
+C02963,206,2,325000.0,Occasional / new
+C04213,3,2,389500.0,Occasional / new
+C04643,444,1,210000.0,Lost / churned
+C01270,167,4,282150.0,Occasional / new
+C03406,72,1,348000.0,Occasional / new
+C04676,52,3,236000.0,Occasional / new
+C03470,48,5,334000.0,Loyal regulars
+C04910,196,2,225000.0,Occasional / new
+C00806,5,2,325000.0,Occasional / new
+C03500,249,1,90000.0,Occasional / new
+C03612,136,1,445000.0,Occasional / new
+C02139,553,1,80000.0,Lost / churned
+C01868,91,1,90000.0,Occasional / new
+C00847,155,1,22000.0,Occasional / new
+C02840,92,1,45000.0,Occasional / new
+C00427,76,2,266000.0,Occasional / new
+C01577,347,1,70000.0,Occasional / new
+C03816,279,1,56000.0,Occasional / new
+C00409,210,5,618000.0,Loyal regulars
+C00556,20,1,180000.0,Occasional / new
+C04784,23,1,45000.0,Occasional / new
+C01858,249,1,55000.0,Occasional / new
+C04156,94,3,83000.0,Occasional / new
+C01766,60,3,409000.0,Loyal regulars
+C03372,21,1,70000.0,Occasional / new
+C00295,87,1,170000.0,Occasional / new
+C02253,333,1,85000.0,Occasional / new
+C02200,108,1,210000.0,Occasional / new
+C02332,39,26,8386000.0,Champions (VIP)
+C02747,219,8,780350.0,Loyal regulars
+C01338,18,11,2504000.0,Champions (VIP)
+C00311,2,5,2228000.0,Loyal regulars
+C01332,59,10,3416800.0,Champions (VIP)
+C03829,121,10,1684650.0,Champions (VIP)
+C00093,231,1,110000.0,Occasional / new
+C03259,229,5,1904000.0,Loyal regulars
+C02229,11,7,2103000.0,Loyal regulars
+C03476,53,2,400000.0,Occasional / new
+C02697,59,4,719000.0,Loyal regulars
+C00091,3,5,671000.0,Loyal regulars
+C03238,368,1,426500.0,Lost / churned
+C03444,325,1,190000.0,Lost / churned
+C00728,251,4,164000.0,Occasional / new
+C00732,397,2,738000.0,Lost / churned
+C03007,388,2,401000.0,Lost / churned
+C01494,18,1,250000.0,Occasional / new
+C04581,24,7,723000.0,Loyal regulars
+C00213,86,8,1851000.0,Loyal regulars
+C01976,552,7,1533000.0,Lost / churned
+C01873,26,13,3321000.0,Champions (VIP)
+C04663,20,30,7098950.0,Champions (VIP)
+C00318,163,12,3020100.0,Champions (VIP)
+C04272,33,27,5814100.0,Champions (VIP)
+C04466,147,6,2029000.0,Loyal regulars
+C04309,3,24,6202100.0,Champions (VIP)
+C03999,80,10,1630000.0,Champions (VIP)
+C04129,8,18,4974000.0,Champions (VIP)
+C00113,1,12,1435000.0,Champions (VIP)
+C02729,58,8,1133000.0,Loyal regulars
+C04480,4,38,9129150.0,Champions (VIP)
+C04151,2,29,7076550.0,Champions (VIP)
+C03624,332,6,668000.0,Lost / churned
+C04259,2,34,6965500.0,Champions (VIP)
+C04465,14,24,8949950.0,Champions (VIP)
+C01166,307,5,214700.0,Lost / churned
+C04812,93,15,3993250.0,Champions (VIP)
+C02783,9,35,10806500.0,Champions (VIP)
+C03831,7,35,13126900.0,Champions (VIP)
+C04943,66,3,865900.0,Loyal regulars
+C04684,20,32,6038000.0,Champions (VIP)
+C02657,18,14,3461000.0,Champions (VIP)
+C01909,114,3,374000.0,Occasional / new
+C03439,2,5,1182300.0,Loyal regulars
+C02603,20,21,6234000.0,Champions (VIP)
+C03211,19,25,4926000.0,Champions (VIP)
+C03116,29,13,2987000.0,Champions (VIP)
+C04582,111,6,985000.0,Loyal regulars
+C01887,244,5,486750.0,Lost / churned
+C04364,138,8,991000.0,Loyal regulars
+C02346,3,14,2833000.0,Champions (VIP)
+C02859,59,13,4585000.0,Champions (VIP)
+C02011,4,16,2293900.0,Champions (VIP)
+C04406,15,12,3882700.0,Champions (VIP)
+C00420,18,8,1361000.0,Loyal regulars
+C03721,108,12,2319000.0,Champions (VIP)
+C02909,22,28,9717000.0,Champions (VIP)
+C01102,3,11,2085500.0,Champions (VIP)
+C01585,4,17,2943800.0,Champions (VIP)
+C03779,75,8,2195000.0,Champions (VIP)
+C00287,4,28,6501600.0,Champions (VIP)
+C03212,1,10,1431000.0,Champions (VIP)
+C04522,104,14,2828400.0,Champions (VIP)
+C04125,239,14,2310500.0,Champions (VIP)
+C04124,255,2,626000.0,Lost / churned
+C01142,9,25,5746200.0,Champions (VIP)
+C02637,37,6,1445000.0,Loyal regulars
+C02823,587,8,1427000.0,Lost / churned
+C04833,5,17,2906750.0,Champions (VIP)
+C04806,412,7,1900000.0,Lost / churned
+C00628,31,10,1908500.0,Champions (VIP)
+C00522,457,7,947000.0,Lost / churned
+C00128,13,33,10624100.0,Champions (VIP)
+C01968,77,11,2105900.0,Champions (VIP)
+C03708,7,8,1166250.0,Loyal regulars
+C04867,2,32,6901100.0,Champions (VIP)
+C03739,3,7,911000.0,Loyal regulars
+C01255,39,7,720000.0,Loyal regulars
+C00879,128,6,509000.0,Loyal regulars
+C01195,309,9,2403250.0,Lost / churned
+C01902,145,4,232750.0,Occasional / new
+C01001,220,7,1611000.0,Loyal regulars
+C01336,338,2,190600.0,Lost / churned
+C01126,2,9,715700.0,Loyal regulars
+C04919,4,35,9478000.0,Champions (VIP)
+C01578,34,4,484000.0,Loyal regulars
+C04242,4,13,3402700.0,Champions (VIP)
+C00914,89,4,936000.0,Loyal regulars
+C00153,31,7,1224000.0,Loyal regulars
+C03423,8,25,5043000.0,Champions (VIP)
+C00354,314,1,12000.0,Occasional / new
+C00515,37,9,1216200.0,Loyal regulars
+C00170,22,6,2259000.0,Loyal regulars
+C02199,23,14,1496300.0,Champions (VIP)
+C04368,277,3,290000.0,Lost / churned
+C02612,6,39,8702500.0,Champions (VIP)
+C00953,50,3,587000.0,Loyal regulars
+C04877,2,35,9098050.0,Champions (VIP)
+C00647,33,15,2203000.0,Champions (VIP)
+C02237,82,4,839000.0,Loyal regulars
+C00735,4,7,1965400.0,Loyal regulars
+C00952,4,12,2351300.0,Champions (VIP)
+C03793,72,8,1166500.0,Loyal regulars
+C00414,143,3,285000.0,Occasional / new
+C04201,207,7,792000.0,Loyal regulars
+C04884,47,12,2711000.0,Champions (VIP)
+C02154,8,8,2483000.0,Champions (VIP)
+C01525,224,3,500000.0,Lost / churned
+C04662,221,5,673000.0,Loyal regulars
+C02155,31,31,6225600.0,Champions (VIP)
+C01733,9,14,2260000.0,Champions (VIP)
+C04119,15,15,5835000.0,Champions (VIP)
+C03390,17,8,1381000.0,Loyal regulars
+C01796,4,10,2503100.0,Champions (VIP)
+C01782,2,33,9604750.0,Champions (VIP)
+C02776,3,16,3628000.0,Champions (VIP)
+C02900,2,16,4409850.0,Champions (VIP)
+C01721,3,7,457000.0,Loyal regulars
+C03826,54,3,979000.0,Loyal regulars
+C02390,21,15,6071300.0,Champions (VIP)
+C03459,4,17,2711000.0,Champions (VIP)
+C00330,7,13,3121000.0,Champions (VIP)
+C03702,3,16,2582000.0,Champions (VIP)
+C01287,93,5,1604000.0,Loyal regulars
+C00986,29,5,856000.0,Loyal regulars
+C02004,25,12,2816000.0,Champions (VIP)
+C02932,31,3,484000.0,Loyal regulars
+C04314,37,7,622000.0,Loyal regulars
+C04319,40,4,646000.0,Loyal regulars
+C03987,2,33,14641500.0,Champions (VIP)
+C03685,121,2,1000000.0,Loyal regulars
+C03678,42,11,3072000.0,Champions (VIP)
+C01625,112,2,408000.0,Occasional / new
+C02778,38,6,617000.0,Loyal regulars
+C03136,105,2,445000.0,Occasional / new
+C03403,9,13,1670000.0,Champions (VIP)
+C04410,91,5,540000.0,Loyal regulars
+C04235,2,20,3473050.0,Champions (VIP)
+C03140,2,22,3840000.0,Champions (VIP)
+C00801,3,6,836500.0,Loyal regulars
+C02929,3,10,1763000.0,Champions (VIP)
+C02908,77,3,219000.0,Occasional / new
+C03695,66,2,166000.0,Occasional / new
+C02212,75,13,2858000.0,Champions (VIP)
+C00837,34,14,1871700.0,Champions (VIP)
+C03888,38,14,3597000.0,Champions (VIP)
+C00903,36,5,796000.0,Loyal regulars
+C03097,70,3,385000.0,Loyal regulars
+C03944,4,6,1586250.0,Loyal regulars
+C03270,4,8,2301100.0,Champions (VIP)
+C03185,33,7,1418000.0,Loyal regulars
+C03807,42,2,176000.0,Occasional / new
+C04051,33,10,2656000.0,Champions (VIP)
+C01110,28,5,553000.0,Loyal regulars
+C01329,47,14,2114000.0,Champions (VIP)
+C00406,53,8,1675000.0,Loyal regulars
+C00214,172,1,35000.0,Occasional / new
+C04705,24,11,1125000.0,Champions (VIP)
+C04095,1,13,5197000.0,Champions (VIP)
+C03203,105,10,4998000.0,Champions (VIP)
+C03675,21,25,8122000.0,Champions (VIP)
+C04508,39,25,9158850.0,Champions (VIP)
+C00763,2,15,2924200.0,Champions (VIP)
+C03946,2,3,208700.0,Occasional / new
+C03436,19,27,7534750.0,Champions (VIP)
+C03076,30,5,2238000.0,Loyal regulars
+C01065,66,30,6243750.0,Champions (VIP)
+C00622,45,4,1245000.0,Loyal regulars
+C04604,16,12,3144000.0,Champions (VIP)
+C02695,11,15,3255000.0,Champions (VIP)
+C03954,3,8,972000.0,Loyal regulars
+C01600,6,16,2610500.0,Champions (VIP)
+C04892,18,5,914000.0,Loyal regulars
+C01243,17,11,2737000.0,Champions (VIP)
+C01253,11,4,254000.0,Loyal regulars
+C00232,11,13,3076000.0,Champions (VIP)
+C02525,9,4,423000.0,Loyal regulars
+C01923,3,5,1127000.0,Loyal regulars
+C01884,2,7,1185800.0,Loyal regulars
+C02866,7,3,288000.0,Occasional / new
+C02030,6,16,2845000.0,Champions (VIP)
+C02513,4,4,1210800.0,Loyal regulars
+C00392,45,11,3536000.0,Champions (VIP)
+C02605,98,3,998000.0,Loyal regulars
+C03402,10,8,682000.0,Loyal regulars
+C00360,473,7,905000.0,Lost / churned
+C01095,22,11,3886000.0,Champions (VIP)
+C04975,104,12,2860000.0,Champions (VIP)
+C02601,551,6,1645000.0,Lost / churned
+C02585,493,10,990000.0,Lost / churned
+C01547,291,2,210000.0,Lost / churned
+C03435,3,27,7461000.0,Champions (VIP)
+C02207,149,4,559000.0,Loyal regulars
+C00776,41,18,3112000.0,Champions (VIP)
+C00422,310,6,568300.0,Lost / churned
+C02587,84,9,1469350.0,Loyal regulars
+C03929,83,3,423750.0,Loyal regulars
+C00054,52,6,761250.0,Loyal regulars
+C04743,1,3,435050.0,Loyal regulars
+C04252,14,14,2158900.0,Champions (VIP)
+C03528,95,5,1086500.0,Loyal regulars
+C03819,353,6,750850.0,Lost / churned
+C03037,23,5,1652300.0,Loyal regulars
+C02048,60,15,3038450.0,Champions (VIP)
+C00248,101,7,1068500.0,Loyal regulars
+C03712,4,4,503000.0,Loyal regulars
+C03787,2,13,2725500.0,Champions (VIP)
+C02364,11,7,1141000.0,Loyal regulars
+C01513,14,2,1006000.0,Loyal regulars
+C02780,325,1,108000.0,Occasional / new
+C01374,8,13,2378250.0,Champions (VIP)
+C03634,222,3,710000.0,Lost / churned
+C01152,127,5,610000.0,Loyal regulars
+C00223,52,2,495000.0,Occasional / new
+C03278,11,3,638000.0,Loyal regulars
+C04863,9,14,3499500.0,Champions (VIP)
+C03789,13,13,2294000.0,Champions (VIP)
+C04334,36,6,1510000.0,Loyal regulars
+C03995,387,10,1681000.0,Lost / churned
+C02500,86,5,521000.0,Loyal regulars
+C00407,459,6,1240000.0,Lost / churned
+C04605,31,7,838000.0,Loyal regulars
+C01841,53,6,985000.0,Loyal regulars
+C04971,164,3,337000.0,Occasional / new
+C03095,140,4,1150000.0,Loyal regulars
+C02653,204,3,187000.0,Occasional / new
+C04424,21,10,1996500.0,Champions (VIP)
+C03654,28,9,1510850.0,Champions (VIP)
+C02863,218,7,1830300.0,Loyal regulars
+C04353,33,18,3906000.0,Champions (VIP)
+C02712,17,13,2685800.0,Champions (VIP)
+C01188,2,2,414900.0,Occasional / new
+C00233,3,25,6641000.0,Champions (VIP)
+C03130,225,6,1258250.0,Loyal regulars
+C02456,2,23,3875750.0,Champions (VIP)
+C01727,187,2,274000.0,Occasional / new
+C04847,24,4,2026000.0,Loyal regulars
+C01180,47,7,952000.0,Loyal regulars
+C00947,22,9,1752000.0,Champions (VIP)
+C03417,47,4,634000.0,Loyal regulars
+C02604,138,7,1122000.0,Loyal regulars
+C02955,28,3,225000.0,Occasional / new
+C02551,128,2,350000.0,Occasional / new
+C03304,67,10,2931000.0,Champions (VIP)
+C04495,27,14,3408000.0,Champions (VIP)
+C00973,11,7,1492000.0,Loyal regulars
+C02752,87,6,1412000.0,Loyal regulars
+C01567,16,14,2061000.0,Champions (VIP)
+C02914,110,5,1215000.0,Loyal regulars
+C01008,4,13,2217050.0,Champions (VIP)
+C02674,3,7,1873000.0,Loyal regulars
+C03385,59,2,352000.0,Occasional / new
+C04652,9,9,1744000.0,Champions (VIP)
+C01154,12,11,1623000.0,Champions (VIP)
+C02982,24,4,649000.0,Loyal regulars
+C02596,7,9,3697000.0,Champions (VIP)
+C02944,131,3,248000.0,Occasional / new
+C04354,65,2,267000.0,Occasional / new
+C01248,57,4,758000.0,Loyal regulars
+C02873,70,2,806000.0,Loyal regulars
+C00583,43,11,1810000.0,Champions (VIP)
+C02406,115,5,384000.0,Loyal regulars
+C04225,21,8,699000.0,Loyal regulars
+C00234,73,6,822000.0,Loyal regulars
+C01151,10,11,4390000.0,Champions (VIP)
+C03627,12,5,1119000.0,Loyal regulars
+C02471,58,3,198000.0,Occasional / new
+C04449,53,1,273000.0,Occasional / new
+C01491,50,7,830750.0,Loyal regulars
+C04967,3,7,941000.0,Loyal regulars
+C00147,38,6,795000.0,Loyal regulars
+C02043,3,15,3688500.0,Champions (VIP)
+C03557,13,3,888000.0,Loyal regulars
+C04701,13,7,2254000.0,Loyal regulars
+C00697,12,4,1680000.0,Loyal regulars
+C01736,6,7,1456000.0,Loyal regulars
+C00197,5,11,5172000.0,Champions (VIP)
+C02499,512,3,723000.0,Lost / churned
+C03057,17,9,1643000.0,Champions (VIP)
+C02717,481,2,365000.0,Lost / churned
+C01522,403,13,1542000.0,Lost / churned
+C04186,432,4,695000.0,Lost / churned
+C03681,412,1,60000.0,Lost / churned
+C02802,3,15,2599250.0,Champions (VIP)
+C04029,303,3,518750.0,Lost / churned
+C03622,15,13,2071000.0,Champions (VIP)
+C00567,325,1,30000.0,Occasional / new
+C03934,38,8,1244000.0,Loyal regulars
+C02042,235,2,213000.0,Occasional / new
+C04985,60,9,2674750.0,Champions (VIP)
+C00154,95,6,1270000.0,Loyal regulars
+C01991,210,7,763500.0,Loyal regulars
+C04608,82,8,2914000.0,Champions (VIP)
+C03090,13,6,1449000.0,Loyal regulars
+C02708,132,4,370000.0,Loyal regulars
+C01145,485,4,556000.0,Lost / churned
+C00296,14,7,1677000.0,Loyal regulars
+C00769,167,14,5203000.0,Champions (VIP)
+C03879,440,4,899000.0,Lost / churned
+C01096,27,2,341000.0,Occasional / new
+C01622,438,6,1030000.0,Lost / churned
+C00319,362,2,392000.0,Lost / churned
+C02492,3,11,1583000.0,Champions (VIP)
+C03509,74,5,727000.0,Loyal regulars
+C00268,121,5,1914000.0,Loyal regulars
+C02906,19,7,774000.0,Loyal regulars
+C04655,228,1,176000.0,Occasional / new
+C00439,222,1,86000.0,Occasional / new
+C02927,127,4,1070000.0,Loyal regulars
+C00689,197,4,355000.0,Occasional / new
+C00162,16,13,3020000.0,Champions (VIP)
+C00465,76,9,1777000.0,Champions (VIP)
+C00782,96,4,4070000.0,Loyal regulars
+C01541,142,4,1192000.0,Loyal regulars
+C02573,48,3,854000.0,Loyal regulars
+C01860,125,2,438000.0,Occasional / new
+C01265,73,12,4137500.0,Champions (VIP)
+C04514,115,5,1026000.0,Loyal regulars
+C04878,15,3,861000.0,Loyal regulars
+C04105,17,3,465000.0,Loyal regulars
+C00851,77,2,435000.0,Occasional / new
+C02874,76,1,105000.0,Occasional / new
+C04270,67,5,1036000.0,Loyal regulars
+C01427,4,8,1524000.0,Loyal regulars
+C04567,15,5,790000.0,Loyal regulars
+C02327,20,3,354000.0,Loyal regulars
+C01992,52,4,1251000.0,Loyal regulars
+C03653,164,3,424000.0,Occasional / new
+C00357,14,4,237000.0,Loyal regulars
+C04775,25,5,1245000.0,Loyal regulars
+C04245,63,6,1094000.0,Loyal regulars
+C03123,1,13,4649750.0,Champions (VIP)
+C02675,29,4,399000.0,Loyal regulars
+C02211,18,6,873000.0,Loyal regulars
+C00258,8,7,941000.0,Loyal regulars
+C00877,6,8,1809000.0,Champions (VIP)
+C02252,2,7,1011000.0,Loyal regulars
+C00397,4,7,1356000.0,Loyal regulars
+C03206,86,5,1209000.0,Loyal regulars
+C01697,11,4,543000.0,Loyal regulars
+C04600,81,1,178000.0,Occasional / new
+C00998,16,5,1615000.0,Loyal regulars
+C01738,41,8,1715250.0,Loyal regulars
+C00964,166,9,1273750.0,Loyal regulars
+C04831,448,5,1672000.0,Lost / churned
+C00224,233,4,594000.0,Lost / churned
+C00967,133,5,729000.0,Loyal regulars
+C02242,441,1,270000.0,Lost / churned
+C03363,17,12,2117000.0,Champions (VIP)
+C04635,301,3,880000.0,Lost / churned
+C04669,244,5,1237000.0,Lost / churned
+C00924,26,4,394000.0,Loyal regulars
+C04336,8,4,904000.0,Loyal regulars
+C03501,21,8,1770000.0,Loyal regulars
+C01215,3,8,1098000.0,Loyal regulars
+C00118,33,5,1270250.0,Loyal regulars
+C01910,39,11,935000.0,Loyal regulars
+C01589,3,6,1003000.0,Loyal regulars
+C04467,14,6,1352000.0,Loyal regulars
+C02753,93,7,1276500.0,Loyal regulars
+C03541,87,3,390000.0,Occasional / new
+C04616,52,5,718000.0,Loyal regulars
+C02275,160,3,2115000.0,Loyal regulars
+C00905,219,1,225000.0,Occasional / new
+C00187,8,4,613000.0,Loyal regulars
+C04907,95,7,453000.0,Loyal regulars
+C01279,147,6,715000.0,Loyal regulars
+C04776,28,2,140000.0,Occasional / new
+C04007,178,1,65000.0,Occasional / new
+C00491,31,8,1716000.0,Loyal regulars
+C04572,88,3,143000.0,Occasional / new
+C00300,86,5,690000.0,Loyal regulars
+C00203,5,5,1174000.0,Loyal regulars
+C00229,8,2,272000.0,Occasional / new
+C03401,2,12,1519500.0,Champions (VIP)
+C01226,90,4,460000.0,Loyal regulars
+C03796,67,11,2149000.0,Champions (VIP)
+C03689,3,9,2452000.0,Champions (VIP)
+C02639,3,3,430000.0,Loyal regulars
+C02749,55,1,280000.0,Occasional / new
+C00586,20,6,1341000.0,Loyal regulars
+C00241,31,6,1402000.0,Loyal regulars
+C02063,40,3,100000.0,Occasional / new
+C01175,32,6,1133500.0,Loyal regulars
+C00631,61,8,3949000.0,Champions (VIP)
+C00198,63,14,3282000.0,Champions (VIP)
+C00331,51,10,1641000.0,Champions (VIP)
+C04816,2,3,385000.0,Loyal regulars
+C04091,1,5,455000.0,Loyal regulars
+C01098,27,3,745000.0,Loyal regulars
+C00762,110,6,701000.0,Loyal regulars
+C03960,20,3,945000.0,Loyal regulars
+C02274,72,5,730000.0,Loyal regulars
+C01514,525,6,1511000.0,Lost / churned
+C00189,238,11,1905000.0,Champions (VIP)
+C01103,384,3,3835000.0,Lost / churned
+C00205,104,3,317000.0,Occasional / new
+C02189,394,2,147000.0,Lost / churned
+C01443,39,5,1474750.0,Loyal regulars
+C02616,238,4,314000.0,Lost / churned
+C02052,78,8,1410000.0,Loyal regulars
+C03418,34,7,1032500.0,Loyal regulars
+C02681,49,13,1280200.0,Champions (VIP)
+C02088,12,6,587000.0,Loyal regulars
+C03426,11,5,497000.0,Loyal regulars
+C04183,89,9,1327000.0,Loyal regulars
+C03342,14,6,808000.0,Loyal regulars
+C04206,39,4,636000.0,Loyal regulars
+C01135,220,2,75400.0,Occasional / new
+C01728,83,4,749000.0,Loyal regulars
+C03407,151,7,1372500.0,Loyal regulars
+C02379,31,1,310000.0,Occasional / new
+C02374,39,8,1531000.0,Loyal regulars
+C04448,174,4,275000.0,Occasional / new
+C04158,67,5,542000.0,Loyal regulars
+C04075,102,6,935000.0,Loyal regulars
+C04694,107,7,839000.0,Loyal regulars
+C02540,135,2,492000.0,Occasional / new
+C01164,23,7,929000.0,Loyal regulars
+C01075,9,4,463000.0,Loyal regulars
+C01939,96,1,126000.0,Occasional / new
+C04781,53,9,1774000.0,Champions (VIP)
+C02977,41,4,671000.0,Loyal regulars
+C01787,48,3,318000.0,Occasional / new
+C04275,1,5,819000.0,Loyal regulars
+C04576,3,2,445000.0,Occasional / new
+C04200,3,8,936500.0,Loyal regulars
+C03087,21,4,374000.0,Loyal regulars
+C03993,13,4,495000.0,Loyal regulars
+C03817,4,3,142000.0,Occasional / new
+C04155,395,6,661000.0,Lost / churned
+C02226,451,2,30000.0,Lost / churned
+C02857,330,8,3383000.0,Lost / churned
+C04341,303,2,870000.0,Lost / churned
+C01758,273,2,91000.0,Occasional / new
+C04305,53,2,304000.0,Occasional / new
+C04050,102,5,570000.0,Loyal regulars
+C02577,591,3,483000.0,Lost / churned
+C02254,52,3,895000.0,Loyal regulars
+C02951,129,5,668000.0,Loyal regulars
+C03868,239,1,65000.0,Occasional / new
+C03686,203,2,184000.0,Occasional / new
+C04779,179,2,421000.0,Occasional / new
+C04251,140,2,723000.0,Loyal regulars
+C01961,32,4,855000.0,Loyal regulars
+C00264,90,2,78000.0,Occasional / new
+C03184,6,4,458000.0,Loyal regulars
+C03992,61,3,1009000.0,Loyal regulars
+C00086,46,8,2006000.0,Champions (VIP)
+C04653,47,2,496000.0,Occasional / new
+C02666,31,2,239000.0,Occasional / new
+C01003,3,6,968500.0,Loyal regulars
+C00060,44,6,978000.0,Loyal regulars
+C01312,200,2,348000.0,Occasional / new
+C02718,198,1,18000.0,Occasional / new
+C04661,38,4,660000.0,Loyal regulars
+C02425,89,4,825000.0,Loyal regulars
+C01082,3,5,549000.0,Loyal regulars
+C02020,65,4,251000.0,Occasional / new
+C00894,89,3,376000.0,Occasional / new
+C02730,5,9,1560000.0,Champions (VIP)
+C00548,24,3,244000.0,Occasional / new
+C04042,27,3,475000.0,Loyal regulars
+C00031,3,5,652100.0,Loyal regulars
+C00304,103,10,4736000.0,Champions (VIP)
+C00337,443,5,1114000.0,Lost / churned
+C02476,188,5,746000.0,Loyal regulars
+C01601,190,6,1054000.0,Loyal regulars
+C03623,42,3,779000.0,Loyal regulars
+C01557,12,4,569000.0,Loyal regulars
+C02136,146,3,267000.0,Occasional / new
+C01147,82,3,779000.0,Loyal regulars
+C01604,72,5,888000.0,Loyal regulars
+C00975,69,3,585000.0,Loyal regulars
+C03456,63,1,714000.0,Occasional / new
+C03004,19,3,371000.0,Loyal regulars
+C04500,359,4,439000.0,Lost / churned
+C02073,395,4,320000.0,Lost / churned
+C02409,363,2,251000.0,Lost / churned
+C01505,237,4,238900.0,Occasional / new
+C02727,79,6,987000.0,Loyal regulars
+C01284,4,6,517600.0,Loyal regulars
+C00955,3,4,330000.0,Loyal regulars
+C04195,441,4,522000.0,Lost / churned
+C02272,210,2,531200.0,Occasional / new
+C01637,317,1,105000.0,Occasional / new
+C01482,82,2,510000.0,Occasional / new
+C03162,47,3,970000.0,Loyal regulars
+C00580,11,4,407000.0,Loyal regulars
+C03038,17,3,910000.0,Loyal regulars
+C00182,10,5,598000.0,Loyal regulars
+C03857,2,3,440000.0,Loyal regulars
+C00260,314,1,110000.0,Occasional / new
+C04335,132,2,238000.0,Occasional / new
+C04679,194,5,1346000.0,Loyal regulars
+C04585,48,5,500000.0,Loyal regulars
+C02806,80,4,230000.0,Occasional / new
+C01120,94,6,1010000.0,Loyal regulars
+C02938,36,5,376000.0,Loyal regulars
+C00099,198,3,214500.0,Occasional / new
+C03504,6,3,567000.0,Loyal regulars
+C03859,18,4,964000.0,Loyal regulars
+C04146,1,6,348000.0,Loyal regulars
+C00505,481,5,893000.0,Lost / churned
+C00920,587,7,738000.0,Lost / churned
+C03896,283,1,82000.0,Occasional / new
+C02871,143,2,216000.0,Occasional / new
+C00673,169,2,430000.0,Occasional / new
+C03785,99,2,223000.0,Occasional / new
+C04455,30,7,2288000.0,Loyal regulars
+C00067,146,2,160000.0,Occasional / new
+C01204,461,8,1034000.0,Lost / churned
+C03758,424,3,376000.0,Lost / churned
+C01905,222,3,749000.0,Lost / churned
+C00577,183,2,102000.0,Occasional / new
+C02554,9,3,422000.0,Loyal regulars
+C04783,29,2,185000.0,Occasional / new
+C01670,142,2,279000.0,Occasional / new
+C04284,540,1,138000.0,Lost / churned
+C04421,63,2,519000.0,Occasional / new
+C02204,395,1,18000.0,Occasional / new
+C00448,274,2,176000.0,Occasional / new
+C01643,51,5,491000.0,Loyal regulars
+C01439,219,1,95000.0,Occasional / new
+C02087,63,3,345000.0,Occasional / new
+C00028,70,3,2992000.0,Loyal regulars
+C02597,317,2,395000.0,Lost / churned
+C04475,13,5,1245250.0,Loyal regulars
+C01967,2,2,240700.0,Occasional / new
+C01086,35,5,998000.0,Loyal regulars
+C03556,95,3,145000.0,Occasional / new
+C02782,13,3,765000.0,Loyal regulars
+C00842,37,3,438000.0,Loyal regulars
+C00426,162,1,30000.0,Occasional / new
+C02575,207,2,296000.0,Occasional / new
+C04804,33,6,975000.0,Loyal regulars
+C02896,288,3,384000.0,Lost / churned
+C04004,333,1,70000.0,Occasional / new
+C00663,50,3,476000.0,Loyal regulars
+C04263,93,3,917050.0,Loyal regulars
+C00111,206,2,259000.0,Occasional / new
+C03858,6,2,115000.0,Occasional / new
+C00146,67,3,286000.0,Occasional / new
+C01099,275,1,44000.0,Occasional / new
+C00901,7,3,476000.0,Loyal regulars
+C03810,175,1,70000.0,Occasional / new
+C00200,193,1,90000.0,Occasional / new
+C02112,47,4,616000.0,Loyal regulars
+C01348,61,1,138000.0,Occasional / new
+C04517,101,3,291000.0,Occasional / new
+C04794,122,1,35000.0,Occasional / new
+C02934,126,2,102000.0,Occasional / new
+C00591,8,3,675000.0,Loyal regulars
+C04903,341,1,18000.0,Occasional / new
+C03543,23,1,35000.0,Occasional / new
+C00791,395,1,140000.0,Lost / churned
+C02384,45,1,166000.0,Occasional / new
+C00150,34,1,63000.0,Occasional / new
+C03574,26,1,160000.0,Occasional / new
+C01760,360,1,72000.0,Occasional / new
+C01007,554,2,185000.0,Lost / churned
+C00798,472,1,210000.0,Lost / churned
+C04930,451,1,84000.0,Lost / churned
+C03526,301,1,44000.0,Occasional / new
+C02124,286,1,430000.0,Lost / churned
+C03482,206,1,57000.0,Occasional / new
+C04174,126,1,40000.0,Occasional / new
+C04837,4,2,321000.0,Occasional / new
+C04647,92,2,226000.0,Occasional / new
+C02799,124,1,210000.0,Occasional / new
+C03883,341,2,276250.0,Lost / churned
+C03328,350,5,888000.0,Lost / churned
+C02748,116,11,2649000.0,Champions (VIP)
+C02746,114,4,2977000.0,Loyal regulars
+C00734,17,6,943000.0,Loyal regulars
+C01353,24,16,3934750.0,Champions (VIP)
+C00402,130,4,445000.0,Loyal regulars
+C03218,4,13,2052000.0,Champions (VIP)
+C02763,69,1,55000.0,Occasional / new
+C01474,423,4,805000.0,Lost / churned
+C01352,318,6,1062000.0,Lost / churned
+C00401,120,3,616750.0,Loyal regulars
+C01036,74,3,412000.0,Loyal regulars
+C00893,409,2,300000.0,Lost / churned
+C03012,366,3,289400.0,Lost / churned
+C03029,562,3,643000.0,Lost / churned
+C03068,54,2,225000.0,Occasional / new
+C01823,176,2,778000.0,Occasional / new
+C03317,274,4,741000.0,Lost / churned
+C02394,173,4,451000.0,Loyal regulars
+C01897,12,3,368000.0,Loyal regulars
+C01295,373,3,398000.0,Lost / churned
+C03013,58,2,164000.0,Occasional / new
+C00372,260,2,77000.0,Occasional / new
+C03306,171,2,313750.0,Occasional / new
+C01360,74,2,294000.0,Occasional / new
+C00301,303,2,187000.0,Lost / churned
+C01431,56,3,298000.0,Occasional / new
+C01452,125,1,88000.0,Occasional / new
+C00273,294,4,402000.0,Lost / churned
+C01357,75,2,54000.0,Occasional / new

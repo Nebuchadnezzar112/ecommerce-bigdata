@@ -1,0 +1,3 @@
+model,RMSE,MAE,WAPE_pct
+Baseline: average of last 7 days,20.92,13.31,27.8
+GBT model,15.71,10.64,22.2

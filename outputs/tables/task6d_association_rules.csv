@@ -1,0 +1,91 @@
+if_bought,also_buys,support_pct,confidence_pct,lift
+Milk Powder 900g + Sugar 2kg,Tea Leaves 500g,0.42,75.7,34.9
+Screen Protector,Smartphone Redmi 13,0.43,32.1,31.8
+Smartphone Redmi 13,Screen Protector,0.43,42.4,31.8
+Milk Powder 900g,Tea Leaves 500g,0.98,40.2,18.5
+Tea Leaves 500g,Milk Powder 900g,0.98,45.3,18.5
+Tea Leaves 500g + Sugar 2kg,Milk Powder 900g,0.42,41.0,16.8
+Exercise Books 10-pack,Pens Box of 50,0.96,48.2,15.6
+Pens Box of 50,Exercise Books 10-pack,0.96,31.0,15.6
+USB-C Cable,Power Bank 20000mAh,1.11,32.0,13.9
+Power Bank 20000mAh,USB-C Cable,1.11,48.2,13.9
+Smartphone Redmi 13,Phone Case,0.53,52.6,9.3
+Mouse Pad + Novel - Paperback,Wireless Mouse,0.45,91.6,8.2
+Wireless Mouse,Mouse Pad,5.28,47.3,8.0
+Mouse Pad,Wireless Mouse,5.28,89.8,8.0
+Phone Case + Mouse Pad,Wireless Mouse,0.51,87.4,7.8
+Mouse Pad + Scientific Calculator,Wireless Mouse,0.41,87.0,7.8
+Phone Case + Wireless Mouse,Mouse Pad,0.51,45.2,7.7
+Wireless Mouse + Scientific Calculator,Mouse Pad,0.41,44.7,7.6
+Yoga Mat,Water Bottle,4.21,51.9,7.4
+Water Bottle,Yoga Mat,4.21,60.0,7.4
+Cooking Oil 3L + Sugar 2kg,Rice 5kg,3.31,99.6,7.2
+Wireless Mouse + Novel - Paperback,Mouse Pad,0.45,40.5,6.9
+Rice 5kg,Cooking Oil 3L,6.84,49.8,6.8
+Football + Yoga Mat,Water Bottle,0.68,47.9,6.8
+Sugar 2kg + Rice 5kg,Cooking Oil 3L,3.31,50.0,6.8
+Cooking Oil 3L,Rice 5kg,6.84,92.9,6.8
+Cooking Oil 3L + Ground Coffee 500g,Rice 5kg,0.53,91.4,6.7
+Maize Flour 2kg + Cooking Oil 3L,Rice 5kg,0.48,90.2,6.6
+Water Bottle + Football,Yoga Mat,0.68,54.0,6.6
+Cooking Oil 3L + Vitamin C Tablets,Rice 5kg,0.48,90.1,6.6
+Cooking Oil 3L + Scientific Calculator,Rice 5kg,0.45,89.0,6.5
+Cooking Oil 3L + Pasta 500g,Rice 5kg,0.76,88.1,6.4
+Cooking Oil 3L + Novel - Paperback,Rice 5kg,0.53,88.2,6.4
+Rice 5kg,Sugar 2kg,6.62,48.2,6.0
+Ground Coffee 500g + Rice 5kg,Cooking Oil 3L,0.53,44.0,6.0
+Sugar 2kg,Rice 5kg,6.62,82.1,6.0
+Cooking Oil 3L + Rice 5kg,Sugar 2kg,3.31,48.4,6.0
+Rice 5kg + Novel - Paperback,Cooking Oil 3L,0.53,44.1,6.0
+Sugar 2kg + Ground Coffee 500g,Rice 5kg,0.51,82.9,6.0
+Sugar 2kg + Vitamin C Tablets,Rice 5kg,0.5,81.8,6.0
+Maize Flour 2kg + Rice 5kg,Cooking Oil 3L,0.48,44.1,6.0
+Scientific Calculator + Rice 5kg,Cooking Oil 3L,0.45,44.1,6.0
+Sugar 2kg + Pasta 500g,Rice 5kg,0.74,82.3,6.0
+Maize Flour 2kg + Sugar 2kg,Rice 5kg,0.51,82.9,6.0
+Pasta 500g + Rice 5kg,Cooking Oil 3L,0.76,43.7,5.9
+Tea Leaves 500g,Sugar 2kg,1.02,47.2,5.9
+Maize Flour 2kg + Rice 5kg,Sugar 2kg,0.51,46.5,5.8
+Sugar 2kg + Scientific Calculator,Rice 5kg,0.45,79.6,5.8
+Vitamin C Tablets + Rice 5kg,Cooking Oil 3L,0.48,42.0,5.7
+Sugar 2kg,Cooking Oil 3L,3.33,41.2,5.6
+Sugar 2kg + Novel - Paperback,Rice 5kg,0.44,77.6,5.6
+Cooking Oil 3L,Sugar 2kg,3.33,45.2,5.6
+Vitamin C Tablets + Rice 5kg,Sugar 2kg,0.5,44.1,5.5
+Scientific Calculator + Rice 5kg,Sugar 2kg,0.45,43.6,5.4
+Ground Coffee 500g + Rice 5kg,Sugar 2kg,0.51,42.6,5.3
+Pasta 500g + Rice 5kg,Sugar 2kg,0.74,42.5,5.3
+Tea Leaves 500g + Milk Powder 900g,Sugar 2kg,0.42,42.7,5.3
+Rice 5kg + Novel - Paperback,Sugar 2kg,0.44,36.7,4.6
+Coffee Maker,Ground Coffee 500g,1.01,57.0,4.3
+Milk Powder 900g,Sugar 2kg,0.55,22.7,2.8
+Bicycle,Football,0.58,21.1,2.7
+Leather Belt,Sunglasses,0.8,27.0,2.6
+Sports Socks 3-pack,Sunglasses,0.6,25.9,2.5
+Women's Kitenge Dress,Sunglasses,0.59,26.7,2.5
+School Shoes,Sunglasses,1.07,26.8,2.5
+Bicycle,Water Bottle,0.46,16.7,2.4
+Bicycle,Yoga Mat,0.51,18.5,2.3
+Water Bottle,Football,1.26,18.0,2.3
+Football,Water Bottle,1.26,16.0,2.3
+Yoga Mat,Football,1.42,17.5,2.2
+Football,Yoga Mat,1.42,18.1,2.2
+Water Bottle + Yoga Mat,Football,0.68,16.2,2.1
+Scientific Calculator,Novel - Paperback,3.17,27.1,2.0
+Body Lotion 400ml,Vitamin C Tablets,0.96,25.8,2.0
+Novel - Paperback,Scientific Calculator,3.17,22.9,2.0
+Vitamin C Tablets,Toothpaste 3-pack,2.89,22.3,1.9
+Toothpaste 3-pack,Vitamin C Tablets,2.89,24.6,1.9
+Exercise Books 10-pack,Novel - Paperback,0.5,25.0,1.8
+Exercise Books 10-pack,Scientific Calculator,0.41,20.6,1.8
+Phone Case,Wireless Mouse,1.12,19.9,1.8
+Body Lotion 400ml,Toothpaste 3-pack,0.81,21.7,1.8
+Pens Box of 50,Novel - Paperback,0.76,24.5,1.8
+Pens Box of 50,Scientific Calculator,0.66,21.5,1.8
+Gas Cooker 2 Burner,Ground Coffee 500g,0.87,21.8,1.7
+Bed Sheet Set,Ground Coffee 500g,1.43,21.9,1.7
+USB-C Cable,Wireless Mouse,0.63,18.1,1.6
+Non-stick Pan Set,Ground Coffee 500g,1.16,21.2,1.6
+Maize Flour 2kg,Rice 5kg,1.1,21.5,1.6
+Blender,Ground Coffee 500g,0.54,21.5,1.6
+Pasta 500g,Rice 5kg,1.74,19.4,1.4

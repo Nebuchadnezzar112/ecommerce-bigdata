@@ -1,0 +1,13 @@
+Python  : 3.12.3 - /home/fullclip/projects/bigdata-cai7200/ecommerce-bigdata/.venv/bin/python
+System  : Linux 6.18.58.1-microsoft-standard-WSL2
+JAVA_HOME: /usr/lib/jvm/java-17-openjdk-amd64
+Java    : openjdk version "17.0.21.1" 2026-11-17
+PySpark : 4.0.1
++---+-----+
+| id| word|
++---+-----+
+|  1|Spark|
+|  2|works|
++---+-----+
+
+Spark version: 4.0.1 - setup is OK

@@ -1,0 +1,52 @@
+
+==============================================================================
+ Training data: customer x product purchase counts (implicit feedback)
+==============================================================================
++------+----+-----+
+|  user|item|units|
++------+----+-----+
+|1321.0|26.0|  1.0|
+| 127.0| 3.0| 15.0|
+| 456.0|10.0|  3.0|
+|1577.0|13.0|  4.0|
+|3170.0|25.0|  1.0|
++------+----+-----+
+only showing top 5 rows
+Customer-product pairs: 35,769
+
+==============================================================================
+ Evaluate on Sep - Nov 2026 purchases (top-10 recommendations)
+==============================================================================
+Test customers: 2,909
+Popularity baseline (top 10 best sellers)    precision@10=0.209  recall@10=0.438  NDCG@10=0.339  hit-rate@10=0.816
+ALS model                                    precision@10=0.256  recall@10=0.542  NDCG@10=0.431  hit-rate@10=0.868
+
+==============================================================================
+ Example: one customer's history and their top 5 recommendations
+==============================================================================
+Customer C04235 bought before Sep 2026:
++------------------+------------------+-----+
+|product_name      |category          |units|
++------------------+------------------+-----+
+|Sugar 2kg         |Groceries         |12.0 |
+|Vitamin C Tablets |Beauty & Health   |7.0  |
+|Tea Leaves 500g   |Groceries         |6.0  |
+|Toothpaste 3-pack |Beauty & Health   |6.0  |
+|Rice 5kg          |Groceries         |5.0  |
+|Pasta 500g        |Groceries         |5.0  |
+|Ground Coffee 500g|Home & Kitchen    |3.0  |
+|Cooking Oil 3L    |Groceries         |3.0  |
+|Body Lotion 400ml |Beauty & Health   |2.0  |
+|Novel - Paperback |Books & Stationery|1.0  |
++------------------+------------------+-----+
+only showing top 10 rows
+Recommended for C04235:
++-----------------+---------------+-----+
+|product_name     |category       |score|
++-----------------+---------------+-----+
+|Maize Flour 2kg  |Groceries      |1.204|
+|Pasta 500g       |Groceries      |1.017|
+|Rice 5kg         |Groceries      |1.001|
+|Sugar 2kg        |Groceries      |0.995|
+|Toothpaste 3-pack|Beauty & Health|0.992|
++-----------------+---------------+-----+

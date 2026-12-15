@@ -1,0 +1,46 @@
+
+==============================================================================
+ 1. INPUT SPLITS
+==============================================================================
+Split 1: 20,187 transaction lines
+Split 2: 20,187 transaction lines
+Split 3: 20,187 transaction lines
+Split 4: 20,185 transaction lines
+
+==============================================================================
+ 2. MAP and 3. COMBINE (one mapper per split)
+==============================================================================
+Mapper 1: emitted 20,085 (product, quantity) pairs -> combiner reduced them to 63 local totals
+   sample map output : ['Yoga Mat\t1', 'Water Bottle\t2', 'Bed Sheet Set\t1']
+   sample combiner   : ['Bed Sheet Set\t542', 'Bicycle\t226', 'Blender\t207']
+Mapper 2: emitted 20,084 (product, quantity) pairs -> combiner reduced them to 63 local totals
+Mapper 3: emitted 20,072 (product, quantity) pairs -> combiner reduced them to 63 local totals
+Mapper 4: emitted 20,106 (product, quantity) pairs -> combiner reduced them to 63 local totals
+
+==============================================================================
+ 4. SHUFFLE and SORT (group by product)
+==============================================================================
+252 pairs sent to the reducer, e.g.:
+   Bed Sheet Set	542
+   Bed Sheet Set	563
+   Bed Sheet Set	566
+   Bed Sheet Set	573
+   Bicycle	226
+   Bicycle	226
+
+==============================================================================
+ 5. REDUCE (sum per product) and 6. OUTPUT (top 10)
+==============================================================================
+rank  product                       units sold
+1     Rice 5kg                           8,970
+2     Novel - Paperback                  8,939
+3     Ground Coffee 500g                 8,677
+4     Vitamin C Tablets                  8,574
+5     Toothpaste 3-pack                  7,835
+6     Pasta 500g                         5,881
+7     Sugar 2kg                          5,425
+8     Cooking Oil 3L                     4,899
+9     Water Bottle                       4,654
+10    Scientific Calculator              4,006
+
+MapReduce-style run finished in 0.4 seconds
